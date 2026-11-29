@@ -91,7 +91,8 @@ describe('the Ice Age 50K plan file', () => {
     expect(names('AthlNJ', '2027-04-15')).toEqual(['Snap-down to stick', 'Balance reach, 3 ways', 'Single-leg RDL', 'Lateral step-down', 'Hamstring curl', 'Single-leg calf raise'])
     expect(workoutOn(plan, 'Scol', '2026-12-04')!.version.exercises.find((e) => e.name === 'Pallof press')!.prescription).toBe('3 × 10 ea')
     expect(workoutOn(plan, 'Scol', '2027-04-30')!.version.exercises.find((e) => e.name === 'Pallof press')!.prescription).toBe('2 × 10 ea')
-    expect(plan.routine).toMatchObject({ daily: true, minutes: 15 })
+    expect(plan.routine).toMatchObject({ daily: true, minutes: 20 })
+    expect(plan.routine!.steps.filter((x) => x.startsWith('Add-on'))).toHaveLength(5)
     // Every strength day finds its workout, with a version that covers that date.
     for (const d of plan.days) for (const it of d.items) if (it.type === 'strength') {
       const w = workoutOn(plan, it.workout!, d.date)!
