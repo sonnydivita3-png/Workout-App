@@ -1,5 +1,5 @@
 import type { DayState } from './progress'
-import type { PlanItem } from './plan'
+import type { Plan, PlanItem } from './plan'
 
 /** The dot under a day: done, partly done, skipped, missed or still to do. */
 export const STATE_DOT: Record<DayState, string> = {
@@ -8,9 +8,9 @@ export const STATE_DOT: Record<DayState, string> = {
 export const STATE_LABEL: Record<DayState, string> = { done: 'done', partial: 'partly done', skipped: 'skipped', missed: 'missed', open: 'to do', rest: 'rest day' }
 
 /** A few characters for a calendar cell: "5 mi", "Str A", "Hike", "50K". */
-export function shortLabel(it: PlanItem): string {
+export function shortLabel(it: PlanItem, plan?: Plan): string {
   if (it.type === 'race') return it.miles ? `${it.miles} mi` : 'Race'
-  if (it.type === 'strength') return it.workout ? `Str ${it.workout}` : 'Str'
+  if (it.type === 'strength') return (it.workout && plan?.workouts[it.workout]?.short) || (it.workout ? `Str ${it.workout}` : 'Str')
   if (it.type === 'run') return it.miles != null ? `${it.miles} mi` : 'Run'
   if (it.type === 'bike') return 'Bike'
   if (it.type === 'hike') return 'Hike'

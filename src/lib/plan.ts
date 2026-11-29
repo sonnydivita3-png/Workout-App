@@ -53,6 +53,8 @@ export interface WorkoutVersion {
 export interface Workout {
   name: string
   focus?: string
+  /** A few characters for calendar cells ("Big", "Athl"). */
+  short?: string
   notes?: string[]
   versions: WorkoutVersion[]
 }
@@ -94,7 +96,8 @@ export interface Plan {
   weeks: Week[]
   targets: Record<string, Target>
   workouts: Record<string, Workout>
-  routine?: { name: string; minutes?: number; when?: string; steps: string[] }
+  /** A routine done before sessions; `daily`: every day of the plan, rest days too. */
+  routine?: { name: string; minutes?: number; when?: string; daily?: boolean; steps: string[] }
   effort?: { term: string; meaning: string }[]
   notes?: Note[]
   days: PlanDay[]
@@ -133,6 +136,7 @@ export function checkPlan(raw: unknown): { plan: Plan } | { errors: string[] } {
     const at = `workouts.${k}`
     if (!isObj(w)) { err(at, 'must be an object'); continue }
     if (!isStr(w.name)) err(`${at}.name`, 'is missing')
+    if (w.short != null && !(isStr(w.short) && w.short.length <= 8)) err(`${at}.short`, 'must be text of 8 characters or fewer')
     if (w.notes != null && !isStrList(w.notes)) err(`${at}.notes`, 'must be a list of text')
     if (!Array.isArray(w.versions) || !w.versions.length) { err(`${at}.versions`, 'needs at least one version'); continue }
     w.versions.forEach((v, i) => {
@@ -159,6 +163,7 @@ export function checkPlan(raw: unknown): { plan: Plan } | { errors: string[] } {
     else p.notes.forEach((n, i) => { if (!isObj(n) || !isStr(n.title) || !isStrList(n.bullets)) err(`notes[${i}]`, 'needs a title and a list of bullets') })
   }
   if (p.routine != null && (!isObj(p.routine) || !isStr(p.routine.name) || !isStrList(p.routine.steps))) err('routine', 'needs a name and a list of steps')
+  else if (p.routine != null && p.routine.daily != null && typeof p.routine.daily !== 'boolean') err('routine.daily', 'must be true or false')
   if (p.effort != null && (!Array.isArray(p.effort) || !p.effort.every((e) => isObj(e) && isStr(e.term) && isStr(e.meaning)))) err('effort', 'must be a list of { term, meaning }')
   if (!Array.isArray(p.days) || !p.days.length) err('days', 'needs at least one day')
   else {

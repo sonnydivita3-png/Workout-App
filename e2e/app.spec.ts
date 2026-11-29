@@ -19,20 +19,20 @@ test('today: check off a strength workout and a run, and it’s all still there 
   await expect(page.getByText('Week 1 of 23')).toBeVisible()
   await expect(page.getByText('2,700 kcal · P200 C295 F80')).toBeVisible()
 
-  // Strength A, Phase 1: tick an exercise and log a set.
-  const a = page.getByRole('region', { name: 'Strength A' })
-  await expect(a.getByText('Legs · Phase 1 · 0 of 7 exercises')).toBeVisible()
+  // Big lifts, Phase 1: tick an exercise and log a set.
+  const a = page.getByRole('region', { name: 'Big lifts' })
+  await expect(a.getByText('Tuesday · heavy · Phase 1 · 0 of 6 exercises')).toBeVisible()
   await a.getByRole('checkbox', { name: 'Trap-bar deadlift, high handles done' }).click()
   await a.getByRole('button', { name: /Trap-bar deadlift/ }).click()
   await a.getByLabel('Trap-bar deadlift, high handles set 1 weight').fill('185')
   await a.getByLabel('Trap-bar deadlift, high handles set 1 reps').fill('5')
-  await expect(a.getByText('1 of 7 exercises')).toBeVisible()
+  await expect(a.getByText('1 of 6 exercises')).toBeVisible()
 
   // Every exercise ticked marks the workout done.
-  for (const name of ['Rear-foot-elevated split squat', 'Step-up, 12–16 in box', 'Hip thrust', 'Single-leg calf raise', 'Suitcase carry, 40 yd', 'Side plank, 30–45 s']) {
+  for (const name of ['Rear-foot split squat', 'Hip thrust', 'Chest-supported row', 'Landmine press, half-kneeling', 'Lat pulldown, neutral grip']) {
     await a.getByRole('checkbox', { name: `${name} done` }).click()
   }
-  await expect(a.getByRole('checkbox', { name: 'Strength A done' })).toHaveAttribute('aria-checked', 'true')
+  await expect(a.getByRole('checkbox', { name: 'Big lifts done' })).toHaveAttribute('aria-checked', 'true')
 
   // The easy run: done, with what it came to.
   const run = page.getByRole('region', { name: 'Easy run' })
@@ -46,7 +46,7 @@ test('today: check off a strength workout and a run, and it’s all still there 
   await page.getByLabel('Note').fill('Back 1/10')
 
   await page.reload()
-  await expect(page.getByRole('region', { name: 'Strength A' }).getByText('7 of 7 exercises')).toBeVisible()
+  await expect(page.getByRole('region', { name: 'Big lifts' }).getByText('6 of 6 exercises')).toBeVisible()
   await expect(page.getByLabel('Easy run miles')).toHaveValue('3.2')
   await expect(page.getByLabel('Note')).toHaveValue('Back 1/10')
   const s = await saved(page)
@@ -56,7 +56,7 @@ test('today: check off a strength workout and a run, and it’s all still there 
   await tab(page, 'Calendar').click()
   const week1 = page.getByRole('region', { name: 'Week 1' })
   await expect(week1.getByText('3.2/13 mi')).toBeVisible()
-  await expect(week1.getByRole('button', { name: /Dec 1: Strength A, Easy run, done/ })).toBeVisible()
+  await expect(week1.getByRole('button', { name: /Dec 1: Big lifts, Easy run, done/ })).toBeVisible()
   await expect(week1.getByRole('button', { name: /Nov 30: rest, rest day/ })).toBeVisible()
   expect(errors).toEqual([])
 })
@@ -70,15 +70,17 @@ test('skipping, rest days, other days and phases', async ({ page }) => {
   await page.getByRole('button', { name: 'Previous day' }).click()
   await expect(page.locator('p').getByText('Rest day', { exact: true })).toBeVisible()
   await expect(page.getByText('Run total this week: 13 mi')).toBeVisible()
-  await expect(page.getByRole('checkbox', { name: 'Spine routine done' })).toHaveCount(0)
+  // The spine routine is daily, rest days too.
+  await expect(page.getByRole('checkbox', { name: 'Spine routine done' })).toBeVisible()
   await page.getByRole('button', { name: 'Back to today' }).click()
 
-  // A Phase 2 day from the calendar: hills first, then Strength A with pogo hops.
+  // A Phase 2 day from the calendar: hills first, then big lifts; Thursday's athleticism has box jumps.
   await tab(page, 'Calendar').click()
   await page.getByRole('region', { name: 'Week 7' }).getByRole('button', { name: /^Jan 12:/ }).click()
   await expect(page.getByRole('heading', { name: 'Tue, Jan 12' })).toBeVisible()
   await expect(page.getByText('Hills 5 mi · 6×60 s')).toBeVisible()
-  await expect(page.getByRole('region', { name: 'Strength A' }).getByText('Pogo hops')).toBeVisible()
+  await expect(page.getByRole('region', { name: 'Big lifts' }).getByText('Trap-bar deadlift, high handles')).toBeVisible()
+  await expect(page.getByRole('region', { name: 'Big lifts' }).getByText('4 × 4–5')).toBeVisible()
   await expect(page.getByText('Phase 2 · Build')).toBeVisible()
 
   // Race day.
@@ -96,16 +98,16 @@ test('Workout done marks the rest done and folds the day; Edit opens it again', 
   await page.getByLabel('Note').fill('Felt easy')
   await page.getByRole('button', { name: 'Workout done' }).click()
   const summary = page.getByRole('region', { name: 'Workout summary' })
-  await expect(summary.getByText('✓ Strength A · 55 min')).toBeVisible()
+  await expect(summary.getByText('✓ Big lifts · 50 min')).toBeVisible()
   await expect(summary.getByText('3.1 mi · 36 min · 11:37 /mi')).toBeVisible()
   await expect(summary.getByText('Felt easy')).toBeVisible()
-  await expect(page.getByRole('region', { name: 'Strength A' })).toHaveCount(0)
-  // Strength A wasn't ticked, so Workout done counted it as done; the day is done on the week strip.
+  await expect(page.getByRole('region', { name: 'Big lifts' })).toHaveCount(0)
+  // Big lifts wasn't ticked, so Workout done counted it as done; the day is done on the week strip.
   await expect(page.getByRole('navigation', { name: 'This week' }).getByRole('button', { name: /Tue, Dec 1, done/ })).toBeVisible()
   await page.reload()
   await expect(summary).toBeVisible()
   await summary.getByRole('button', { name: 'Edit' }).click()
-  await expect(page.getByRole('region', { name: 'Strength A' }).getByRole('checkbox', { name: 'Strength A done' })).toHaveAttribute('aria-checked', 'true')
+  await expect(page.getByRole('region', { name: 'Big lifts' }).getByRole('checkbox', { name: 'Big lifts done' })).toHaveAttribute('aria-checked', 'true')
   await expect(page.getByRole('button', { name: 'Workout done' })).toBeVisible()
 })
 
@@ -142,14 +144,14 @@ test('weight: weigh-ins against the weekly goal', async ({ page }) => {
 test('the plan tab: workouts by phase, routine, effort guide and this month’s notes', async ({ page }) => {
   await open(page)
   await tab(page, 'Plan').click()
-  const a = page.getByRole('region', { name: 'Strength A' })
+  const a = page.getByRole('region', { name: 'Big lifts' })
   await expect(a.getByRole('tab', { name: 'Phase 1 (now)' })).toHaveAttribute('aria-selected', 'true')
   await expect(a.getByText('4 × 5')).toBeVisible()
   await a.getByRole('tab', { name: 'Taper' }).click()
   await expect(a.getByText('Light: 80% of your usual weights.', { exact: false })).toBeVisible()
   await expect(page.getByText('Side-rib breathing into your left ribs', { exact: false })).toBeVisible()
   await expect(page.getByText('Full sentences, about 120–140 bpm.', { exact: false })).toBeVisible()
-  await expect(page.getByText('Lift before you run. Strength is the priority', { exact: false })).toBeVisible()
+  await expect(page.getByText('Lift before you run. Do jumps first', { exact: false })).toBeVisible()
 })
 
 const tinyPlan = {
@@ -171,7 +173,7 @@ test('import a new plan, see what’s wrong with a bad one, and go back', async 
   await page.getByRole('button', { name: 'Settings' }).click()
   await page.getByRole('button', { name: 'Back to Ice Age Trail 50K' }).click()
   await page.getByRole('dialog', { name: 'Settings' }).getByRole('button', { name: 'Close' }).click()
-  await expect(page.getByRole('region', { name: 'Strength A' })).toBeVisible()
+  await expect(page.getByRole('region', { name: 'Big lifts' })).toBeVisible()
 })
 
 test('export a backup and restore it', async ({ page }) => {

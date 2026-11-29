@@ -35,15 +35,19 @@ describe('the Ice Age 50K plan file', () => {
 
   it('has the days as printed', () => {
     expect(titles('2026-11-30')).toEqual([]) // Monday, the one rest day
-    expect(titles('2026-12-01')).toEqual(['Strength A', 'Easy run'])
-    expect(titles('2026-12-02')).toEqual(['Strength C', 'Easy run'])
-    expect(titles('2026-12-03')).toEqual(['Strength B', 'Run'])
-    expect(dayOf(plan, '2026-12-04')!.items).toEqual([{ type: 'bike', title: 'Bike/incline', minutes: 45 }, { type: 'mobility', title: 'Mobility', minutes: 15 }])
+    expect(titles('2026-12-01')).toEqual(['Big lifts', 'Easy run'])
+    expect(titles('2026-12-02')).toEqual(['Small muscles', 'Easy run'])
+    expect(titles('2026-12-03')).toEqual(['Athleticism', 'Run'])
+    expect(dayOf(plan, '2026-12-04')!.items).toEqual([{ type: 'bike', title: 'Bike/incline', minutes: 45 }, { type: 'strength', title: 'Scoliosis work', workout: 'Scol', minutes: 30 }])
+    expect(dayOf(plan, '2027-04-30')!.items.map((i) => i.title)).toEqual(['Bike/incline', 'Scoliosis work'])
     expect(dayOf(plan, '2026-12-06')!.items[0]).toMatchObject({ title: 'Hike', minutes: 75 })
-    expect(titles('2027-01-12')).toEqual(['Hills', 'Strength A']) // from Jan 11: run before you lift
+    expect(titles('2027-01-12')).toEqual(['Hills', 'Big lifts']) // from Jan 11: run before you lift
     expect(dayOf(plan, '2027-01-12')!.items[0]).toMatchObject({ miles: 5, detail: '6×60 s' })
     expect(dayOf(plan, '2027-02-27')!.items[0]).toMatchObject({ title: 'Long run', miles: 15, minutes: 180, fuel: '40 g carbs/hr' })
-    expect(titles('2027-04-15')).toEqual(['Strength B'])
+    expect(titles('2027-04-15')).toEqual(['Athleticism, no jumps'])
+    expect(titles('2027-03-10')).toEqual(['Easy run', 'Small muscles']) // small muscles stay in peak
+    expect(titles('2027-03-31')).toEqual(['Bike/incline', 'Small muscles'])
+    expect(titles('2027-04-21')).toEqual(['Easy run']) // taper: no small-muscle or athleticism days
     expect(dayOf(plan, '2027-04-17')!.items[0]).toMatchObject({ miles: 24, minutes: 288, fuel: '50 g carbs/hr' })
     expect(dayOf(plan, '2027-05-06')!.items[0]).toMatchObject({ title: 'Easy run', miles: 2 })
     expect(dayOf(plan, '2027-05-07')).toMatchObject({ items: [], label: 'Rest or a 15-minute shakeout' })
@@ -68,12 +72,23 @@ describe('the Ice Age 50K plan file', () => {
   })
 
   it('gives each strength day the phase’s version of its workout', () => {
-    expect(workoutOn(plan, 'A', '2026-12-01')!.version.label).toBe('Phase 1')
-    expect(workoutOn(plan, 'A', '2027-01-12')!.version.exercises.map((e) => e.name)).toContain('Pogo hops')
-    expect(workoutOn(plan, 'A', '2027-03-09')!.version.exercises[0]).toMatchObject({ prescription: '2 × 4–5', sets: 2 })
-    expect(workoutOn(plan, 'A', '2027-04-20')!.version).toMatchObject({ label: 'Taper', note: expect.stringContaining('80%') })
-    expect(workoutOn(plan, 'B', '2027-01-14')!.version.exercises.find((e) => e.name === 'Hamstring curl')!.prescription).toBe('3 × 6–8, Nordic')
-    expect(workoutOn(plan, 'C', '2027-01-13')!.version.exercises).toHaveLength(4)
+    const names = (k: string, d: string) => workoutOn(plan, k, d)!.version.exercises.map((e) => e.name)
+    expect(workoutOn(plan, 'Big', '2026-12-01')!.version.exercises).toEqual([
+      { name: 'Trap-bar deadlift, high handles', prescription: '4 × 5', sets: 4 }, { name: 'Rear-foot split squat', prescription: '3 × 8 ea', sets: 3 },
+      { name: 'Hip thrust', prescription: '3 × 8', sets: 3 }, { name: 'Chest-supported row', prescription: '4 × 8', sets: 4 },
+      { name: 'Landmine press, half-kneeling', prescription: '3 × 8 ea', sets: 3 }, { name: 'Lat pulldown, neutral grip', prescription: '3 × 10', sets: 3 }])
+    expect(workoutOn(plan, 'Big', '2027-03-09')!.version.exercises[0]).toMatchObject({ prescription: '2 × 4–5', sets: 2 })
+    expect(workoutOn(plan, 'Big', '2027-04-20')!.version).toMatchObject({ label: 'Taper', note: expect.stringContaining('80%') })
+    expect(names('Big', '2027-04-27')).toEqual(['Trap-bar deadlift, high handles', 'Rear-foot split squat', 'Chest-supported row'])
+    expect(names('Small', '2026-12-02')).toHaveLength(8)
+    expect(workoutOn(plan, 'Small', '2027-03-10')!.version.exercises[0]).toMatchObject({ prescription: '2 × 15 ea', sets: 2 })
+    expect(names('Athl', '2026-12-03')).not.toContain('Low box jump')
+    expect(names('Athl', '2027-01-14')).toContain('Low box jump')
+    expect(workoutOn(plan, 'Athl', '2027-01-14')!.version.exercises.find((e) => e.name === 'Hamstring curl')!.prescription).toBe('3 × 6–8 Nordic')
+    expect(names('AthlNJ', '2027-04-15')).toEqual(['Snap-down to stick', 'Balance reach, 3 ways', 'Single-leg RDL', 'Lateral step-down', 'Hamstring curl', 'Single-leg calf raise'])
+    expect(workoutOn(plan, 'Scol', '2026-12-04')!.version.exercises.find((e) => e.name === 'Pallof press')!.prescription).toBe('3 × 10 ea')
+    expect(workoutOn(plan, 'Scol', '2027-04-30')!.version.exercises.find((e) => e.name === 'Pallof press')!.prescription).toBe('2 × 10 ea')
+    expect(plan.routine).toMatchObject({ daily: true, minutes: 15 })
     // Every strength day finds its workout, with a version that covers that date.
     for (const d of plan.days) for (const it of d.items) if (it.type === 'strength') {
       const w = workoutOn(plan, it.workout!, d.date)!

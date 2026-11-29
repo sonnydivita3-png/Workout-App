@@ -29,7 +29,7 @@ Rules for writing the file:
 | `weeks` | yes | List of `{ "number", "start" (Monday), "miles", "long", "goalLb", "down" }`; only `number` and `start` are required (can be `[]`) |
 | `targets` | yes | Daily food targets by key (can be `{}`), see below |
 | `workouts` | yes | Strength or other structured workouts by key (can be `{}`), see below |
-| `routine` | no | A routine done before every session: `{ "name", "minutes", "when", "steps": [text] }` |
+| `routine` | no | A routine done before every session: `{ "name", "minutes", "when", "daily", "steps": [text] }`. With `"daily": true` it shows every day, rest days too |
 | `effort` | no | Effort guide: list of `{ "term", "meaning" }` |
 | `notes` | no | List of `{ "title", "bullets": [text], "start", "end" }`. Without dates a note always shows; with dates it shows on those days |
 | `days` | yes | One entry per day, see below |
@@ -88,6 +88,8 @@ A workout has one or more dated versions, so the same "Strength A" can change se
     ] }
 }
 ```
+
+Optional on a workout: `"short"`, up to 8 characters for the calendar (`"Big"`, `"Athl"`); without it the calendar shows `Str` and the key.
 
 `prescription` is shown as written. `sets` is how many sets to log: a whole number, the top of a range (`2–3 × 10` is
 `3`), and `3 / hand` or `2 / side` is `3` or `2`. Every version needs at least one exercise.
