@@ -16,7 +16,7 @@
    "name": "Phase 1 · Base",
    "start": "2026-11-30",
    "end": "2027-01-10",
-   "summary": "Build the habit, set your baselines, lift three times a week. The long run grows to 9 miles."
+   "summary": "Build the habit, set your baselines, four short lifting days a week. The long run grows to 9 miles."
   },
   {
    "name": "Phase 2 · Build",
@@ -315,12 +315,12 @@
   }
  },
  "workouts": {
-  "A": {
-   "name": "Strength A",
-   "focus": "Legs",
+  "Big": {
+   "name": "Big lifts",
+   "short": "Big",
+   "focus": "Tuesday · heavy",
    "notes": [
-    "Stop every set with 2–3 reps in reserve. Start single-side work on your weaker side and match the reps. End the set when your form changes.",
-    "Add pogo hops and low box jumps (Phase 2 on) only if your back allows."
+    "ea = each side. Stop big lifts 2–3 reps short of failure. Weaker side first, match reps. Rest fully between jump sets."
    ],
    "versions": [
     {
@@ -334,13 +334,8 @@
        "sets": 4
       },
       {
-       "name": "Rear-foot-elevated split squat",
-       "prescription": "3 × 8 / leg",
-       "sets": 3
-      },
-      {
-       "name": "Step-up, 12–16 in box",
-       "prescription": "3 × 8 / leg",
+       "name": "Rear-foot split squat",
+       "prescription": "3 × 8 ea",
        "sets": 3
       },
       {
@@ -349,19 +344,19 @@
        "sets": 3
       },
       {
-       "name": "Single-leg calf raise",
-       "prescription": "3 × 12 / leg",
+       "name": "Chest-supported row",
+       "prescription": "4 × 8",
+       "sets": 4
+      },
+      {
+       "name": "Landmine press, half-kneeling",
+       "prescription": "3 × 8 ea",
        "sets": 3
       },
       {
-       "name": "Suitcase carry, 40 yd",
-       "prescription": "3 / hand",
+       "name": "Lat pulldown, neutral grip",
+       "prescription": "3 × 10",
        "sets": 3
-      },
-      {
-       "name": "Side plank, 30–45 s",
-       "prescription": "2 / side",
-       "sets": 2
       }
      ]
     },
@@ -376,13 +371,8 @@
        "sets": 4
       },
       {
-       "name": "Rear-foot-elevated split squat",
-       "prescription": "3 × 6 / leg",
-       "sets": 3
-      },
-      {
-       "name": "Step-up, 12–16 in box",
-       "prescription": "3 × 8 / leg",
+       "name": "Rear-foot split squat",
+       "prescription": "3 × 6 ea",
        "sets": 3
       },
       {
@@ -391,28 +381,18 @@
        "sets": 3
       },
       {
-       "name": "Single-leg calf raise",
-       "prescription": "3 × 12 / leg",
+       "name": "Chest-supported row",
+       "prescription": "3 × 8",
        "sets": 3
       },
       {
-       "name": "Suitcase carry, 40 yd",
-       "prescription": "3 / hand",
+       "name": "Landmine press, half-kneeling",
+       "prescription": "3 × 8 ea",
        "sets": 3
       },
       {
-       "name": "Side plank, 30–45 s",
-       "prescription": "2 / side",
-       "sets": 2
-      },
-      {
-       "name": "Pogo hops",
-       "prescription": "3 × 20",
-       "sets": 3
-      },
-      {
-       "name": "Low box jump",
-       "prescription": "3 × 5",
+       "name": "Lat pulldown, neutral grip",
+       "prescription": "3 × 8",
        "sets": 3
       }
      ]
@@ -428,13 +408,8 @@
        "sets": 2
       },
       {
-       "name": "Rear-foot-elevated split squat",
-       "prescription": "2 × 6 / leg",
-       "sets": 2
-      },
-      {
-       "name": "Step-up, 12–16 in box",
-       "prescription": "2 × 8 / leg",
+       "name": "Rear-foot split squat",
+       "prescription": "2 × 6 ea",
        "sets": 2
       },
       {
@@ -443,28 +418,18 @@
        "sets": 2
       },
       {
-       "name": "Single-leg calf raise",
-       "prescription": "2 × 12 / leg",
+       "name": "Chest-supported row",
+       "prescription": "2 × 8",
        "sets": 2
       },
       {
-       "name": "Suitcase carry, 40 yd",
-       "prescription": "2 / hand",
+       "name": "Landmine press, half-kneeling",
+       "prescription": "2 × 8 ea",
        "sets": 2
       },
       {
-       "name": "Side plank, 30–45 s",
-       "prescription": "2 / side",
-       "sets": 2
-      },
-      {
-       "name": "Pogo hops",
-       "prescription": "2 × 20",
-       "sets": 2
-      },
-      {
-       "name": "Low box jump",
-       "prescription": "2 × 5",
+       "name": "Lat pulldown, neutral grip",
+       "prescription": "2 × 8",
        "sets": 2
       }
      ]
@@ -481,69 +446,45 @@
        "sets": 2
       },
       {
-       "name": "Rear-foot-elevated split squat",
-       "prescription": "2 × 6 / leg",
+       "name": "Rear-foot split squat",
+       "prescription": "2 × 6 ea",
        "sets": 2
       },
       {
-       "name": "Step-up, 12–16 in box",
-       "prescription": "2 × 8 / leg",
-       "sets": 2
-      },
-      {
-       "name": "Hip thrust",
+       "name": "Chest-supported row",
        "prescription": "2 × 8",
-       "sets": 2
-      },
-      {
-       "name": "Single-leg calf raise",
-       "prescription": "2 × 12 / leg",
-       "sets": 2
-      },
-      {
-       "name": "Suitcase carry, 40 yd",
-       "prescription": "2 / hand",
-       "sets": 2
-      },
-      {
-       "name": "Side plank, 30–45 s",
-       "prescription": "2 / side",
        "sets": 2
       }
      ]
     }
    ]
   },
-  "B": {
-   "name": "Strength B",
-   "focus": "Single-leg, trunk",
+  "Small": {
+   "name": "Small muscles",
+   "short": "Small",
+   "focus": "Wednesday · light",
    "notes": [
-    "Stop every set with 2–3 reps in reserve. Start single-side work on your weaker side and match the reps. End the set when your form changes."
+    "ea = each side. Stop big lifts 2–3 reps short of failure. Weaker side first, match reps. Rest fully between jump sets."
    ],
    "versions": [
     {
-     "label": "Phase 1",
+     "label": "Phase 1–2",
      "start": "2026-11-30",
-     "end": "2027-01-10",
+     "end": "2027-03-07",
      "exercises": [
       {
-       "name": "Single-leg Romanian deadlift",
-       "prescription": "3 × 8 / leg",
+       "name": "Glute med raise, down and back",
+       "prescription": "3 × 15 ea",
        "sets": 3
       },
       {
-       "name": "Goblet squat to box, or belt squat",
-       "prescription": "3 × 8–10",
+       "name": "External rotation, band",
+       "prescription": "3 × 15 ea",
        "sets": 3
       },
       {
-       "name": "Lateral step-down, 6–8 in",
-       "prescription": "3 × 10 / leg",
-       "sets": 3
-      },
-      {
-       "name": "Hamstring curl",
-       "prescription": "3 × 6–8, slider",
+       "name": "Face pull",
+       "prescription": "3 × 15",
        "sets": 3
       },
       {
@@ -552,19 +493,129 @@
        "sets": 3
       },
       {
-       "name": "Pallof press",
-       "prescription": "3 × 10 / side",
-       "sets": 3
+       "name": "Tibialis raise",
+       "prescription": "2 × 20",
+       "sets": 2
       },
       {
        "name": "Copenhagen plank, 20 s",
-       "prescription": "2 / side",
+       "prescription": "2 ea",
+       "sets": 2
+      },
+      {
+       "name": "Short-foot + toe yoga",
+       "prescription": "2 × 10",
+       "sets": 2
+      },
+      {
+       "name": "Neck: chin tuck, 4-way hold",
+       "prescription": "2 rounds",
+       "sets": 2
+      }
+     ]
+    },
+    {
+     "label": "Phase 3",
+     "start": "2027-03-08",
+     "end": "2027-04-18",
+     "exercises": [
+      {
+       "name": "Glute med raise, down and back",
+       "prescription": "2 × 15 ea",
+       "sets": 2
+      },
+      {
+       "name": "External rotation, band",
+       "prescription": "2 × 15 ea",
+       "sets": 2
+      },
+      {
+       "name": "Face pull",
+       "prescription": "2 × 15",
+       "sets": 2
+      },
+      {
+       "name": "Seated calf raise",
+       "prescription": "2 × 15",
        "sets": 2
       },
       {
        "name": "Tibialis raise",
        "prescription": "2 × 20",
        "sets": 2
+      },
+      {
+       "name": "Copenhagen plank, 20 s",
+       "prescription": "2 ea",
+       "sets": 2
+      },
+      {
+       "name": "Short-foot + toe yoga",
+       "prescription": "2 × 10",
+       "sets": 2
+      },
+      {
+       "name": "Neck: chin tuck, 4-way hold",
+       "prescription": "2 rounds",
+       "sets": 2
+      }
+     ]
+    }
+   ]
+  },
+  "Athl": {
+   "name": "Athleticism",
+   "short": "Athl",
+   "focus": "Thursday · jumps first",
+   "notes": [
+    "ea = each side. Stop big lifts 2–3 reps short of failure. Weaker side first, match reps. Rest fully between jump sets.",
+    "Thursday adds low box jumps and more pogo hops from Phase 2, if your back allows."
+   ],
+   "versions": [
+    {
+     "label": "Phase 1",
+     "start": "2026-11-30",
+     "end": "2027-01-10",
+     "exercises": [
+      {
+       "name": "Pogo hops",
+       "prescription": "2 × 15",
+       "sets": 2
+      },
+      {
+       "name": "Snap-down to stick",
+       "prescription": "3 × 5",
+       "sets": 3
+      },
+      {
+       "name": "Lateral bound, stick",
+       "prescription": "2 × 5 ea",
+       "sets": 2
+      },
+      {
+       "name": "Balance reach, 3 ways",
+       "prescription": "2 × 5 ea",
+       "sets": 2
+      },
+      {
+       "name": "Single-leg RDL",
+       "prescription": "3 × 8 ea",
+       "sets": 3
+      },
+      {
+       "name": "Lateral step-down",
+       "prescription": "3 × 10 ea",
+       "sets": 3
+      },
+      {
+       "name": "Hamstring curl",
+       "prescription": "3 × 6–8 slider",
+       "sets": 3
+      },
+      {
+       "name": "Single-leg calf raise",
+       "prescription": "3 × 12 ea",
+       "sets": 3
       }
      ]
     },
@@ -574,173 +625,251 @@
      "end": "2027-03-07",
      "exercises": [
       {
-       "name": "Single-leg Romanian deadlift",
-       "prescription": "3 × 8 / leg",
+       "name": "Pogo hops",
+       "prescription": "3 × 20",
        "sets": 3
       },
       {
-       "name": "Goblet squat to box, or belt squat",
-       "prescription": "3 × 8–10",
+       "name": "Snap-down to stick",
+       "prescription": "2 × 5",
+       "sets": 2
+      },
+      {
+       "name": "Lateral bound, stick",
+       "prescription": "3 × 5 ea",
        "sets": 3
       },
       {
-       "name": "Lateral step-down, 6–8 in",
-       "prescription": "3 × 10 / leg",
+       "name": "Low box jump",
+       "prescription": "3 × 5",
+       "sets": 3
+      },
+      {
+       "name": "Balance reach, 3 ways",
+       "prescription": "2 × 5 ea",
+       "sets": 2
+      },
+      {
+       "name": "Single-leg RDL",
+       "prescription": "3 × 8 ea",
+       "sets": 3
+      },
+      {
+       "name": "Lateral step-down",
+       "prescription": "3 × 10 ea",
        "sets": 3
       },
       {
        "name": "Hamstring curl",
-       "prescription": "3 × 6–8, Nordic",
+       "prescription": "3 × 6–8 Nordic",
        "sets": 3
       },
       {
-       "name": "Seated calf raise",
-       "prescription": "3 × 15",
+       "name": "Single-leg calf raise",
+       "prescription": "3 × 12 ea",
        "sets": 3
-      },
-      {
-       "name": "Pallof press",
-       "prescription": "3 × 10 / side",
-       "sets": 3
-      },
-      {
-       "name": "Copenhagen plank, 20 s",
-       "prescription": "2 / side",
-       "sets": 2
-      },
-      {
-       "name": "Tibialis raise",
-       "prescription": "2 × 20",
-       "sets": 2
       }
      ]
     },
     {
      "label": "Phase 3",
      "start": "2027-03-08",
-     "end": "2027-05-09",
+     "end": "2027-04-18",
      "exercises": [
       {
-       "name": "Single-leg Romanian deadlift",
-       "prescription": "2 × 8 / leg",
+       "name": "Pogo hops",
+       "prescription": "2 × 20",
        "sets": 2
       },
       {
-       "name": "Goblet squat to box, or belt squat",
-       "prescription": "2 × 8–10",
+       "name": "Snap-down to stick",
+       "prescription": "2 × 5",
        "sets": 2
       },
       {
-       "name": "Lateral step-down, 6–8 in",
-       "prescription": "2 × 10 / leg",
+       "name": "Lateral bound, stick",
+       "prescription": "2 × 5 ea",
+       "sets": 2
+      },
+      {
+       "name": "Low box jump",
+       "prescription": "2 × 5",
+       "sets": 2
+      },
+      {
+       "name": "Balance reach, 3 ways",
+       "prescription": "2 × 5 ea",
+       "sets": 2
+      },
+      {
+       "name": "Single-leg RDL",
+       "prescription": "2 × 8 ea",
+       "sets": 2
+      },
+      {
+       "name": "Lateral step-down",
+       "prescription": "2 × 10 ea",
        "sets": 2
       },
       {
        "name": "Hamstring curl",
-       "prescription": "2 × 6–8, Nordic",
+       "prescription": "2 × 6–8 Nordic",
        "sets": 2
       },
       {
-       "name": "Seated calf raise",
-       "prescription": "2 × 15",
-       "sets": 2
-      },
-      {
-       "name": "Pallof press",
-       "prescription": "2 × 10 / side",
-       "sets": 2
-      },
-      {
-       "name": "Copenhagen plank, 20 s",
-       "prescription": "2 / side",
-       "sets": 2
-      },
-      {
-       "name": "Tibialis raise",
-       "prescription": "2 × 20",
+       "name": "Single-leg calf raise",
+       "prescription": "2 × 12 ea",
        "sets": 2
       }
      ]
     }
    ]
   },
-  "C": {
-   "name": "Strength C",
-   "focus": "Upper body, trunk",
+  "AthlNJ": {
+   "name": "Athleticism, no jumps",
+   "short": "Athl",
+   "focus": "Thursday, Apr 15",
    "notes": [
-    "Stop every set with 2–3 reps in reserve. Start single-side work on your weaker side and match the reps. End the set when your form changes."
+    "ea = each side. Stop big lifts 2–3 reps short of failure. Weaker side first, match reps. Rest fully between jump sets."
    ],
    "versions": [
     {
-     "label": "Phase 1",
-     "start": "2026-11-30",
-     "end": "2027-01-10",
+     "label": "Phase 3, no jumps",
+     "start": "2027-04-12",
+     "end": "2027-04-18",
      "exercises": [
       {
-       "name": "Chest-supported row",
-       "prescription": "4 × 10",
-       "sets": 4
+       "name": "Snap-down to stick",
+       "prescription": "2 × 5",
+       "sets": 2
       },
       {
-       "name": "Half-kneeling one-arm cable row",
-       "prescription": "3 × 10 / arm",
+       "name": "Balance reach, 3 ways",
+       "prescription": "2 × 5 ea",
+       "sets": 2
+      },
+      {
+       "name": "Single-leg RDL",
+       "prescription": "2 × 8 ea",
+       "sets": 2
+      },
+      {
+       "name": "Lateral step-down",
+       "prescription": "2 × 10 ea",
+       "sets": 2
+      },
+      {
+       "name": "Hamstring curl",
+       "prescription": "2 × 6–8 Nordic",
+       "sets": 2
+      },
+      {
+       "name": "Single-leg calf raise",
+       "prescription": "2 × 12 ea",
+       "sets": 2
+      }
+     ]
+    }
+   ]
+  },
+  "Scol": {
+   "name": "Scoliosis work",
+   "short": "Scol",
+   "focus": "Friday · until the PT plan",
+   "notes": [
+    "ea = each side. Stop big lifts 2–3 reps short of failure. Weaker side first, match reps. Rest fully between jump sets."
+   ],
+   "versions": [
+    {
+     "label": "Phase 1–2",
+     "start": "2026-11-30",
+     "end": "2027-03-07",
+     "exercises": [
+      {
+       "name": "Side-lying rib breathing",
+       "prescription": "2 × 10",
+       "sets": 2
+      },
+      {
+       "name": "One-arm cable row, kneeling",
+       "prescription": "3 × 10 ea",
        "sets": 3
       },
       {
-       "name": "Half-kneeling landmine press",
-       "prescription": "3 × 8 / arm",
+       "name": "Pallof press",
+       "prescription": "3 × 10 ea",
        "sets": 3
       },
       {
-       "name": "Neutral-grip lat pulldown",
-       "prescription": "3 × 10",
+       "name": "Side plank, 30 s",
+       "prescription": "3 ea",
        "sets": 3
       },
       {
-       "name": "Push-up, stop 2 short of failure",
-       "prescription": "3 sets",
-       "sets": 3
-      },
-      {
-       "name": "Face pull",
-       "prescription": "3 × 15",
-       "sets": 3
+       "name": "Bird-dog, 5 s hold",
+       "prescription": "2 × 8 ea",
+       "sets": 2
       },
       {
        "name": "Dead bug",
-       "prescription": "3 × 8 / side",
+       "prescription": "3 × 8 ea",
        "sets": 3
       },
       {
-       "name": "Farmer carry, 40 yd",
-       "prescription": "3",
+       "name": "Suitcase carry, 40 yd",
+       "prescription": "3 ea",
+       "sets": 3
+      },
+      {
+       "name": "Dead hang",
+       "prescription": "3 × 20–30 s",
        "sets": 3
       }
      ]
     },
     {
-     "label": "Phase 2",
-     "start": "2027-01-11",
+     "label": "Phase 3 and taper",
+     "start": "2027-03-08",
      "end": "2027-05-09",
      "exercises": [
       {
-       "name": "Chest-supported row",
-       "prescription": "2–3 × 10",
-       "sets": 3
+       "name": "Side-lying rib breathing",
+       "prescription": "2 × 10",
+       "sets": 2
       },
       {
-       "name": "Half-kneeling landmine press",
-       "prescription": "2–3 × 8 / arm",
-       "sets": 3
+       "name": "One-arm cable row, kneeling",
+       "prescription": "2 × 10 ea",
+       "sets": 2
       },
       {
-       "name": "Face pull",
-       "prescription": "2–3 × 15",
-       "sets": 3
+       "name": "Pallof press",
+       "prescription": "2 × 10 ea",
+       "sets": 2
+      },
+      {
+       "name": "Side plank, 30 s",
+       "prescription": "2 ea",
+       "sets": 2
+      },
+      {
+       "name": "Bird-dog, 5 s hold",
+       "prescription": "2 × 8 ea",
+       "sets": 2
       },
       {
        "name": "Dead bug",
-       "prescription": "2–3 × 8 / side",
+       "prescription": "2 × 8 ea",
+       "sets": 2
+      },
+      {
+       "name": "Suitcase carry, 40 yd",
+       "prescription": "2 ea",
+       "sets": 2
+      },
+      {
+       "name": "Dead hang",
+       "prescription": "3 × 20–30 s",
        "sets": 3
       }
      ]
@@ -751,7 +880,8 @@
  "routine": {
   "name": "Spine routine",
   "minutes": 15,
-  "when": "Before every session",
+  "when": "Daily, before any session",
+  "daily": true,
   "steps": [
    "Side-rib breathing into your left ribs: 10 breaths, 5 s in, 7 s out",
    "Cat-camel: 10 slow reps",
@@ -765,23 +895,23 @@
  "effort": [
   {
    "term": "Easy",
-   "meaning": "Full sentences, about 120–140 bpm. Walk hills that break the talk test."
+   "meaning": "Full sentences, about 120–140 bpm."
   },
   {
    "term": "Strides",
-   "meaning": "4–6 × 20 s, fast but relaxed, full recovery."
+   "meaning": "4–6 × 20 s, fast but relaxed."
   },
   {
    "term": "Hills",
-   "meaning": "60–90 s uphill at 7 out of 10. Walk back down."
+   "meaning": "60–90 s uphill at 7/10. Walk down."
   },
   {
    "term": "Steady",
-   "meaning": "10–15 min blocks, comfortably hard. 3 min easy between."
+   "meaning": "10–15 min comfortably hard, 3 min easy between."
   },
   {
    "term": "Long run",
-   "meaning": "Easy all the way. Power-hike the climbs."
+   "meaning": "Easy. Power-hike the climbs."
   }
  ],
  "notes": [
@@ -800,8 +930,8 @@
    "start": "2026-11-30",
    "end": "2026-12-31",
    "bullets": [
-    "Monday is your one rest day. Friday is low impact: bike or incline walk, then mobility.",
-    "Lift before you run. Strength is the priority while mileage is low.",
+    "Monday is your one rest day. Friday is low impact: bike or incline walk, then scoliosis work.",
+    "Lift before you run. Do jumps first, fresh, after a warm-up.",
     "Every run is easy: full sentences. Walk hills that break the talk test.",
     "The week of Dec 21 is a down week. Do not add miles.",
     "Weigh every morning, compare weekly averages. Weigh and log your food for four weeks.",
@@ -836,10 +966,10 @@
    "start": "2027-02-01",
    "end": "2027-02-28",
    "bullets": [
-    "The week of Feb 1 is a down week: Wednesday is bike and Strength C, no run.",
+    "The week of Feb 1 is a down week: Wednesday is bike and small muscles, no run.",
     "Long runs build to 3:00 on Feb 27.",
     "From Feb 13: 40 g of carbs an hour, and Sunday adds an easy run.",
-    "Add pogo hops and low box jumps to Strength A if your back allows.",
+    "Thursday adds low box jumps and more pogo hops, if your back allows.",
     "Treadmill hills at 4–8% are fine. Keep treadmill long runs under 90 minutes.",
     "Feb 27: first 3-hour long run. Carry two flasks and your own gels.",
     "Film yourself running from behind. Compare left and right side-plank times.",
@@ -869,7 +999,16 @@
     "Apr 10 is 22 miles. Apr 17 is 24 miles, the longest run.",
     "Rehearse race day on Apr 17: breakfast, vest, shoes, fueling.",
     "Taper starts Apr 19. Miles drop. Keep the strides.",
-    "One light strength session a week, on Tuesday, at 80% of your usual weights."
+    "Taper: light big lifts Tuesday at 80% of usual weights, plus Friday scoliosis work."
+   ]
+  },
+  {
+   "title": "Lifting in the taper",
+   "start": "2027-04-19",
+   "end": "2027-05-09",
+   "bullets": [
+    "Big lifts at 80% of usual weights; no small-muscle or athleticism days.",
+    "Light big lifts Tuesday, Apr 27. Scoliosis work Friday, Apr 30. Nothing in race week."
    ]
   },
   {
@@ -922,9 +1061,9 @@
    "items": [
     {
      "type": "strength",
-     "title": "Strength A",
-     "workout": "A",
-     "minutes": 55
+     "title": "Big lifts",
+     "workout": "Big",
+     "minutes": 50
     },
     {
      "type": "run",
@@ -939,9 +1078,9 @@
    "items": [
     {
      "type": "strength",
-     "title": "Strength C",
-     "workout": "C",
-     "minutes": 55
+     "title": "Small muscles",
+     "workout": "Small",
+     "minutes": 25
     },
     {
      "type": "run",
@@ -956,9 +1095,9 @@
    "items": [
     {
      "type": "strength",
-     "title": "Strength B",
-     "workout": "B",
-     "minutes": 55
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 35
     },
     {
      "type": "run",
@@ -978,9 +1117,10 @@
      "minutes": 45
     },
     {
-     "type": "mobility",
-     "title": "Mobility",
-     "minutes": 15
+     "type": "strength",
+     "title": "Scoliosis work",
+     "workout": "Scol",
+     "minutes": 30
     }
    ]
   },
@@ -1018,9 +1158,9 @@
    "items": [
     {
      "type": "strength",
-     "title": "Strength A",
-     "workout": "A",
-     "minutes": 55
+     "title": "Big lifts",
+     "workout": "Big",
+     "minutes": 50
     },
     {
      "type": "run",
@@ -1035,9 +1175,9 @@
    "items": [
     {
      "type": "strength",
-     "title": "Strength C",
-     "workout": "C",
-     "minutes": 55
+     "title": "Small muscles",
+     "workout": "Small",
+     "minutes": 25
     },
     {
      "type": "run",
@@ -1052,9 +1192,9 @@
    "items": [
     {
      "type": "strength",
-     "title": "Strength B",
-     "workout": "B",
-     "minutes": 55
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 35
     },
     {
      "type": "run",
@@ -1074,9 +1214,10 @@
      "minutes": 45
     },
     {
-     "type": "mobility",
-     "title": "Mobility",
-     "minutes": 15
+     "type": "strength",
+     "title": "Scoliosis work",
+     "workout": "Scol",
+     "minutes": 30
     }
    ]
   },
@@ -1114,9 +1255,9 @@
    "items": [
     {
      "type": "strength",
-     "title": "Strength A",
-     "workout": "A",
-     "minutes": 55
+     "title": "Big lifts",
+     "workout": "Big",
+     "minutes": 50
     },
     {
      "type": "run",
@@ -1131,9 +1272,9 @@
    "items": [
     {
      "type": "strength",
-     "title": "Strength C",
-     "workout": "C",
-     "minutes": 55
+     "title": "Small muscles",
+     "workout": "Small",
+     "minutes": 25
     },
     {
      "type": "run",
@@ -1148,9 +1289,9 @@
    "items": [
     {
      "type": "strength",
-     "title": "Strength B",
-     "workout": "B",
-     "minutes": 55
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 35
     },
     {
      "type": "run",
@@ -1170,9 +1311,10 @@
      "minutes": 60
     },
     {
-     "type": "mobility",
-     "title": "Mobility",
-     "minutes": 15
+     "type": "strength",
+     "title": "Scoliosis work",
+     "workout": "Scol",
+     "minutes": 30
     }
    ]
   },
@@ -1210,9 +1352,9 @@
    "items": [
     {
      "type": "strength",
-     "title": "Strength A",
-     "workout": "A",
-     "minutes": 55
+     "title": "Big lifts",
+     "workout": "Big",
+     "minutes": 50
     },
     {
      "type": "run",
@@ -1227,9 +1369,9 @@
    "items": [
     {
      "type": "strength",
-     "title": "Strength C",
-     "workout": "C",
-     "minutes": 55
+     "title": "Small muscles",
+     "workout": "Small",
+     "minutes": 25
     },
     {
      "type": "run",
@@ -1244,9 +1386,9 @@
    "items": [
     {
      "type": "strength",
-     "title": "Strength B",
-     "workout": "B",
-     "minutes": 55
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 35
     },
     {
      "type": "run",
@@ -1266,9 +1408,10 @@
      "minutes": 45
     },
     {
-     "type": "mobility",
-     "title": "Mobility",
-     "minutes": 15
+     "type": "strength",
+     "title": "Scoliosis work",
+     "workout": "Scol",
+     "minutes": 30
     }
    ]
   },
@@ -1306,9 +1449,9 @@
    "items": [
     {
      "type": "strength",
-     "title": "Strength A",
-     "workout": "A",
-     "minutes": 55
+     "title": "Big lifts",
+     "workout": "Big",
+     "minutes": 50
     },
     {
      "type": "run",
@@ -1323,9 +1466,9 @@
    "items": [
     {
      "type": "strength",
-     "title": "Strength C",
-     "workout": "C",
-     "minutes": 55
+     "title": "Small muscles",
+     "workout": "Small",
+     "minutes": 25
     },
     {
      "type": "run",
@@ -1340,9 +1483,9 @@
    "items": [
     {
      "type": "strength",
-     "title": "Strength B",
-     "workout": "B",
-     "minutes": 55
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 35
     },
     {
      "type": "run",
@@ -1362,9 +1505,10 @@
      "minutes": 60
     },
     {
-     "type": "mobility",
-     "title": "Mobility",
-     "minutes": 15
+     "type": "strength",
+     "title": "Scoliosis work",
+     "workout": "Scol",
+     "minutes": 30
     }
    ]
   },
@@ -1403,9 +1547,9 @@
    "items": [
     {
      "type": "strength",
-     "title": "Strength A",
-     "workout": "A",
-     "minutes": 55
+     "title": "Big lifts",
+     "workout": "Big",
+     "minutes": 50
     },
     {
      "type": "run",
@@ -1420,9 +1564,9 @@
    "items": [
     {
      "type": "strength",
-     "title": "Strength C",
-     "workout": "C",
-     "minutes": 55
+     "title": "Small muscles",
+     "workout": "Small",
+     "minutes": 25
     },
     {
      "type": "run",
@@ -1437,9 +1581,9 @@
    "items": [
     {
      "type": "strength",
-     "title": "Strength B",
-     "workout": "B",
-     "minutes": 55
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 35
     },
     {
      "type": "run",
@@ -1459,9 +1603,10 @@
      "minutes": 60
     },
     {
-     "type": "mobility",
-     "title": "Mobility",
-     "minutes": 15
+     "type": "strength",
+     "title": "Scoliosis work",
+     "workout": "Scol",
+     "minutes": 30
     }
    ]
   },
@@ -1506,9 +1651,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength A",
-     "workout": "A",
-     "minutes": 50
+     "title": "Big lifts",
+     "workout": "Big",
+     "minutes": 45
     }
    ]
   },
@@ -1523,9 +1668,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength C",
-     "workout": "C",
-     "minutes": 30
+     "title": "Small muscles",
+     "workout": "Small",
+     "minutes": 25
     }
    ]
   },
@@ -1541,9 +1686,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength B",
-     "workout": "B",
-     "minutes": 50
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 35
     }
    ]
   },
@@ -1557,9 +1702,10 @@
      "minutes": 60
     },
     {
-     "type": "mobility",
-     "title": "Mobility",
-     "minutes": 15
+     "type": "strength",
+     "title": "Scoliosis work",
+     "workout": "Scol",
+     "minutes": 30
     }
    ]
   },
@@ -1604,9 +1750,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength A",
-     "workout": "A",
-     "minutes": 50
+     "title": "Big lifts",
+     "workout": "Big",
+     "minutes": 45
     }
    ]
   },
@@ -1621,9 +1767,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength C",
-     "workout": "C",
-     "minutes": 30
+     "title": "Small muscles",
+     "workout": "Small",
+     "minutes": 25
     }
    ]
   },
@@ -1639,9 +1785,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength B",
-     "workout": "B",
-     "minutes": 50
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 35
     }
    ]
   },
@@ -1655,9 +1801,10 @@
      "minutes": 60
     },
     {
-     "type": "mobility",
-     "title": "Mobility",
-     "minutes": 15
+     "type": "strength",
+     "title": "Scoliosis work",
+     "workout": "Scol",
+     "minutes": 30
     }
    ]
   },
@@ -1702,9 +1849,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength A",
-     "workout": "A",
-     "minutes": 50
+     "title": "Big lifts",
+     "workout": "Big",
+     "minutes": 45
     }
    ]
   },
@@ -1719,9 +1866,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength C",
-     "workout": "C",
-     "minutes": 30
+     "title": "Small muscles",
+     "workout": "Small",
+     "minutes": 25
     }
    ]
   },
@@ -1737,9 +1884,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength B",
-     "workout": "B",
-     "minutes": 50
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 35
     }
    ]
   },
@@ -1753,9 +1900,10 @@
      "minutes": 60
     },
     {
-     "type": "mobility",
-     "title": "Mobility",
-     "minutes": 15
+     "type": "strength",
+     "title": "Scoliosis work",
+     "workout": "Scol",
+     "minutes": 30
     }
    ]
   },
@@ -1800,9 +1948,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength A",
-     "workout": "A",
-     "minutes": 50
+     "title": "Big lifts",
+     "workout": "Big",
+     "minutes": 45
     }
    ]
   },
@@ -1817,9 +1965,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength C",
-     "workout": "C",
-     "minutes": 30
+     "title": "Small muscles",
+     "workout": "Small",
+     "minutes": 25
     }
    ]
   },
@@ -1835,9 +1983,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength B",
-     "workout": "B",
-     "minutes": 50
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 35
     }
    ]
   },
@@ -1851,9 +1999,10 @@
      "minutes": 45
     },
     {
-     "type": "mobility",
-     "title": "Mobility",
-     "minutes": 15
+     "type": "strength",
+     "title": "Scoliosis work",
+     "workout": "Scol",
+     "minutes": 30
     }
    ]
   },
@@ -1898,9 +2047,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength A",
-     "workout": "A",
-     "minutes": 50
+     "title": "Big lifts",
+     "workout": "Big",
+     "minutes": 45
     }
    ]
   },
@@ -1915,9 +2064,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength C",
-     "workout": "C",
-     "minutes": 30
+     "title": "Small muscles",
+     "workout": "Small",
+     "minutes": 25
     }
    ]
   },
@@ -1933,9 +2082,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength B",
-     "workout": "B",
-     "minutes": 50
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 35
     }
    ]
   },
@@ -1949,9 +2098,10 @@
      "minutes": 60
     },
     {
-     "type": "mobility",
-     "title": "Mobility",
-     "minutes": 15
+     "type": "strength",
+     "title": "Scoliosis work",
+     "workout": "Scol",
+     "minutes": 30
     }
    ]
   },
@@ -2001,9 +2151,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength A",
-     "workout": "A",
-     "minutes": 50
+     "title": "Big lifts",
+     "workout": "Big",
+     "minutes": 45
     }
    ]
   },
@@ -2018,9 +2168,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength C",
-     "workout": "C",
-     "minutes": 30
+     "title": "Small muscles",
+     "workout": "Small",
+     "minutes": 25
     }
    ]
   },
@@ -2036,9 +2186,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength B",
-     "workout": "B",
-     "minutes": 50
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 35
     }
    ]
   },
@@ -2052,9 +2202,10 @@
      "minutes": 60
     },
     {
-     "type": "mobility",
-     "title": "Mobility",
-     "minutes": 15
+     "type": "strength",
+     "title": "Scoliosis work",
+     "workout": "Scol",
+     "minutes": 30
     }
    ]
   },
@@ -2104,9 +2255,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength A",
-     "workout": "A",
-     "minutes": 50
+     "title": "Big lifts",
+     "workout": "Big",
+     "minutes": 45
     }
    ]
   },
@@ -2121,9 +2272,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength C",
-     "workout": "C",
-     "minutes": 30
+     "title": "Small muscles",
+     "workout": "Small",
+     "minutes": 25
     }
    ]
   },
@@ -2139,9 +2290,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength B",
-     "workout": "B",
-     "minutes": 50
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 35
     }
    ]
   },
@@ -2155,9 +2306,10 @@
      "minutes": 60
     },
     {
-     "type": "mobility",
-     "title": "Mobility",
-     "minutes": 15
+     "type": "strength",
+     "title": "Scoliosis work",
+     "workout": "Scol",
+     "minutes": 30
     }
    ]
   },
@@ -2207,9 +2359,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength A",
-     "workout": "A",
-     "minutes": 50
+     "title": "Big lifts",
+     "workout": "Big",
+     "minutes": 45
     }
    ]
   },
@@ -2224,9 +2376,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength C",
-     "workout": "C",
-     "minutes": 30
+     "title": "Small muscles",
+     "workout": "Small",
+     "minutes": 25
     }
    ]
   },
@@ -2242,9 +2394,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength B",
-     "workout": "B",
-     "minutes": 50
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 35
     }
    ]
   },
@@ -2258,9 +2410,10 @@
      "minutes": 45
     },
     {
-     "type": "mobility",
-     "title": "Mobility",
-     "minutes": 15
+     "type": "strength",
+     "title": "Scoliosis work",
+     "workout": "Scol",
+     "minutes": 30
     }
    ]
   },
@@ -2310,9 +2463,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength A",
-     "workout": "A",
-     "minutes": 40
+     "title": "Big lifts",
+     "workout": "Big",
+     "minutes": 35
     }
    ]
   },
@@ -2324,6 +2477,12 @@
      "type": "run",
      "title": "Easy run",
      "miles": 6
+    },
+    {
+     "type": "strength",
+     "title": "Small muscles",
+     "workout": "Small",
+     "minutes": 25
     }
    ]
   },
@@ -2338,9 +2497,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength B",
-     "workout": "B",
-     "minutes": 40
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
     }
    ]
   },
@@ -2354,9 +2513,10 @@
      "minutes": 45
     },
     {
-     "type": "mobility",
-     "title": "Mobility",
-     "minutes": 15
+     "type": "strength",
+     "title": "Scoliosis work",
+     "workout": "Scol",
+     "minutes": 30
     }
    ]
   },
@@ -2401,9 +2561,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength A",
-     "workout": "A",
-     "minutes": 40
+     "title": "Big lifts",
+     "workout": "Big",
+     "minutes": 35
     }
    ]
   },
@@ -2415,6 +2575,12 @@
      "type": "run",
      "title": "Easy run",
      "miles": 6
+    },
+    {
+     "type": "strength",
+     "title": "Small muscles",
+     "workout": "Small",
+     "minutes": 25
     }
    ]
   },
@@ -2429,9 +2595,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength B",
-     "workout": "B",
-     "minutes": 40
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
     }
    ]
   },
@@ -2445,9 +2611,10 @@
      "minutes": 45
     },
     {
-     "type": "mobility",
-     "title": "Mobility",
-     "minutes": 15
+     "type": "strength",
+     "title": "Scoliosis work",
+     "workout": "Scol",
+     "minutes": 30
     }
    ]
   },
@@ -2492,9 +2659,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength A",
-     "workout": "A",
-     "minutes": 40
+     "title": "Big lifts",
+     "workout": "Big",
+     "minutes": 35
     }
    ]
   },
@@ -2506,6 +2673,12 @@
      "type": "run",
      "title": "Easy run",
      "miles": 6
+    },
+    {
+     "type": "strength",
+     "title": "Small muscles",
+     "workout": "Small",
+     "minutes": 25
     }
    ]
   },
@@ -2520,9 +2693,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength B",
-     "workout": "B",
-     "minutes": 40
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
     }
    ]
   },
@@ -2536,9 +2709,10 @@
      "minutes": 45
     },
     {
-     "type": "mobility",
-     "title": "Mobility",
-     "minutes": 15
+     "type": "strength",
+     "title": "Scoliosis work",
+     "workout": "Scol",
+     "minutes": 30
     }
    ]
   },
@@ -2583,9 +2757,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength A",
-     "workout": "A",
-     "minutes": 40
+     "title": "Big lifts",
+     "workout": "Big",
+     "minutes": 35
     }
    ]
   },
@@ -2597,6 +2771,12 @@
      "type": "bike",
      "title": "Bike/incline",
      "minutes": 45
+    },
+    {
+     "type": "strength",
+     "title": "Small muscles",
+     "workout": "Small",
+     "minutes": 25
     }
    ]
   },
@@ -2611,9 +2791,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength B",
-     "workout": "B",
-     "minutes": 40
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
     }
    ]
   },
@@ -2627,9 +2807,10 @@
      "minutes": 30
     },
     {
-     "type": "mobility",
-     "title": "Mobility",
-     "minutes": 15
+     "type": "strength",
+     "title": "Scoliosis work",
+     "workout": "Scol",
+     "minutes": 30
     }
    ]
   },
@@ -2674,9 +2855,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength A",
-     "workout": "A",
-     "minutes": 40
+     "title": "Big lifts",
+     "workout": "Big",
+     "minutes": 35
     }
    ]
   },
@@ -2688,6 +2869,12 @@
      "type": "run",
      "title": "Easy run",
      "miles": 6
+    },
+    {
+     "type": "strength",
+     "title": "Small muscles",
+     "workout": "Small",
+     "minutes": 25
     }
    ]
   },
@@ -2702,9 +2889,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength B",
-     "workout": "B",
-     "minutes": 40
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
     }
    ]
   },
@@ -2718,9 +2905,10 @@
      "minutes": 45
     },
     {
-     "type": "mobility",
-     "title": "Mobility",
-     "minutes": 15
+     "type": "strength",
+     "title": "Scoliosis work",
+     "workout": "Scol",
+     "minutes": 30
     }
    ]
   },
@@ -2765,9 +2953,9 @@
     },
     {
      "type": "strength",
-     "title": "Strength A",
-     "workout": "A",
-     "minutes": 40
+     "title": "Big lifts",
+     "workout": "Big",
+     "minutes": 35
     }
    ]
   },
@@ -2779,6 +2967,12 @@
      "type": "run",
      "title": "Easy run",
      "miles": 6
+    },
+    {
+     "type": "strength",
+     "title": "Small muscles",
+     "workout": "Small",
+     "minutes": 25
     }
    ]
   },
@@ -2788,9 +2982,9 @@
    "items": [
     {
      "type": "strength",
-     "title": "Strength B",
-     "workout": "B",
-     "minutes": 40
+     "title": "Athleticism, no jumps",
+     "workout": "AthlNJ",
+     "minutes": 25
     }
    ]
   },
@@ -2804,9 +2998,10 @@
      "minutes": 45
     },
     {
-     "type": "mobility",
-     "title": "Mobility",
-     "minutes": 15
+     "type": "strength",
+     "title": "Scoliosis work",
+     "workout": "Scol",
+     "minutes": 30
     }
    ]
   },
@@ -2851,8 +3046,8 @@
     },
     {
      "type": "strength",
-     "title": "Strength A",
-     "workout": "A",
+     "title": "Big lifts",
+     "workout": "Big",
      "detail": "light, 80% of usual weights"
     }
    ]
@@ -2889,9 +3084,10 @@
      "minutes": 30
     },
     {
-     "type": "mobility",
-     "title": "Mobility",
-     "minutes": 15
+     "type": "strength",
+     "title": "Scoliosis work",
+     "workout": "Scol",
+     "minutes": 30
     }
    ]
   },
@@ -2936,8 +3132,8 @@
     },
     {
      "type": "strength",
-     "title": "Strength A",
-     "workout": "A",
+     "title": "Big lifts",
+     "workout": "Big",
      "detail": "light, 80% of usual weights"
     }
    ]
@@ -2974,9 +3170,10 @@
      "minutes": 30
     },
     {
-     "type": "mobility",
-     "title": "Mobility",
-     "minutes": 15
+     "type": "strength",
+     "title": "Scoliosis work",
+     "workout": "Scol",
+     "minutes": 30
     }
    ]
   },

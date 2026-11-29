@@ -34,9 +34,10 @@ def period(d):
     return 'tp'
 
 # ---- items ----
-def A(m=None, light=False): return dict(type='strength', title='Strength A', workout='A', **({'minutes': m} if m else {}), **({'detail': 'light, 80% of usual weights'} if light else {}))
-def B(m): return dict(type='strength', title='Strength B', workout='B', minutes=m)
-def C(m): return dict(type='strength', title='Strength C', workout='C', minutes=m)
+def BIG(m=None, light=False): return dict(type='strength', title='Big lifts', workout='Big', **({'minutes': m} if m else {}), **({'detail': 'light, 80% of usual weights'} if light else {}))
+def SM(m): return dict(type='strength', title='Small muscles', workout='Small', minutes=m)
+def ATH(m): return dict(type='strength', title='Athleticism', workout='Athl', minutes=m)
+def ATH_NJ(m): return dict(type='strength', title='Athleticism, no jumps', workout='AthlNJ', minutes=m)
 def easy(mi, strides=False): return dict(type='run', title='Easy run', miles=mi, **({'detail': '+ strides'} if strides else {}))
 def run(mi, strides=False): return dict(type='run', title='Run', miles=mi, **({'detail': '+ strides'} if strides else {}))
 def hills(mi, reps): return dict(type='run', title='Hills', miles=mi, detail=reps)
@@ -47,34 +48,35 @@ def long(mi, hm, fuel=None):
 def bike(m): return dict(type='bike', title='Bike/incline', minutes=m)
 def hike(m): return dict(type='hike', title='Hike', minutes=m)
 
-def mob(m=15): return dict(type='mobility', title='Mobility', minutes=m)
-def fri(m): return [bike(m), mob()]
+def sco(): return dict(type='strength', title='Scoliosis work', workout='Scol', minutes=30)
+def fri(m): return [bike(m), sco()]
 
-# Each week, Tuesday to Sunday (Monday is the one rest day). Friday is low impact: bike or incline walk, then mobility.
+# Each week, Tuesday to Sunday (Monday is the one rest day). Friday is low impact: bike or incline walk, then scoliosis
+# work. Lifting: big lifts Tuesday, small muscles Wednesday, athleticism Thursday.
 W = [
  # wk, [Tue, Wed, Thu, Fri, Sat (long run), Sun]
- (1, [[A(55), easy(3)], [C(55), easy(2)], [B(55), run(3, True)], fri(45), [long(5, '1:00')], [hike(75)]]),
- (2, [[A(55), easy(3)], [C(55), easy(3)], [B(55), run(3, True)], fri(45), [long(6, '1:12')], [hike(90)]]),
- (3, [[A(55), easy(4)], [C(55), easy(3)], [B(55), run(3, True)], fri(60), [long(7, '1:24')], [hike(90)]]),
- (4, [[A(55), easy(3)], [C(55), easy(2)], [B(55), run(2, True)], fri(45), [long(5, '1:00')], [hike(60)]]),
- (5, [[A(55), easy(4)], [C(55), easy(3)], [B(55), run(4, True)], fri(60), [long(8, '1:36', 30)], [hike(90)]]),
- (6, [[A(55), easy(4)], [C(55), easy(4)], [B(55), run(4, True)], fri(60), [long(9, '1:48', 30)], [hike(90)]]),
- (7, [[hills(5, '6×60 s'), A(50)], [easy(5), C(30)], [easy(4, True), B(50)], fri(60), [long(10, '2:00', 30)], [hike(90)]]),
- (8, [[hills(6, '7×60 s'), A(50)], [easy(5), C(30)], [easy(4, True), B(50)], fri(60), [long(11, '2:12', 30)], [hike(90)]]),
- (9, [[hills(6, '8×75 s'), A(50)], [easy(6), C(30)], [easy(4, True), B(50)], fri(60), [long(12, '2:24', 30)], [hike(90)]]),
- (10, [[hills(6, '6×60 s'), A(50)], [bike(45), C(30)], [easy(4, True), B(50)], fri(45), [long(9, '1:48', 30)], [hike(60)]]),
- (11, [[hills(6, '8×90 s'), A(50)], [easy(6), C(30)], [easy(4, True), B(50)], fri(60), [long(13, '2:36', 40)], [easy(3), hike(60)]]),
- (12, [[hills(7, '9×90 s'), A(50)], [easy(6), C(30)], [easy(4, True), B(50)], fri(60), [long(14, '2:48', 40)], [easy(4), hike(60)]]),
- (13, [[hills(7, '10×90 s'), A(50)], [easy(6), C(30)], [easy(4, True), B(50)], fri(60), [long(15, '3:00', 40)], [easy(5), hike(60)]]),
- (14, [[hills(6, '6×75 s'), A(50)], [bike(45), C(30)], [easy(4, True), B(50)], fri(45), [long(11, '2:12', 40)], [easy(4), hike(60)]]),
- (15, [[steady(7, '2×10 min'), A(40)], [easy(6)], [easy(3), B(40)], fri(45), [long(18, '3:36', 50)], [easy(6)]]),
- (16, [[hills(7, '8×90 s'), A(40)], [easy(6)], [easy(3), B(40)], fri(45), [long(20, '4:00', 50)], [easy(6)]]),
- (17, [[steady(8, '2×15 min'), A(40)], [easy(6)], [easy(3), B(40)], fri(45), [long(20, '4:00', 50)], [easy(8)]]),
- (18, [[hills(6, '6×60 s'), A(40)], [bike(45)], [easy(4), B(40)], fri(30), [long(13, '2:36', 50)], [easy(4)]]),
- (19, [[steady(8, '3×12 min'), A(40)], [easy(6)], [easy(3), B(40)], fri(45), [long(22, '4:24', 50)], [easy(8)]]),
- (20, [[hills(8, '8×90 s'), A(40)], [easy(6)], [B(40)], fri(45), [long(24, '4:48', 50)], [easy(6)]]),
- (21, [[easy(6, True), A(light=True)], [easy(5)], [easy(3)], fri(30), [long(14, '2:48', 50)], [easy(4)]]),
- (22, [[easy(5, True), A(light=True)], [easy(4)], [easy(3)], fri(30), [long(8, '1:36', 30)], [hike(45)]]),
+ (1, [[BIG(50), easy(3)], [SM(25), easy(2)], [ATH(35), run(3, True)], fri(45), [long(5, '1:00')], [hike(75)]]),
+ (2, [[BIG(50), easy(3)], [SM(25), easy(3)], [ATH(35), run(3, True)], fri(45), [long(6, '1:12')], [hike(90)]]),
+ (3, [[BIG(50), easy(4)], [SM(25), easy(3)], [ATH(35), run(3, True)], fri(60), [long(7, '1:24')], [hike(90)]]),
+ (4, [[BIG(50), easy(3)], [SM(25), easy(2)], [ATH(35), run(2, True)], fri(45), [long(5, '1:00')], [hike(60)]]),
+ (5, [[BIG(50), easy(4)], [SM(25), easy(3)], [ATH(35), run(4, True)], fri(60), [long(8, '1:36', 30)], [hike(90)]]),
+ (6, [[BIG(50), easy(4)], [SM(25), easy(4)], [ATH(35), run(4, True)], fri(60), [long(9, '1:48', 30)], [hike(90)]]),
+ (7, [[hills(5, '6×60 s'), BIG(45)], [easy(5), SM(25)], [easy(4, True), ATH(35)], fri(60), [long(10, '2:00', 30)], [hike(90)]]),
+ (8, [[hills(6, '7×60 s'), BIG(45)], [easy(5), SM(25)], [easy(4, True), ATH(35)], fri(60), [long(11, '2:12', 30)], [hike(90)]]),
+ (9, [[hills(6, '8×75 s'), BIG(45)], [easy(6), SM(25)], [easy(4, True), ATH(35)], fri(60), [long(12, '2:24', 30)], [hike(90)]]),
+ (10, [[hills(6, '6×60 s'), BIG(45)], [bike(45), SM(25)], [easy(4, True), ATH(35)], fri(45), [long(9, '1:48', 30)], [hike(60)]]),
+ (11, [[hills(6, '8×90 s'), BIG(45)], [easy(6), SM(25)], [easy(4, True), ATH(35)], fri(60), [long(13, '2:36', 40)], [easy(3), hike(60)]]),
+ (12, [[hills(7, '9×90 s'), BIG(45)], [easy(6), SM(25)], [easy(4, True), ATH(35)], fri(60), [long(14, '2:48', 40)], [easy(4), hike(60)]]),
+ (13, [[hills(7, '10×90 s'), BIG(45)], [easy(6), SM(25)], [easy(4, True), ATH(35)], fri(60), [long(15, '3:00', 40)], [easy(5), hike(60)]]),
+ (14, [[hills(6, '6×75 s'), BIG(45)], [bike(45), SM(25)], [easy(4, True), ATH(35)], fri(45), [long(11, '2:12', 40)], [easy(4), hike(60)]]),
+ (15, [[steady(7, '2×10 min'), BIG(35)], [easy(6), SM(25)], [easy(3), ATH(30)], fri(45), [long(18, '3:36', 50)], [easy(6)]]),
+ (16, [[hills(7, '8×90 s'), BIG(35)], [easy(6), SM(25)], [easy(3), ATH(30)], fri(45), [long(20, '4:00', 50)], [easy(6)]]),
+ (17, [[steady(8, '2×15 min'), BIG(35)], [easy(6), SM(25)], [easy(3), ATH(30)], fri(45), [long(20, '4:00', 50)], [easy(8)]]),
+ (18, [[hills(6, '6×60 s'), BIG(35)], [bike(45), SM(25)], [easy(4), ATH(30)], fri(30), [long(13, '2:36', 50)], [easy(4)]]),
+ (19, [[steady(8, '3×12 min'), BIG(35)], [easy(6), SM(25)], [easy(3), ATH(30)], fri(45), [long(22, '4:24', 50)], [easy(8)]]),
+ (20, [[hills(8, '8×90 s'), BIG(35)], [easy(6), SM(25)], [ATH_NJ(25)], fri(45), [long(24, '4:48', 50)], [easy(6)]]),
+ (21, [[easy(6, True), BIG(light=True)], [easy(5)], [easy(3)], fri(30), [long(14, '2:48', 50)], [easy(4)]]),
+ (22, [[easy(5, True), BIG(light=True)], [easy(4)], [easy(3)], fri(30), [long(8, '1:36', 30)], [hike(45)]]),
 ]
 WEEKS = [  # number, miles, long, goal lb
  (1,13,'5 mi',215.5),(2,15,'6 mi',214.5),(3,17,'7 mi',213),(4,12,'5 mi',211.5),(5,19,'8 mi',210),(6,21,'9 mi',208.5),
@@ -121,37 +123,50 @@ for date, items, tgt, label in race:
 
 # ---- strength workouts (from the backs) ----
 def ex(name, rx, sets): return dict(name=name, prescription=rx, sets=sets)
-A_p1 = [ex('Trap-bar deadlift, high handles', '4 × 5', 4), ex('Rear-foot-elevated split squat', '3 × 8 / leg', 3), ex('Step-up, 12–16 in box', '3 × 8 / leg', 3),
-        ex('Hip thrust', '3 × 8', 3), ex('Single-leg calf raise', '3 × 12 / leg', 3), ex('Suitcase carry, 40 yd', '3 / hand', 3), ex('Side plank, 30–45 s', '2 / side', 2)]
-A_p2 = [ex('Trap-bar deadlift, high handles', '4 × 4–5', 4), ex('Rear-foot-elevated split squat', '3 × 6 / leg', 3), ex('Step-up, 12–16 in box', '3 × 8 / leg', 3),
-        ex('Hip thrust', '3 × 8', 3), ex('Single-leg calf raise', '3 × 12 / leg', 3), ex('Suitcase carry, 40 yd', '3 / hand', 3), ex('Side plank, 30–45 s', '2 / side', 2),
-        ex('Pogo hops', '3 × 20', 3), ex('Low box jump', '3 × 5', 3)]
-A_p3 = [ex('Trap-bar deadlift, high handles', '2 × 4–5', 2), ex('Rear-foot-elevated split squat', '2 × 6 / leg', 2), ex('Step-up, 12–16 in box', '2 × 8 / leg', 2),
-        ex('Hip thrust', '2 × 8', 2), ex('Single-leg calf raise', '2 × 12 / leg', 2), ex('Suitcase carry, 40 yd', '2 / hand', 2), ex('Side plank, 30–45 s', '2 / side', 2),
-        ex('Pogo hops', '2 × 20', 2), ex('Low box jump', '2 × 5', 2)]
-A_tp = [ex('Trap-bar deadlift, high handles', '2 × 5', 2), ex('Rear-foot-elevated split squat', '2 × 6 / leg', 2), ex('Step-up, 12–16 in box', '2 × 8 / leg', 2),
-        ex('Hip thrust', '2 × 8', 2), ex('Single-leg calf raise', '2 × 12 / leg', 2), ex('Suitcase carry, 40 yd', '2 / hand', 2), ex('Side plank, 30–45 s', '2 / side', 2)]
-def B_list(n, nordic):
-    curl = '6–8, Nordic' if nordic else '6–8, slider'
-    return [ex('Single-leg Romanian deadlift', f'{n} × 8 / leg', n), ex('Goblet squat to box, or belt squat', f'{n} × 8–10', n), ex('Lateral step-down, 6–8 in', f'{n} × 10 / leg', n),
-            ex('Hamstring curl', f'{n} × {curl}', n), ex('Seated calf raise', f'{n} × 15', n), ex('Pallof press', f'{n} × 10 / side', n), ex('Copenhagen plank, 20 s', '2 / side', 2), ex('Tibialis raise', '2 × 20', 2)]
-C_p1 = [ex('Chest-supported row', '4 × 10', 4), ex('Half-kneeling one-arm cable row', '3 × 10 / arm', 3), ex('Half-kneeling landmine press', '3 × 8 / arm', 3),
-        ex('Neutral-grip lat pulldown', '3 × 10', 3), ex('Push-up, stop 2 short of failure', '3 sets', 3), ex('Face pull', '3 × 15', 3), ex('Dead bug', '3 × 8 / side', 3), ex('Farmer carry, 40 yd', '3', 3)]
-C_p2 = [ex('Chest-supported row', '2–3 × 10', 3), ex('Half-kneeling landmine press', '2–3 × 8 / arm', 3), ex('Face pull', '2–3 × 15', 3), ex('Dead bug', '2–3 × 8 / side', 3)]
-SET_NOTE = 'Stop every set with 2–3 reps in reserve. Start single-side work on your weaker side and match the reps. End the set when your form changes.'
+BIG_p1 = [ex('Trap-bar deadlift, high handles', '4 × 5', 4), ex('Rear-foot split squat', '3 × 8 ea', 3), ex('Hip thrust', '3 × 8', 3),
+          ex('Chest-supported row', '4 × 8', 4), ex('Landmine press, half-kneeling', '3 × 8 ea', 3), ex('Lat pulldown, neutral grip', '3 × 10', 3)]
+BIG_p2 = [ex('Trap-bar deadlift, high handles', '4 × 4–5', 4), ex('Rear-foot split squat', '3 × 6 ea', 3), ex('Hip thrust', '3 × 8', 3),
+          ex('Chest-supported row', '3 × 8', 3), ex('Landmine press, half-kneeling', '3 × 8 ea', 3), ex('Lat pulldown, neutral grip', '3 × 8', 3)]
+BIG_p3 = [ex('Trap-bar deadlift, high handles', '2 × 4–5', 2), ex('Rear-foot split squat', '2 × 6 ea', 2), ex('Hip thrust', '2 × 8', 2),
+          ex('Chest-supported row', '2 × 8', 2), ex('Landmine press, half-kneeling', '2 × 8 ea', 2), ex('Lat pulldown, neutral grip', '2 × 8', 2)]
+BIG_tp = [ex('Trap-bar deadlift, high handles', '2 × 5', 2), ex('Rear-foot split squat', '2 × 6 ea', 2), ex('Chest-supported row', '2 × 8', 2)]
+def SM_list(n):
+    return [ex('Glute med raise, down and back', f'{n} × 15 ea', n), ex('External rotation, band', f'{n} × 15 ea', n), ex('Face pull', f'{n} × 15', n),
+            ex('Seated calf raise', f'{n} × 15', n), ex('Tibialis raise', '2 × 20', 2), ex('Copenhagen plank, 20 s', '2 ea', 2),
+            ex('Short-foot + toe yoga', '2 × 10', 2), ex('Neck: chin tuck, 4-way hold', '2 rounds', 2)]
+ATH_p1 = [ex('Pogo hops', '2 × 15', 2), ex('Snap-down to stick', '3 × 5', 3), ex('Lateral bound, stick', '2 × 5 ea', 2), ex('Balance reach, 3 ways', '2 × 5 ea', 2),
+          ex('Single-leg RDL', '3 × 8 ea', 3), ex('Lateral step-down', '3 × 10 ea', 3), ex('Hamstring curl', '3 × 6–8 slider', 3), ex('Single-leg calf raise', '3 × 12 ea', 3)]
+ATH_p2 = [ex('Pogo hops', '3 × 20', 3), ex('Snap-down to stick', '2 × 5', 2), ex('Lateral bound, stick', '3 × 5 ea', 3), ex('Low box jump', '3 × 5', 3),
+          ex('Balance reach, 3 ways', '2 × 5 ea', 2), ex('Single-leg RDL', '3 × 8 ea', 3), ex('Lateral step-down', '3 × 10 ea', 3), ex('Hamstring curl', '3 × 6–8 Nordic', 3),
+          ex('Single-leg calf raise', '3 × 12 ea', 3)]
+ATH_p3 = [ex('Pogo hops', '2 × 20', 2), ex('Snap-down to stick', '2 × 5', 2), ex('Lateral bound, stick', '2 × 5 ea', 2), ex('Low box jump', '2 × 5', 2),
+          ex('Balance reach, 3 ways', '2 × 5 ea', 2), ex('Single-leg RDL', '2 × 8 ea', 2), ex('Lateral step-down', '2 × 10 ea', 2), ex('Hamstring curl', '2 × 6–8 Nordic', 2),
+          ex('Single-leg calf raise', '2 × 12 ea', 2)]
+# "No jumps" (Apr 15): Phase 3 without the jumps (pogo hops, lateral bounds, box jumps).
+ATH_nj = [e for e in ATH_p3 if e['name'] not in ('Pogo hops', 'Lateral bound, stick', 'Low box jump')]
+def SCO_list(n):
+    return [ex('Side-lying rib breathing', '2 × 10', 2), ex('One-arm cable row, kneeling', f'{n} × 10 ea', n), ex('Pallof press', f'{n} × 10 ea', n),
+            ex('Side plank, 30 s', f'{n} ea', n), ex('Bird-dog, 5 s hold', '2 × 8 ea', 2), ex('Dead bug', f'{n} × 8 ea', n), ex('Suitcase carry, 40 yd', f'{n} ea', n),
+            ex('Dead hang', '3 × 20–30 s', 3)]
+SET_NOTE = 'ea = each side. Stop big lifts 2–3 reps short of failure. Weaker side first, match reps. Rest fully between jump sets.'
 workouts = {
- 'A': dict(name='Strength A', focus='Legs', notes=[SET_NOTE, 'Add pogo hops and low box jumps (Phase 2 on) only if your back allows.'], versions=[
-    dict(label='Phase 1', start='2026-11-30', end='2027-01-10', exercises=A_p1),
-    dict(label='Phase 2', start='2027-01-11', end='2027-03-07', exercises=A_p2),
-    dict(label='Phase 3', start='2027-03-08', end='2027-04-18', exercises=A_p3),
-    dict(label='Taper', start='2027-04-19', end='2027-05-09', note='Light: 80% of your usual weights.', exercises=A_tp)]),
- 'B': dict(name='Strength B', focus='Single-leg, trunk', notes=[SET_NOTE], versions=[
-    dict(label='Phase 1', start='2026-11-30', end='2027-01-10', exercises=B_list(3, False)),
-    dict(label='Phase 2', start='2027-01-11', end='2027-03-07', exercises=B_list(3, True)),
-    dict(label='Phase 3', start='2027-03-08', end='2027-05-09', exercises=B_list(2, True))]),
- 'C': dict(name='Strength C', focus='Upper body, trunk', notes=[SET_NOTE], versions=[
-    dict(label='Phase 1', start='2026-11-30', end='2027-01-10', exercises=C_p1),
-    dict(label='Phase 2', start='2027-01-11', end='2027-05-09', exercises=C_p2)]),
+ 'Big': dict(name='Big lifts', short='Big', focus='Tuesday · heavy', notes=[SET_NOTE], versions=[
+    dict(label='Phase 1', start='2026-11-30', end='2027-01-10', exercises=BIG_p1),
+    dict(label='Phase 2', start='2027-01-11', end='2027-03-07', exercises=BIG_p2),
+    dict(label='Phase 3', start='2027-03-08', end='2027-04-18', exercises=BIG_p3),
+    dict(label='Taper', start='2027-04-19', end='2027-05-09', note='Light: 80% of your usual weights.', exercises=BIG_tp)]),
+ 'Small': dict(name='Small muscles', short='Small', focus='Wednesday · light', notes=[SET_NOTE], versions=[
+    dict(label='Phase 1–2', start='2026-11-30', end='2027-03-07', exercises=SM_list(3)),
+    dict(label='Phase 3', start='2027-03-08', end='2027-04-18', exercises=SM_list(2))]),
+ 'Athl': dict(name='Athleticism', short='Athl', focus='Thursday · jumps first', notes=[SET_NOTE, 'Thursday adds low box jumps and more pogo hops from Phase 2, if your back allows.'], versions=[
+    dict(label='Phase 1', start='2026-11-30', end='2027-01-10', exercises=ATH_p1),
+    dict(label='Phase 2', start='2027-01-11', end='2027-03-07', exercises=ATH_p2),
+    dict(label='Phase 3', start='2027-03-08', end='2027-04-18', exercises=ATH_p3)]),
+ 'AthlNJ': dict(name='Athleticism, no jumps', short='Athl', focus='Thursday, Apr 15', notes=[SET_NOTE], versions=[
+    dict(label='Phase 3, no jumps', start='2027-04-12', end='2027-04-18', exercises=ATH_nj)]),
+ 'Scol': dict(name='Scoliosis work', short='Scol', focus='Friday · until the PT plan', notes=[SET_NOTE], versions=[
+    dict(label='Phase 1–2', start='2026-11-30', end='2027-03-07', exercises=SCO_list(3)),
+    dict(label='Phase 3 and taper', start='2027-03-08', end='2027-05-09', exercises=SCO_list(2))]),
 }
 
 weeks = []
@@ -161,23 +176,23 @@ for n, miles, lng, goal in WEEKS:
     weeks.append(w)
 
 phases = [
- dict(name='Phase 1 · Base', start='2026-11-30', end='2027-01-10', summary='Build the habit, set your baselines, lift three times a week. The long run grows to 9 miles.'),
+ dict(name='Phase 1 · Base', start='2026-11-30', end='2027-01-10', summary='Build the habit, set your baselines, four short lifting days a week. The long run grows to 9 miles.'),
  dict(name='Phase 2 · Build', start='2027-01-11', end='2027-03-07', summary='Tuesday hills, run before you lift, more food. Long runs reach 3 hours; Sunday runs start.'),
  dict(name='Phase 3 · Peak', start='2027-03-08', end='2027-04-18', summary='Back-to-back weekends. Biggest runs Apr 10 and 17. The deficit ends Mar 28.'),
  dict(name='Taper and race', start='2027-04-19', end='2027-05-09', summary='Miles drop, keep the strides. Race Saturday, May 8.'),
 ]
 
-spine = dict(name='Spine routine', minutes=15, when='Before every session', steps=[
+spine = dict(name='Spine routine', minutes=15, when='Daily, before any session', daily=True, steps=[
  'Side-rib breathing into your left ribs: 10 breaths, 5 s in, 7 s out', 'Cat-camel: 10 slow reps', 'Side-lying open book: 8 each side',
  "Child's pose side reach: 3 × 30 s each way, one extra to the right", 'Dead hang: 3 × 20–30 s', 'Bird-dog: 6 each side, 5 s holds',
  'Half-kneeling hip flexor stretch: 45 s each side'])
 
 effort = [
- dict(term='Easy', meaning='Full sentences, about 120–140 bpm. Walk hills that break the talk test.'),
- dict(term='Strides', meaning='4–6 × 20 s, fast but relaxed, full recovery.'),
- dict(term='Hills', meaning='60–90 s uphill at 7 out of 10. Walk back down.'),
- dict(term='Steady', meaning='10–15 min blocks, comfortably hard. 3 min easy between.'),
- dict(term='Long run', meaning='Easy all the way. Power-hike the climbs.'),
+ dict(term='Easy', meaning='Full sentences, about 120–140 bpm.'),
+ dict(term='Strides', meaning='4–6 × 20 s, fast but relaxed.'),
+ dict(term='Hills', meaning='60–90 s uphill at 7/10. Walk down.'),
+ dict(term='Steady', meaning='10–15 min comfortably hard, 3 min easy between.'),
+ dict(term='Long run', meaning='Easy. Power-hike the climbs.'),
 ]
 
 CHANGE = ['Weight over 0.5 lb a week behind for two weeks: cut 150 kcal. Losing over 2 lb a week: add 200.',
@@ -189,8 +204,8 @@ TIMING = ['Four meals a day, 45–55 g of protein each.', '30–60 g of carbs on
  'On runs over 90 minutes, take carbs every hour. They count toward the day.', 'Eat a meal with 40 g or more of protein within two hours after training.']
 notes = [
  dict(title='When to change the plan', bullets=CHANGE),
- dict(title='This month', start='2026-11-30', end='2026-12-31', bullets=['Monday is your one rest day. Friday is low impact: bike or incline walk, then mobility.',
-   'Lift before you run. Strength is the priority while mileage is low.', 'Every run is easy: full sentences. Walk hills that break the talk test.',
+ dict(title='This month', start='2026-11-30', end='2026-12-31', bullets=['Monday is your one rest day. Friday is low impact: bike or incline walk, then scoliosis work.',
+   'Lift before you run. Do jumps first, fresh, after a warm-up.', 'Every run is easy: full sentences. Walk hills that break the talk test.',
    'The week of Dec 21 is a down week. Do not add miles.', 'Weigh every morning, compare weekly averages. Weigh and log your food for four weeks.',
    'On snow or ice, wear traction devices and run by time, not miles.']),
  dict(title='Set your baseline by Dec 13', start='2026-11-30', end='2026-12-13', bullets=['Orthopedic spine visit and a new standing X-ray.',
@@ -198,15 +213,17 @@ notes = [
  dict(title='This month', start='2027-01-01', end='2027-01-31', bullets=['Through Jan 10, keep the December pattern. From Jan 11, run before you lift.',
    'Long runs over 90 minutes (Jan 2 on): take 30 g of carbs an hour.', 'Tuesday hills from Jan 12: hard but controlled, 7 out of 10. Walk back down.',
    'Food goes up to about 3,000 kcal a day on Jan 11. Eat it.', 'Register for the race and check its cutoff time.']),
- dict(title='This month', start='2027-02-01', end='2027-02-28', bullets=['The week of Feb 1 is a down week: Wednesday is bike and Strength C, no run.',
-   'Long runs build to 3:00 on Feb 27.', 'From Feb 13: 40 g of carbs an hour, and Sunday adds an easy run.', 'Add pogo hops and low box jumps to Strength A if your back allows.',
+ dict(title='This month', start='2027-02-01', end='2027-02-28', bullets=['The week of Feb 1 is a down week: Wednesday is bike and small muscles, no run.',
+   'Long runs build to 3:00 on Feb 27.', 'From Feb 13: 40 g of carbs an hour, and Sunday adds an easy run.', 'Thursday adds low box jumps and more pogo hops, if your back allows.',
    'Treadmill hills at 4–8% are fine. Keep treadmill long runs under 90 minutes.', 'Feb 27: first 3-hour long run. Carry two flasks and your own gels.',
    'Film yourself running from behind. Compare left and right side-plank times.', 'Confirm your race entry and the cutoff time.']),
  dict(title='This month', start='2027-03-01', end='2027-03-31', bullets=['The week of Mar 1 is a down week. Peak starts Mar 8.', 'Saturday long runs pass 3 hours. Sunday runs go on rolling trail, on tired legs.',
    'Run every long run in the Southern Kettle Moraine. Include the Nordic loop.', 'Take 50 g of carbs an hour. Practice aid-station food. Do a sweat test.',
    'The deficit ends Mar 28. If you are above 203 lb, do not extend it.', 'Strength drops to two sets. Never lift to soreness.', 'Repeat your bloodwork this month.']),
  dict(title='This month', start='2027-04-01', end='2027-04-30', bullets=['Eat at maintenance all month. No deficit.', 'Apr 10 is 22 miles. Apr 17 is 24 miles, the longest run.',
-   'Rehearse race day on Apr 17: breakfast, vest, shoes, fueling.', 'Taper starts Apr 19. Miles drop. Keep the strides.', 'One light strength session a week, on Tuesday, at 80% of your usual weights.']),
+   'Rehearse race day on Apr 17: breakfast, vest, shoes, fueling.', 'Taper starts Apr 19. Miles drop. Keep the strides.', 'Taper: light big lifts Tuesday at 80% of usual weights, plus Friday scoliosis work.']),
+ dict(title='Lifting in the taper', start='2027-04-19', end='2027-05-09', bullets=['Big lifts at 80% of usual weights; no small-muscle or athleticism days.',
+   'Light big lifts Tuesday, Apr 27. Scoliosis work Friday, Apr 30. Nothing in race week.']),
  dict(title='This month', start='2027-05-01', end='2027-05-09', bullets=['Race week: no strength work. Friday is rest or a 15-minute shakeout.', 'Thursday and Friday: carb load. Expect the scale to jump 3–4 lb.',
    'Nothing new on race day: shoes, vest, socks and food have all done a long run.', 'After the race: two easy weeks at maintenance.', 'Then a 500 kcal deficit for about seven weeks reaches 10% around mid-July.']),
  dict(title='Food timing', bullets=TIMING),

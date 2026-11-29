@@ -22,7 +22,8 @@ export function TodayView({ date, setDate, today }: { date: string; setDate: (d:
   const log = logs[logKey(plan.id, date)] ?? {}
   const weekStart = week?.start ?? addDaysIso(date, -((new Date(`${date}T12:00:00`).getDay() + 6) % 7))
   const toRace = plan.race ? daysBetween(today, plan.race.date) : null
-  const training = !!day?.items.some((i) => i.type !== 'race')
+  // The routine shows before sessions, or every day when the plan says it's daily.
+  const training = !!day?.items.some((i) => i.type !== 'race') || (!!plan.routine?.daily && !!day)
 
   return (
     <div className="space-y-3">
