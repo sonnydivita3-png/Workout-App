@@ -21,15 +21,15 @@ test('today: check off a strength workout and a run, and it’s all still there 
 
   // Big lifts, Phase 1: tick an exercise and log a set.
   const a = page.getByRole('region', { name: 'Big lifts' })
-  await expect(a.getByText('Tuesday · heavy · Phase 1 · 0 of 6 exercises')).toBeVisible()
-  await a.getByRole('checkbox', { name: 'Trap-bar deadlift, high handles done' }).click()
+  await expect(a.getByText('Tuesday · heavy · Phase 1 · 0 of 7 exercises')).toBeVisible()
+  await a.getByRole('checkbox', { name: 'Trap-bar deadlift done' }).click()
   await a.getByRole('button', { name: /Trap-bar deadlift/ }).click()
-  await a.getByLabel('Trap-bar deadlift, high handles set 1 weight').fill('185')
-  await a.getByLabel('Trap-bar deadlift, high handles set 1 reps').fill('5')
-  await expect(a.getByText('1 of 6 exercises')).toBeVisible()
+  await a.getByLabel('Trap-bar deadlift set 1 weight').fill('185')
+  await a.getByLabel('Trap-bar deadlift set 1 reps').fill('5')
+  await expect(a.getByText('1 of 7 exercises')).toBeVisible()
 
   // Every exercise ticked marks the workout done.
-  for (const name of ['Rear-foot split squat', 'Hip thrust', 'Chest-supported row', 'Landmine press, half-kneeling', 'Lat pulldown, neutral grip']) {
+  for (const name of ['Rear-foot split squat', 'Hip thrust', 'Chest-supported row', 'Incline dumbbell press', 'Landmine press, kneeling', 'Lat pulldown']) {
     await a.getByRole('checkbox', { name: `${name} done` }).click()
   }
   await expect(a.getByRole('checkbox', { name: 'Big lifts done' })).toHaveAttribute('aria-checked', 'true')
@@ -46,7 +46,7 @@ test('today: check off a strength workout and a run, and it’s all still there 
   await page.getByLabel('Note').fill('Back 1/10')
 
   await page.reload()
-  await expect(page.getByRole('region', { name: 'Big lifts' }).getByText('6 of 6 exercises')).toBeVisible()
+  await expect(page.getByRole('region', { name: 'Big lifts' }).getByText('7 of 7 exercises')).toBeVisible()
   await expect(page.getByLabel('Easy run miles')).toHaveValue('3.2')
   await expect(page.getByLabel('Note')).toHaveValue('Back 1/10')
   const s = await saved(page)
@@ -79,7 +79,7 @@ test('skipping, rest days, other days and phases', async ({ page }) => {
   await page.getByRole('region', { name: 'Week 7' }).getByRole('button', { name: /^Jan 12:/ }).click()
   await expect(page.getByRole('heading', { name: 'Tue, Jan 12' })).toBeVisible()
   await expect(page.getByText('Hills 5 mi · 6×60 s')).toBeVisible()
-  await expect(page.getByRole('region', { name: 'Big lifts' }).getByText('Trap-bar deadlift, high handles')).toBeVisible()
+  await expect(page.getByRole('region', { name: 'Big lifts' }).getByText('Trap-bar deadlift')).toBeVisible()
   await expect(page.getByRole('region', { name: 'Big lifts' }).getByText('4 × 4–5')).toBeVisible()
   await expect(page.getByText('Phase 2 · Build')).toBeVisible()
 

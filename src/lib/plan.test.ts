@@ -74,13 +74,16 @@ describe('the Ice Age 50K plan file', () => {
   it('gives each strength day the phase’s version of its workout', () => {
     const names = (k: string, d: string) => workoutOn(plan, k, d)!.version.exercises.map((e) => e.name)
     expect(workoutOn(plan, 'Big', '2026-12-01')!.version.exercises).toEqual([
-      { name: 'Trap-bar deadlift, high handles', prescription: '4 × 5', sets: 4 }, { name: 'Rear-foot split squat', prescription: '3 × 8 ea', sets: 3 },
+      { name: 'Trap-bar deadlift', prescription: '4 × 5', sets: 4 }, { name: 'Rear-foot split squat', prescription: '3 × 8 ea', sets: 3 },
       { name: 'Hip thrust', prescription: '3 × 8', sets: 3 }, { name: 'Chest-supported row', prescription: '4 × 8', sets: 4 },
-      { name: 'Landmine press, half-kneeling', prescription: '3 × 8 ea', sets: 3 }, { name: 'Lat pulldown, neutral grip', prescription: '3 × 10', sets: 3 }])
+      { name: 'Incline dumbbell press', prescription: '3 × 8', sets: 3 }, { name: 'Landmine press, kneeling', prescription: '3 × 8 ea', sets: 3 },
+      { name: 'Lat pulldown', prescription: '3 × 10', sets: 3 }])
     expect(workoutOn(plan, 'Big', '2027-03-09')!.version.exercises[0]).toMatchObject({ prescription: '2 × 4–5', sets: 2 })
     expect(workoutOn(plan, 'Big', '2027-04-20')!.version).toMatchObject({ label: 'Taper', note: expect.stringContaining('80%') })
-    expect(names('Big', '2027-04-27')).toEqual(['Trap-bar deadlift, high handles', 'Rear-foot split squat', 'Chest-supported row'])
-    expect(names('Small', '2026-12-02')).toHaveLength(8)
+    expect(names('Big', '2027-04-27')).toEqual(['Trap-bar deadlift', 'Rear-foot split squat', 'Chest-supported row', 'Incline dumbbell press'])
+    expect(workoutOn(plan, 'Big', '2027-03-09')!.version.exercises.find((e) => e.name === 'Incline dumbbell press')).toMatchObject({ prescription: '2 × 8', sets: 2 })
+    expect(names('Small', '2026-12-02')).toHaveLength(9)
+    expect(workoutOn(plan, 'Small', '2027-03-10')!.version.exercises.at(-1)).toEqual({ name: 'Optional: curl + rope pushdown', prescription: '2 × 12–15', sets: 2 })
     expect(workoutOn(plan, 'Small', '2027-03-10')!.version.exercises[0]).toMatchObject({ prescription: '2 × 15 ea', sets: 2 })
     expect(names('Athl', '2026-12-03')).not.toContain('Low box jump')
     expect(names('Athl', '2027-01-14')).toContain('Low box jump')
