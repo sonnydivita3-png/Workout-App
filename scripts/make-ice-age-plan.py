@@ -182,10 +182,12 @@ phases = [
  dict(name='Taper and race', start='2027-04-19', end='2027-05-09', summary='Miles drop, keep the strides. Race Saturday, May 8.'),
 ]
 
-spine = dict(name='Spine routine', minutes=15, when='Daily, before any session', daily=True, steps=[
+spine = dict(name='Spine routine', minutes=20, when='Daily, before any session. The add-on every day but Monday.', daily=True, steps=[
  'Side-rib breathing into your left ribs: 10 breaths, 5 s in, 7 s out', 'Cat-camel: 10 slow reps', 'Side-lying open book: 8 each side',
  "Child's pose side reach: 3 × 30 s each way, one extra to the right", 'Dead hang: 3 × 20–30 s', 'Bird-dog: 6 each side, 5 s holds',
- 'Half-kneeling hip flexor stretch: 45 s each side'])
+ 'Half-kneeling hip flexor stretch: 45 s each side',
+ 'Add-on, 1 easy set each (skip Mondays): band external rotation 15 / arm', 'Add-on: band pull-apart 15', 'Add-on: chin tucks + neck holds',
+ 'Add-on: short-foot hold', 'Add-on: glute med raise 15 / side'])
 
 effort = [
  dict(term='Easy', meaning='Full sentences, about 120–140 bpm.'),

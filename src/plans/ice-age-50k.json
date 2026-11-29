@@ -909,8 +909,8 @@
  },
  "routine": {
   "name": "Spine routine",
-  "minutes": 15,
-  "when": "Daily, before any session",
+  "minutes": 20,
+  "when": "Daily, before any session. The add-on every day but Monday.",
   "daily": true,
   "steps": [
    "Side-rib breathing into your left ribs: 10 breaths, 5 s in, 7 s out",
@@ -919,7 +919,12 @@
    "Child's pose side reach: 3 × 30 s each way, one extra to the right",
    "Dead hang: 3 × 20–30 s",
    "Bird-dog: 6 each side, 5 s holds",
-   "Half-kneeling hip flexor stretch: 45 s each side"
+   "Half-kneeling hip flexor stretch: 45 s each side",
+   "Add-on, 1 easy set each (skip Mondays): band external rotation 15 / arm",
+   "Add-on: band pull-apart 15",
+   "Add-on: chin tucks + neck holds",
+   "Add-on: short-foot hold",
+   "Add-on: glute med raise 15 / side"
   ]
  },
  "effort": [
