@@ -123,17 +123,17 @@ for date, items, tgt, label in race:
 
 # ---- strength workouts (from the backs) ----
 def ex(name, rx, sets): return dict(name=name, prescription=rx, sets=sets)
-BIG_p1 = [ex('Trap-bar deadlift, high handles', '4 × 5', 4), ex('Rear-foot split squat', '3 × 8 ea', 3), ex('Hip thrust', '3 × 8', 3),
-          ex('Chest-supported row', '4 × 8', 4), ex('Landmine press, half-kneeling', '3 × 8 ea', 3), ex('Lat pulldown, neutral grip', '3 × 10', 3)]
-BIG_p2 = [ex('Trap-bar deadlift, high handles', '4 × 4–5', 4), ex('Rear-foot split squat', '3 × 6 ea', 3), ex('Hip thrust', '3 × 8', 3),
-          ex('Chest-supported row', '3 × 8', 3), ex('Landmine press, half-kneeling', '3 × 8 ea', 3), ex('Lat pulldown, neutral grip', '3 × 8', 3)]
-BIG_p3 = [ex('Trap-bar deadlift, high handles', '2 × 4–5', 2), ex('Rear-foot split squat', '2 × 6 ea', 2), ex('Hip thrust', '2 × 8', 2),
-          ex('Chest-supported row', '2 × 8', 2), ex('Landmine press, half-kneeling', '2 × 8 ea', 2), ex('Lat pulldown, neutral grip', '2 × 8', 2)]
-BIG_tp = [ex('Trap-bar deadlift, high handles', '2 × 5', 2), ex('Rear-foot split squat', '2 × 6 ea', 2), ex('Chest-supported row', '2 × 8', 2)]
+BIG_p1 = [ex('Trap-bar deadlift', '4 × 5', 4), ex('Rear-foot split squat', '3 × 8 ea', 3), ex('Hip thrust', '3 × 8', 3), ex('Chest-supported row', '4 × 8', 4),
+          ex('Incline dumbbell press', '3 × 8', 3), ex('Landmine press, kneeling', '3 × 8 ea', 3), ex('Lat pulldown', '3 × 10', 3)]
+BIG_p2 = [ex('Trap-bar deadlift', '4 × 4–5', 4), ex('Rear-foot split squat', '3 × 6 ea', 3), ex('Hip thrust', '3 × 8', 3), ex('Chest-supported row', '3 × 8', 3),
+          ex('Incline dumbbell press', '3 × 8', 3), ex('Landmine press, kneeling', '3 × 8 ea', 3), ex('Lat pulldown', '3 × 8', 3)]
+BIG_p3 = [ex('Trap-bar deadlift', '2 × 4–5', 2), ex('Rear-foot split squat', '2 × 6 ea', 2), ex('Hip thrust', '2 × 8', 2), ex('Chest-supported row', '2 × 8', 2),
+          ex('Incline dumbbell press', '2 × 8', 2), ex('Landmine press, kneeling', '2 × 8 ea', 2), ex('Lat pulldown', '2 × 8', 2)]
+BIG_tp = [ex('Trap-bar deadlift', '2 × 5', 2), ex('Rear-foot split squat', '2 × 6 ea', 2), ex('Chest-supported row', '2 × 8', 2), ex('Incline dumbbell press', '2 × 8', 2)]
 def SM_list(n):
     return [ex('Glute med raise, down and back', f'{n} × 15 ea', n), ex('External rotation, band', f'{n} × 15 ea', n), ex('Face pull', f'{n} × 15', n),
             ex('Seated calf raise', f'{n} × 15', n), ex('Tibialis raise', '2 × 20', 2), ex('Copenhagen plank, 20 s', '2 ea', 2),
-            ex('Short-foot + toe yoga', '2 × 10', 2), ex('Neck: chin tuck, 4-way hold', '2 rounds', 2)]
+            ex('Short-foot + toe yoga', '2 × 10', 2), ex('Neck: chin tuck, 4-way hold', '2 rounds', 2), ex('Optional: curl + rope pushdown', '2 × 12–15', 2)]
 ATH_p1 = [ex('Pogo hops', '2 × 15', 2), ex('Snap-down to stick', '3 × 5', 3), ex('Lateral bound, stick', '2 × 5 ea', 2), ex('Balance reach, 3 ways', '2 × 5 ea', 2),
           ex('Single-leg RDL', '3 × 8 ea', 3), ex('Lateral step-down', '3 × 10 ea', 3), ex('Hamstring curl', '3 × 6–8 slider', 3), ex('Single-leg calf raise', '3 × 12 ea', 3)]
 ATH_p2 = [ex('Pogo hops', '3 × 20', 3), ex('Snap-down to stick', '2 × 5', 2), ex('Lateral bound, stick', '3 × 5 ea', 3), ex('Low box jump', '3 × 5', 3),

@@ -329,7 +329,7 @@
      "end": "2027-01-10",
      "exercises": [
       {
-       "name": "Trap-bar deadlift, high handles",
+       "name": "Trap-bar deadlift",
        "prescription": "4 × 5",
        "sets": 4
       },
@@ -349,12 +349,17 @@
        "sets": 4
       },
       {
-       "name": "Landmine press, half-kneeling",
+       "name": "Incline dumbbell press",
+       "prescription": "3 × 8",
+       "sets": 3
+      },
+      {
+       "name": "Landmine press, kneeling",
        "prescription": "3 × 8 ea",
        "sets": 3
       },
       {
-       "name": "Lat pulldown, neutral grip",
+       "name": "Lat pulldown",
        "prescription": "3 × 10",
        "sets": 3
       }
@@ -366,7 +371,7 @@
      "end": "2027-03-07",
      "exercises": [
       {
-       "name": "Trap-bar deadlift, high handles",
+       "name": "Trap-bar deadlift",
        "prescription": "4 × 4–5",
        "sets": 4
       },
@@ -386,12 +391,17 @@
        "sets": 3
       },
       {
-       "name": "Landmine press, half-kneeling",
+       "name": "Incline dumbbell press",
+       "prescription": "3 × 8",
+       "sets": 3
+      },
+      {
+       "name": "Landmine press, kneeling",
        "prescription": "3 × 8 ea",
        "sets": 3
       },
       {
-       "name": "Lat pulldown, neutral grip",
+       "name": "Lat pulldown",
        "prescription": "3 × 8",
        "sets": 3
       }
@@ -403,7 +413,7 @@
      "end": "2027-04-18",
      "exercises": [
       {
-       "name": "Trap-bar deadlift, high handles",
+       "name": "Trap-bar deadlift",
        "prescription": "2 × 4–5",
        "sets": 2
       },
@@ -423,12 +433,17 @@
        "sets": 2
       },
       {
-       "name": "Landmine press, half-kneeling",
+       "name": "Incline dumbbell press",
+       "prescription": "2 × 8",
+       "sets": 2
+      },
+      {
+       "name": "Landmine press, kneeling",
        "prescription": "2 × 8 ea",
        "sets": 2
       },
       {
-       "name": "Lat pulldown, neutral grip",
+       "name": "Lat pulldown",
        "prescription": "2 × 8",
        "sets": 2
       }
@@ -441,7 +456,7 @@
      "note": "Light: 80% of your usual weights.",
      "exercises": [
       {
-       "name": "Trap-bar deadlift, high handles",
+       "name": "Trap-bar deadlift",
        "prescription": "2 × 5",
        "sets": 2
       },
@@ -452,6 +467,11 @@
       },
       {
        "name": "Chest-supported row",
+       "prescription": "2 × 8",
+       "sets": 2
+      },
+      {
+       "name": "Incline dumbbell press",
        "prescription": "2 × 8",
        "sets": 2
       }
@@ -511,6 +531,11 @@
        "name": "Neck: chin tuck, 4-way hold",
        "prescription": "2 rounds",
        "sets": 2
+      },
+      {
+       "name": "Optional: curl + rope pushdown",
+       "prescription": "2 × 12–15",
+       "sets": 2
       }
      ]
     },
@@ -557,6 +582,11 @@
       {
        "name": "Neck: chin tuck, 4-way hold",
        "prescription": "2 rounds",
+       "sets": 2
+      },
+      {
+       "name": "Optional: curl + rope pushdown",
+       "prescription": "2 × 12–15",
        "sets": 2
       }
      ]
