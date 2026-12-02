@@ -24,12 +24,12 @@ Rules for writing the file:
 | `name` | yes | e.g. `"Ice Age Trail 50K"` |
 | `description` | no | One line about the plan |
 | `start`, `end` | yes | First and last day |
-| `race` | no | `{ "date", "name", "detail" }`; the app counts down to it |
+| `race` | no | `{ "date", "name", "detail", "label" }`; the app counts down to it. `label` heads its day's card ("Race day" without one; "Surgery", say) |
 | `phases` | yes | List of `{ "name", "start", "end", "summary" }` (can be `[]`) |
-| `weeks` | yes | List of `{ "number", "start" (Monday), "miles", "long", "goalLb", "down" }`; only `number` and `start` are required (can be `[]`) |
+| `weeks` | yes | List of `{ "number", "start" (Monday), "miles", "long", "goalLb", "down", "test" }`; only `number` and `start` are required (can be `[]`). `down` marks a down/deload week, `test` a test week. Without `miles`, the calendar shows `long` (e.g. `"90 min"`) |
 | `targets` | yes | Daily food targets by key (can be `{}`), see below |
 | `workouts` | yes | Strength or other structured workouts by key (can be `{}`), see below |
-| `routine` | no | A routine done before every session: `{ "name", "minutes", "when", "daily", "steps": [text] }`. With `"daily": true` it shows every day, rest days too |
+| `routines` | no | Routines checked off as one each, like a warm-up or breathwork: a list of `{ "name", "minutes", "when", "daily", "start", "end", "steps": [text] }`. A routine shows on days with a session; with `"daily": true`, every day, rest days too. `start`/`end` limit it to those dates (e.g. breathwork that becomes twice a day: two routines from that date). An older single `routine` object still works |
 | `effort` | no | Effort guide: list of `{ "term", "meaning" }` |
 | `notes` | no | List of `{ "title", "bullets": [text], "start", "end" }`. Without dates a note always shows; with dates it shows on those days |
 | `days` | yes | One entry per day, see below |

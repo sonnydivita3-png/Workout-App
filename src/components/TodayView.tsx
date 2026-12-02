@@ -1,12 +1,12 @@
-import { useState } from 'react'
 import { daysBetween, dayNum, longDate } from '../lib/dates'
-import { addDaysIso, dayOf, phaseOf, targetOf, weekOf } from '../lib/plan'
+import { addDaysIso, dayOf, phaseOf, routinesOn, targetOf, weekOf } from '../lib/plan'
 import { dayState } from '../lib/progress'
 import { STATE_DOT, STATE_LABEL } from '../lib/dayStyle'
-import { finishDay, logKey, usePlan, useStore } from '../lib/store'
+import { finishDay, logKey, routineDone, toggleRoutine, usePlan, useStore } from '../lib/store'
 import { ActivityCard, StrengthCard } from './ItemCards'
 import { DaySummary } from './DaySummary'
-import { CheckButton, Chevron, card, sectionTitle } from './ui'
+import { RoutineCard } from './RoutineCard'
+import { Chevron, card, sectionTitle } from './ui'
 import { targetLine } from '../lib/labels'
 
 /** One day of the plan: what to do, checked off as it's done. */
@@ -14,7 +14,6 @@ export function TodayView({ date, setDate, today }: { date: string; setDate: (d:
   const plan = usePlan()
   const logs = useStore((s) => s.logs)
   const updateDay = useStore((s) => s.updateDay)
-  const [showRoutine, setShowRoutine] = useState(false)
   const day = dayOf(plan, date)
   const week = weekOf(plan, date)
   const phase = phaseOf(plan, date)
@@ -22,8 +21,6 @@ export function TodayView({ date, setDate, today }: { date: string; setDate: (d:
   const log = logs[logKey(plan.id, date)] ?? {}
   const weekStart = week?.start ?? addDaysIso(date, -((new Date(`${date}T12:00:00`).getDay() + 6) % 7))
   const toRace = plan.race ? daysBetween(today, plan.race.date) : null
-  // The routine shows before sessions, or every day when the plan says it's daily.
-  const training = !!day?.items.some((i) => i.type !== 'race') || (!!plan.routine?.daily && !!day)
 
   return (
     <div className="space-y-3">
@@ -32,7 +29,7 @@ export function TodayView({ date, setDate, today }: { date: string; setDate: (d:
         <div className="min-w-0 text-center">
           <h1 className="text-2xl">{date === today ? 'Today' : longDate(date)}</h1>
           <p className="text-sm text-neutral-500">
-            {[date === today ? longDate(date) : null, week ? `Week ${week.number} of ${plan.weeks.length}` : null, week?.down ? 'Down week' : null].filter(Boolean).join(' · ')}
+            {[date === today ? longDate(date) : null, week ? `Week ${week.number} of ${plan.weeks.length}` : null, week?.test ? 'Test week' : week?.down ? 'Down week' : null].filter(Boolean).join(' · ')}
           </p>
           {phase && <p className="text-xs text-neutral-500">{phase.name}</p>}
         </div>
@@ -77,14 +74,15 @@ export function TodayView({ date, setDate, today }: { date: string; setDate: (d:
         <>
           {(day.label || day.items.length === 0) && (
             <div className={card}>
-              <p className="text-lg font-semibold">{day.items.length === 0 ? 'Rest day' : day.label}</p>
-              {day.items.length === 0 && day.label && <p className="text-sm text-neutral-600">{day.label}</p>}
+              {/* A day off is a rest day; other empty days (a bridge week, recovery) go by their own label. */}
+              <p className="text-lg font-semibold">{day.items.length === 0 && (!day.label || /^rest\b/i.test(day.label)) ? 'Rest day' : day.label}</p>
+              {day.items.length === 0 && day.label && /^rest\b/i.test(day.label) && <p className="text-sm text-neutral-600">{day.label}</p>}
               {day.items.length === 0 && week && i0(date, week.start) && week.miles != null && <p className="text-sm text-neutral-500">Run total this week: {week.miles} mi</p>}
             </div>
           )}
           {plan.race && date === plan.race.date && (
             <div className="rounded-3xl bg-neutral-900 p-4 text-surface">
-              <p className="text-xs font-semibold uppercase tracking-wider opacity-70">Race day</p>
+              <p className="text-xs font-semibold uppercase tracking-wider opacity-70">{plan.race.label ?? 'Race day'}</p>
               <p className="text-xl font-bold">{plan.race.name}</p>
               {plan.race.detail && <p className="text-sm opacity-80">{plan.race.detail}</p>}
             </div>
@@ -99,21 +97,9 @@ export function TodayView({ date, setDate, today }: { date: string; setDate: (d:
             <DaySummary plan={plan} date={date} />
           ) : (
           <>
-          {plan.routine && training && (
-            <section className={card} aria-label={plan.routine.name}>
-              <div className="flex items-center gap-3">
-                <CheckButton checked={!!log.spine} onClick={() => updateDay(plan.id, date, (d) => ({ ...d, spine: !d.spine }))} label={`${plan.routine.name} done`} />
-                <button onClick={() => setShowRoutine(!showRoutine)} aria-expanded={showRoutine} className="flex min-w-0 flex-1 items-center justify-between text-left">
-                  <span>
-                    <span className="block font-semibold">{plan.routine.name}{plan.routine.minutes ? ` · ${plan.routine.minutes} min` : ''}</span>
-                    {plan.routine.when && <span className="block text-sm text-neutral-500">{plan.routine.when}</span>}
-                  </span>
-                  <Chevron dir={showRoutine ? 'up' : 'down'} className="h-4 w-4 text-neutral-500" />
-                </button>
-              </div>
-              {showRoutine && <ol className="mt-3 list-decimal space-y-1 pl-16 text-sm text-neutral-700">{plan.routine.steps.map((s) => <li key={s}>{s}</li>)}</ol>}
-            </section>
-          )}
+          {routinesOn(plan, day).map(({ routine, index }) => (
+            <RoutineCard key={`${date}-r${index}`} routine={routine} done={routineDone(log, index)} onToggle={() => toggleRoutine(plan.id, date, index)} />
+          ))}
           {day.items.map((item, i) => {
             const Card = item.type === 'strength' && item.workout ? StrengthCard : ActivityCard
             // Keyed by date so fields start fresh on another day.

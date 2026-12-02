@@ -67,6 +67,22 @@ export interface Week {
   long?: string
   goalLb?: number
   down?: boolean
+  /** A test week (retake the baseline tests). */
+  test?: boolean
+}
+
+/**
+ * A routine: the warm-up before sessions, nightly breathwork. `daily`: every day, rest days too. `start`/`end`: only
+ * on those dates.
+ */
+export interface Routine {
+  name: string
+  minutes?: number
+  when?: string
+  daily?: boolean
+  start?: string
+  end?: string
+  steps: string[]
 }
 
 export interface Phase {
@@ -91,13 +107,15 @@ export interface Plan {
   description?: string
   start: string
   end: string
-  race?: { date: string; name: string; detail?: string }
+  /** The day it all builds to; `label` heads its card ("Race day" without one). */
+  race?: { date: string; name: string; detail?: string; label?: string }
   phases: Phase[]
   weeks: Week[]
   targets: Record<string, Target>
   workouts: Record<string, Workout>
-  /** A routine done before sessions; `daily`: every day of the plan, rest days too. */
-  routine?: { name: string; minutes?: number; when?: string; daily?: boolean; steps: string[] }
+  /** One routine (older plans); `routines` takes several. */
+  routine?: Routine
+  routines?: Routine[]
   effort?: { term: string; meaning: string }[]
   notes?: Note[]
   days: PlanDay[]
@@ -162,8 +180,16 @@ export function checkPlan(raw: unknown): { plan: Plan } | { errors: string[] } {
     if (!Array.isArray(p.notes)) err('notes', 'must be a list')
     else p.notes.forEach((n, i) => { if (!isObj(n) || !isStr(n.title) || !isStrList(n.bullets)) err(`notes[${i}]`, 'needs a title and a list of bullets') })
   }
-  if (p.routine != null && (!isObj(p.routine) || !isStr(p.routine.name) || !isStrList(p.routine.steps))) err('routine', 'needs a name and a list of steps')
-  else if (p.routine != null && p.routine.daily != null && typeof p.routine.daily !== 'boolean') err('routine.daily', 'must be true or false')
+  const checkRoutine = (r: unknown, at: string) => {
+    if (!isObj(r) || !isStr(r.name) || !isStrList(r.steps)) return err(at, 'needs a name and a list of steps')
+    if (r.daily != null && typeof r.daily !== 'boolean') err(`${at}.daily`, 'must be true or false')
+    for (const f of ['start', 'end'] as const) if (r[f] != null && !isDate(r[f])) err(`${at}.${f}`, 'must be a date like 2026-11-16')
+  }
+  if (p.routine != null) checkRoutine(p.routine, 'routine')
+  if (p.routines != null) {
+    if (!Array.isArray(p.routines)) err('routines', 'must be a list')
+    else p.routines.forEach((r, i) => checkRoutine(r, `routines[${i}]`))
+  }
   if (p.effort != null && (!Array.isArray(p.effort) || !p.effort.every((e) => isObj(e) && isStr(e.term) && isStr(e.meaning)))) err('effort', 'must be a list of { term, meaning }')
   if (!Array.isArray(p.days) || !p.days.length) err('days', 'needs at least one day')
   else {
@@ -211,4 +237,26 @@ export function addDaysIso(date: string, n: number): string {
   const d = new Date(`${date}T12:00:00Z`)
   d.setUTCDate(d.getUTCDate() + n)
   return d.toISOString().slice(0, 10)
+}
+
+/** The plan's routines (an older plan's single `routine` is the first). */
+export const routinesOf = (plan: Plan): Routine[] => plan.routines ?? (plan.routine ? [plan.routine] : [])
+/**
+ * The routines for a day, with their index (what the log keeps): daily ones on every plan day, the others on days with
+ * a session; each only within its dates.
+ */
+export function routinesOn(plan: Plan, day: PlanDay | undefined): { routine: Routine; index: number }[] {
+  if (!day) return []
+  const session = day.items.some((i) => i.type !== 'race')
+  return routinesOf(plan).map((routine, index) => ({ routine, index }))
+    .filter(({ routine: r }) => (r.daily || session) && inRange(day.date, r.start, r.end))
+}
+
+/** Every week of the plan, Monday to Sunday: its numbered weeks, and unnumbered ones (number 0) around them. */
+export function calendarWeeks(plan: Plan): Week[] {
+  const first = plan.days[0]?.date ?? plan.start
+  let monday = addDaysIso(first, -((new Date(`${first}T12:00:00Z`).getUTCDay() + 6) % 7))
+  const out: Week[] = []
+  for (; monday <= plan.end; monday = addDaysIso(monday, 7)) out.push(plan.weeks.find((w) => w.start === monday) ?? { number: 0, start: monday })
+  return out
 }

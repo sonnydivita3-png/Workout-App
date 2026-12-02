@@ -8,7 +8,7 @@ You are Durata's app developer and tester. Your job is to find what is broken or
 
 ## The app
 
-Durata is a personal training tracker PWA: React 19 + TypeScript + Vite, styled with Tailwind v4. It follows one training plan (a JSON file in the format of `docs/plan-format.md`; the bundled one is `src/plans/ice-age-50k.json`) and tracks what got done. No accounts or server: everything is in localStorage (`durata-v2`).
+Durata is a personal training tracker PWA: React 19 + TypeScript + Vite, styled with Tailwind v4. It follows one training plan (a JSON file in the format of `docs/plan-format.md`; the bundled one is `src/plans/asc-prep.json`) and tracks what got done. No accounts or server: everything is in localStorage (`durata-v2`).
 
 - `src/components/`: the Today, Calendar, Weight and Plan tabs (`TodayView`, `CalendarView`, `WeightView`, `PlanView`), the activity cards (`ItemCards.tsx`), `SettingsSheet` and `Sheet`.
 - `src/lib/`: `plan.ts` (plan types, the file check, lookups by date), `store.ts` (the log, keyed by plan id and date), `progress.ts` (day status, weekly miles and weight averages, times), `backup.ts`, `labels.ts`, `dates.ts`.

@@ -1,15 +1,15 @@
 # Durata
 
 A personal training tracker, installable as a phone app (PWA). It follows one training plan, day by day, and tracks
-what got done: currently the 23-week Ice Age Trail 50K plan (Nov 30, 2026 to the race on May 8, 2027).
+what got done: currently the 49-week ASC surgery prep plan (Dec 7, 2026 to surgery on Nov 15, 2027).
 
 - **Today:** the day's activities from the plan, each checked off or skipped. Runs log actual miles and time (with
   pace); strength workouts show that phase's exercises, each ticked off, with optional weight × reps per set. Plus the
-  day's calorie and macro target, a check-off for the spine routine, and a note.
-- **Calendar:** every week like the printed calendar, with what's done, miles run against the plan and the weight
+  day's calorie target, a check-off for each routine (the warm-up, nightly breathwork), and a note.
+- **Calendar:** every week like the printed calendar, with what's done, miles run (or the Saturday's length) and the weight
   goal. Tap a day to open it.
 - **Weight:** morning weigh-ins and each week's average against the plan's goal.
-- **Plan:** the strength workouts by phase, the spine routine, the effort guide and this month's notes.
+- **Plan:** the strength workouts by phase, the routines, the effort guide and this month's notes.
 - **Settings:** import a new plan file, copy the plan format for Claude, export and restore a backup, light/dark.
 
 Everything is saved on the device only. Export a backup now and then.
@@ -17,7 +17,7 @@ Everything is saved on the device only. Export a backup now and then.
 ## Plans
 
 A plan is a JSON file in the format described in [docs/plan-format.md](docs/plan-format.md). The bundled plan is
-`src/plans/ice-age-50k.json`. To start a new plan, give Claude the format guide (Settings → Copy the plan format for
+`src/plans/asc-prep.json`. To start a new plan, give Claude the format guide (Settings → Copy the plan format for
 Claude) with the plan, then import the file it writes (Settings → Import a plan file). Each plan keeps its own log.
 
 ## Development

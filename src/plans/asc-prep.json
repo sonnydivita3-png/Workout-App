@@ -1,0 +1,7858 @@
+{
+ "format": "durata-plan",
+ "version": 1,
+ "id": "asc-prep-2027",
+ "name": "ASC surgery prep",
+ "description": "49 weeks, Dec 7, 2026 to surgery on Mon, Nov 15, 2027. Every session starts with the 15-minute warm-up; breathwork every night.",
+ "start": "2026-11-30",
+ "end": "2027-12-05",
+ "race": {
+  "date": "2027-11-15",
+  "name": "ASC surgery",
+  "detail": "Breathe, walk and rest as the team directs.",
+  "label": "Surgery"
+ },
+ "phases": [
+  {
+   "name": "Bridge week",
+   "start": "2026-11-30",
+   "end": "2026-12-06",
+   "summary": "Finish the old plan, kept light. Week 1 starts Mon, Dec 7."
+  },
+  {
+   "name": "Phase 1 · Foundation",
+   "start": "2026-12-07",
+   "end": "2027-02-28",
+   "summary": "Baseline tests, book the medical visits, learn the lifts. Intervals grow to 4 × 4 minutes."
+  },
+  {
+   "name": "Phase 2 · Build",
+   "start": "2027-03-01",
+   "end": "2027-05-30",
+   "summary": "Heavier lifting, longer Saturdays (to 2 h 15 min)."
+  },
+  {
+   "name": "Phase 3 · Peak",
+   "start": "2027-05-31",
+   "end": "2027-08-29",
+   "summary": "Heaviest lifting and longest intervals. The cut ends Aug 1; maintenance from Aug 2."
+  },
+  {
+   "name": "Phase 4 · Protect",
+   "start": "2027-08-30",
+   "end": "2027-10-31",
+   "summary": "Hold fitness, train breathing twice a day, practice post-op skills."
+  },
+  {
+   "name": "Phase 5 · Taper",
+   "start": "2027-11-01",
+   "end": "2027-11-14",
+   "summary": "Volume down about 40%. Last lifting Thu, Nov 11. Surgery Mon, Nov 15."
+  },
+  {
+   "name": "Surgery and recovery",
+   "start": "2027-11-15",
+   "end": "2027-12-05",
+   "summary": "Your team’s plan replaces this one."
+  }
+ ],
+ "weeks": [
+  {
+   "number": 1,
+   "start": "2026-12-07",
+   "long": "75 min",
+   "goalLb": 220,
+   "test": true
+  },
+  {
+   "number": 2,
+   "start": "2026-12-14",
+   "long": "80 min",
+   "goalLb": 219.5
+  },
+  {
+   "number": 3,
+   "start": "2026-12-21",
+   "long": "85 min",
+   "goalLb": 219
+  },
+  {
+   "number": 4,
+   "start": "2026-12-28",
+   "long": "60 min",
+   "goalLb": 218,
+   "down": true
+  },
+  {
+   "number": 5,
+   "start": "2027-01-04",
+   "long": "90 min",
+   "goalLb": 217.5
+  },
+  {
+   "number": 6,
+   "start": "2027-01-11",
+   "long": "95 min",
+   "goalLb": 217
+  },
+  {
+   "number": 7,
+   "start": "2027-01-18",
+   "long": "100 min",
+   "goalLb": 216.5
+  },
+  {
+   "number": 8,
+   "start": "2027-01-25",
+   "long": "70 min",
+   "goalLb": 216,
+   "down": true
+  },
+  {
+   "number": 9,
+   "start": "2027-02-01",
+   "long": "100 min",
+   "goalLb": 215.5
+  },
+  {
+   "number": 10,
+   "start": "2027-02-08",
+   "long": "105 min",
+   "goalLb": 214.5
+  },
+  {
+   "number": 11,
+   "start": "2027-02-15",
+   "long": "105 min",
+   "goalLb": 214
+  },
+  {
+   "number": 12,
+   "start": "2027-02-22",
+   "long": "75 min",
+   "goalLb": 213.5,
+   "test": true
+  },
+  {
+   "number": 13,
+   "start": "2027-03-01",
+   "long": "105 min",
+   "goalLb": 213
+  },
+  {
+   "number": 14,
+   "start": "2027-03-08",
+   "long": "110 min",
+   "goalLb": 212.5
+  },
+  {
+   "number": 15,
+   "start": "2027-03-15",
+   "long": "115 min",
+   "goalLb": 212
+  },
+  {
+   "number": 16,
+   "start": "2027-03-22",
+   "long": "120 min",
+   "goalLb": 211
+  },
+  {
+   "number": 17,
+   "start": "2027-03-29",
+   "long": "75 min",
+   "goalLb": 210.5,
+   "down": true
+  },
+  {
+   "number": 18,
+   "start": "2027-04-05",
+   "long": "120 min",
+   "goalLb": 210
+  },
+  {
+   "number": 19,
+   "start": "2027-04-12",
+   "long": "125 min",
+   "goalLb": 209.5
+  },
+  {
+   "number": 20,
+   "start": "2027-04-19",
+   "long": "130 min",
+   "goalLb": 209
+  },
+  {
+   "number": 21,
+   "start": "2027-04-26",
+   "long": "75 min",
+   "goalLb": 208,
+   "down": true
+  },
+  {
+   "number": 22,
+   "start": "2027-05-03",
+   "long": "130 min",
+   "goalLb": 207.5
+  },
+  {
+   "number": 23,
+   "start": "2027-05-10",
+   "long": "135 min",
+   "goalLb": 207
+  },
+  {
+   "number": 24,
+   "start": "2027-05-17",
+   "long": "135 min",
+   "goalLb": 206.5
+  },
+  {
+   "number": 25,
+   "start": "2027-05-24",
+   "long": "75 min",
+   "goalLb": 206,
+   "test": true
+  },
+  {
+   "number": 26,
+   "start": "2027-05-31",
+   "long": "135 min",
+   "goalLb": 205.5
+  },
+  {
+   "number": 27,
+   "start": "2027-06-07",
+   "long": "140 min",
+   "goalLb": 204.5
+  },
+  {
+   "number": 28,
+   "start": "2027-06-14",
+   "long": "150 min",
+   "goalLb": 204
+  },
+  {
+   "number": 29,
+   "start": "2027-06-21",
+   "long": "155 min",
+   "goalLb": 203.5
+  },
+  {
+   "number": 30,
+   "start": "2027-06-28",
+   "long": "75 min",
+   "goalLb": 203,
+   "down": true
+  },
+  {
+   "number": 31,
+   "start": "2027-07-05",
+   "long": "150 min",
+   "goalLb": 202.5
+  },
+  {
+   "number": 32,
+   "start": "2027-07-12",
+   "long": "160 min",
+   "goalLb": 202
+  },
+  {
+   "number": 33,
+   "start": "2027-07-19",
+   "long": "165 min",
+   "goalLb": 201
+  },
+  {
+   "number": 34,
+   "start": "2027-07-26",
+   "long": "75 min",
+   "goalLb": 200.5,
+   "down": true
+  },
+  {
+   "number": 35,
+   "start": "2027-08-02",
+   "long": "160 min",
+   "goalLb": 200
+  },
+  {
+   "number": 36,
+   "start": "2027-08-09",
+   "long": "165 min",
+   "goalLb": 200
+  },
+  {
+   "number": 37,
+   "start": "2027-08-16",
+   "long": "165 min",
+   "goalLb": 200
+  },
+  {
+   "number": 38,
+   "start": "2027-08-23",
+   "long": "75 min",
+   "goalLb": 200,
+   "test": true
+  },
+  {
+   "number": 39,
+   "start": "2027-08-30",
+   "long": "120 min",
+   "goalLb": 200
+  },
+  {
+   "number": 40,
+   "start": "2027-09-06",
+   "long": "120 min",
+   "goalLb": 200
+  },
+  {
+   "number": 41,
+   "start": "2027-09-13",
+   "long": "120 min",
+   "goalLb": 200
+  },
+  {
+   "number": 42,
+   "start": "2027-09-20",
+   "long": "120 min",
+   "goalLb": 200
+  },
+  {
+   "number": 43,
+   "start": "2027-09-27",
+   "long": "75 min",
+   "goalLb": 200,
+   "down": true
+  },
+  {
+   "number": 44,
+   "start": "2027-10-04",
+   "long": "120 min",
+   "goalLb": 200
+  },
+  {
+   "number": 45,
+   "start": "2027-10-11",
+   "long": "120 min",
+   "goalLb": 200
+  },
+  {
+   "number": 46,
+   "start": "2027-10-18",
+   "long": "110 min",
+   "goalLb": 200
+  },
+  {
+   "number": 47,
+   "start": "2027-10-25",
+   "long": "75 min",
+   "goalLb": 200,
+   "test": true
+  },
+  {
+   "number": 48,
+   "start": "2027-11-01",
+   "long": "75 min",
+   "goalLb": 200
+  },
+  {
+   "number": 49,
+   "start": "2027-11-08",
+   "long": "Walk",
+   "goalLb": 200
+  }
+ ],
+ "targets": {
+  "cut-rest": {
+   "label": "Rest day",
+   "kcal": 2800,
+   "protein": 200
+  },
+  "cut-train": {
+   "label": "Training day",
+   "kcal": 3200,
+   "protein": 200
+  },
+  "cut-sat": {
+   "label": "Saturday",
+   "kcal": 3600,
+   "protein": 200
+  },
+  "dl-train": {
+   "label": "Training day, deload week",
+   "kcal": 3000,
+   "protein": 200
+  },
+  "dl-sat": {
+   "label": "Saturday, deload week",
+   "kcal": 3200,
+   "protein": 200
+  },
+  "mt-rest": {
+   "label": "Rest day, maintenance",
+   "kcal": 3100,
+   "protein": 200
+  },
+  "mt-train": {
+   "label": "Training day, maintenance",
+   "kcal": 3500,
+   "protein": 200
+  },
+  "mt-sat": {
+   "label": "Saturday, maintenance",
+   "kcal": 4100,
+   "protein": 200
+  },
+  "tp-rest": {
+   "label": "Rest day, taper",
+   "kcal": 3100,
+   "protein": 200
+  },
+  "tp-train": {
+   "label": "Training day, taper",
+   "kcal": 3300,
+   "protein": 200
+  },
+  "tp-sat": {
+   "label": "Saturday, taper",
+   "kcal": 3500,
+   "protein": 200
+  }
+ },
+ "workouts": {
+  "A": {
+   "name": "Strength A",
+   "short": "Str A",
+   "focus": "Tuesday · lower-body bias",
+   "notes": [
+    "ea = each side. Stop heavy sets 2–3 reps short of failure. Add weight when every set hits the top of the range.",
+    "From Aug 30: no true maximums."
+   ],
+   "versions": [
+    {
+     "label": "Phase 1",
+     "start": "2026-12-07",
+     "end": "2027-02-28",
+     "exercises": [
+      {
+       "name": "Trap-bar deadlift",
+       "prescription": "4 × 8",
+       "sets": 4
+      },
+      {
+       "name": "Rear-foot split squat",
+       "prescription": "3 × 10 ea",
+       "sets": 3
+      },
+      {
+       "name": "Hip thrust",
+       "prescription": "3 × 10",
+       "sets": 3
+      },
+      {
+       "name": "45° back extension",
+       "prescription": "3 × 12",
+       "sets": 3
+      },
+      {
+       "name": "Calf raise, 3 s up / 3 s down",
+       "prescription": "4 × 10",
+       "sets": 4
+      },
+      {
+       "name": "Chest-supported row",
+       "prescription": "4 × 10",
+       "sets": 4
+      },
+      {
+       "name": "Incline dumbbell press",
+       "prescription": "3 × 10",
+       "sets": 3
+      },
+      {
+       "name": "Suitcase carry, 40 yd",
+       "prescription": "3 ea",
+       "sets": 3
+      },
+      {
+       "name": "Pallof press",
+       "prescription": "3 × 10 ea",
+       "sets": 3
+      }
+     ]
+    },
+    {
+     "label": "Phase 2",
+     "start": "2027-03-01",
+     "end": "2027-05-30",
+     "exercises": [
+      {
+       "name": "Trap-bar deadlift",
+       "prescription": "4 × 5",
+       "sets": 4
+      },
+      {
+       "name": "Rear-foot split squat",
+       "prescription": "3 × 8 ea",
+       "sets": 3
+      },
+      {
+       "name": "Hip thrust",
+       "prescription": "4 × 8",
+       "sets": 4
+      },
+      {
+       "name": "45° back extension",
+       "prescription": "3 × 10 +load",
+       "sets": 3
+      },
+      {
+       "name": "Calf raise, 3 s up / 3 s down",
+       "prescription": "4 × 8",
+       "sets": 4
+      },
+      {
+       "name": "Chest-supported row",
+       "prescription": "4 × 8",
+       "sets": 4
+      },
+      {
+       "name": "Incline dumbbell press",
+       "prescription": "4 × 8",
+       "sets": 4
+      },
+      {
+       "name": "Suitcase carry, 40 yd",
+       "prescription": "4 ea",
+       "sets": 4
+      },
+      {
+       "name": "Pallof press",
+       "prescription": "3 × 10 ea",
+       "sets": 3
+      }
+     ]
+    },
+    {
+     "label": "Phase 3",
+     "start": "2027-05-31",
+     "end": "2027-08-29",
+     "exercises": [
+      {
+       "name": "Trap-bar deadlift",
+       "prescription": "5 × 3–5",
+       "sets": 5
+      },
+      {
+       "name": "Rear-foot split squat",
+       "prescription": "4 × 6 ea",
+       "sets": 4
+      },
+      {
+       "name": "Hip thrust",
+       "prescription": "4 × 6",
+       "sets": 4
+      },
+      {
+       "name": "45° back extension",
+       "prescription": "3 × 8 +load",
+       "sets": 3
+      },
+      {
+       "name": "Calf raise, 3 s up / 3 s down",
+       "prescription": "4 × 6",
+       "sets": 4
+      },
+      {
+       "name": "Chest-supported row",
+       "prescription": "4 × 6",
+       "sets": 4
+      },
+      {
+       "name": "Incline dumbbell press",
+       "prescription": "4 × 6",
+       "sets": 4
+      },
+      {
+       "name": "Suitcase carry, 40 yd",
+       "prescription": "4 ea",
+       "sets": 4
+      },
+      {
+       "name": "Pallof press",
+       "prescription": "3 × 12 ea",
+       "sets": 3
+      }
+     ]
+    },
+    {
+     "label": "Phase 4",
+     "start": "2027-08-30",
+     "end": "2027-10-31",
+     "exercises": [
+      {
+       "name": "Trap-bar deadlift",
+       "prescription": "3 × 5, ~85%",
+       "sets": 3
+      },
+      {
+       "name": "Rear-foot split squat",
+       "prescription": "3 × 6 ea",
+       "sets": 3
+      },
+      {
+       "name": "Hip thrust",
+       "prescription": "3 × 8",
+       "sets": 3
+      },
+      {
+       "name": "45° back extension",
+       "prescription": "3 × 10",
+       "sets": 3
+      },
+      {
+       "name": "Calf raise, 3 s up / 3 s down",
+       "prescription": "3 × 8",
+       "sets": 3
+      },
+      {
+       "name": "Chest-supported row",
+       "prescription": "3 × 8",
+       "sets": 3
+      },
+      {
+       "name": "Incline dumbbell press",
+       "prescription": "3 × 8",
+       "sets": 3
+      },
+      {
+       "name": "Suitcase carry, 40 yd",
+       "prescription": "3 ea",
+       "sets": 3
+      },
+      {
+       "name": "Pallof press",
+       "prescription": "3 × 10 ea",
+       "sets": 3
+      }
+     ]
+    },
+    {
+     "label": "Taper",
+     "start": "2027-11-01",
+     "end": "2027-11-14",
+     "exercises": [
+      {
+       "name": "Trap-bar deadlift",
+       "prescription": "2 × 5 light",
+       "sets": 2
+      },
+      {
+       "name": "Rear-foot split squat",
+       "prescription": "2 × 6 ea",
+       "sets": 2
+      },
+      {
+       "name": "Hip thrust",
+       "prescription": "2 × 8",
+       "sets": 2
+      },
+      {
+       "name": "45° back extension",
+       "prescription": "2 × 10",
+       "sets": 2
+      },
+      {
+       "name": "Calf raise, 3 s up / 3 s down",
+       "prescription": "2 × 8",
+       "sets": 2
+      },
+      {
+       "name": "Chest-supported row",
+       "prescription": "2 × 8",
+       "sets": 2
+      },
+      {
+       "name": "Incline dumbbell press",
+       "prescription": "2 × 8",
+       "sets": 2
+      },
+      {
+       "name": "Suitcase carry, 40 yd",
+       "prescription": "2 ea",
+       "sets": 2
+      },
+      {
+       "name": "Pallof press",
+       "prescription": "2 × 10 ea",
+       "sets": 2
+      }
+     ]
+    }
+   ]
+  },
+  "B": {
+   "name": "Strength B",
+   "short": "Str B",
+   "focus": "Thursday · upper body, single leg",
+   "notes": [
+    "ea = each side. Stop heavy sets 2–3 reps short of failure. Add weight when every set hits the top of the range.",
+    "From Aug 30: no true maximums."
+   ],
+   "versions": [
+    {
+     "label": "Phase 1",
+     "start": "2026-12-07",
+     "end": "2027-02-28",
+     "exercises": [
+      {
+       "name": "Goblet or belt squat",
+       "prescription": "3 × 10",
+       "sets": 3
+      },
+      {
+       "name": "Single-leg RDL",
+       "prescription": "3 × 10 ea",
+       "sets": 3
+      },
+      {
+       "name": "Lateral step-down",
+       "prescription": "3 × 10 ea",
+       "sets": 3
+      },
+      {
+       "name": "Hamstring curl",
+       "prescription": "3 × 6–8 slider",
+       "sets": 3
+      },
+      {
+       "name": "Lat pulldown / pull-up",
+       "prescription": "4 × 10",
+       "sets": 4
+      },
+      {
+       "name": "Kneeling 1-arm cable row",
+       "prescription": "3 × 12 ea",
+       "sets": 3
+      },
+      {
+       "name": "Kneeling landmine press",
+       "prescription": "3 × 10 ea",
+       "sets": 3
+      },
+      {
+       "name": "Push-up plus",
+       "prescription": "3 × 12",
+       "sets": 3
+      },
+      {
+       "name": "Curl + rope pushdown",
+       "prescription": "3 × 12",
+       "sets": 3
+      },
+      {
+       "name": "Farmer carry, 40 yd",
+       "prescription": "3",
+       "sets": 3
+      },
+      {
+       "name": "Side plank",
+       "prescription": "3 × 30 s ea",
+       "sets": 3
+      }
+     ]
+    },
+    {
+     "label": "Phase 2",
+     "start": "2027-03-01",
+     "end": "2027-05-30",
+     "exercises": [
+      {
+       "name": "Goblet or belt squat",
+       "prescription": "4 × 8",
+       "sets": 4
+      },
+      {
+       "name": "Single-leg RDL",
+       "prescription": "3 × 8 ea",
+       "sets": 3
+      },
+      {
+       "name": "Lateral step-down",
+       "prescription": "3 × 10 ea +DB",
+       "sets": 3
+      },
+      {
+       "name": "Hamstring curl",
+       "prescription": "3 × 5 Nordic",
+       "sets": 3
+      },
+      {
+       "name": "Lat pulldown / pull-up",
+       "prescription": "4 × 8",
+       "sets": 4
+      },
+      {
+       "name": "Kneeling 1-arm cable row",
+       "prescription": "3 × 10 ea",
+       "sets": 3
+      },
+      {
+       "name": "Kneeling landmine press",
+       "prescription": "3 × 8 ea",
+       "sets": 3
+      },
+      {
+       "name": "Push-up plus",
+       "prescription": "3 × 15",
+       "sets": 3
+      },
+      {
+       "name": "Curl + rope pushdown",
+       "prescription": "3 × 10",
+       "sets": 3
+      },
+      {
+       "name": "Farmer carry, 40 yd",
+       "prescription": "4",
+       "sets": 4
+      },
+      {
+       "name": "Side plank",
+       "prescription": "3 × 40 s ea",
+       "sets": 3
+      }
+     ]
+    },
+    {
+     "label": "Phase 3",
+     "start": "2027-05-31",
+     "end": "2027-08-29",
+     "exercises": [
+      {
+       "name": "Goblet or belt squat",
+       "prescription": "4 × 6",
+       "sets": 4
+      },
+      {
+       "name": "Single-leg RDL",
+       "prescription": "4 × 6 ea",
+       "sets": 4
+      },
+      {
+       "name": "Lateral step-down",
+       "prescription": "3 × 8 ea +DB",
+       "sets": 3
+      },
+      {
+       "name": "Hamstring curl",
+       "prescription": "3 × 5 Nordic",
+       "sets": 3
+      },
+      {
+       "name": "Lat pulldown / pull-up",
+       "prescription": "4 × 6",
+       "sets": 4
+      },
+      {
+       "name": "Kneeling 1-arm cable row",
+       "prescription": "3 × 8 ea",
+       "sets": 3
+      },
+      {
+       "name": "Kneeling landmine press",
+       "prescription": "4 × 6 ea",
+       "sets": 4
+      },
+      {
+       "name": "Push-up plus",
+       "prescription": "3 × 15 +load",
+       "sets": 3
+      },
+      {
+       "name": "Curl + rope pushdown",
+       "prescription": "3 × 10",
+       "sets": 3
+      },
+      {
+       "name": "Farmer carry, 40 yd",
+       "prescription": "4",
+       "sets": 4
+      },
+      {
+       "name": "Side plank",
+       "prescription": "3 × 45 s ea",
+       "sets": 3
+      }
+     ]
+    },
+    {
+     "label": "Phase 4",
+     "start": "2027-08-30",
+     "end": "2027-10-31",
+     "exercises": [
+      {
+       "name": "Goblet or belt squat",
+       "prescription": "3 × 8",
+       "sets": 3
+      },
+      {
+       "name": "Single-leg RDL",
+       "prescription": "3 × 8 ea",
+       "sets": 3
+      },
+      {
+       "name": "Lateral step-down",
+       "prescription": "3 × 10 ea",
+       "sets": 3
+      },
+      {
+       "name": "Hamstring curl",
+       "prescription": "2 × 5 Nordic",
+       "sets": 2
+      },
+      {
+       "name": "Lat pulldown / pull-up",
+       "prescription": "3 × 8",
+       "sets": 3
+      },
+      {
+       "name": "Kneeling 1-arm cable row",
+       "prescription": "3 × 10 ea",
+       "sets": 3
+      },
+      {
+       "name": "Kneeling landmine press",
+       "prescription": "3 × 8 ea",
+       "sets": 3
+      },
+      {
+       "name": "Push-up plus",
+       "prescription": "3 × 12",
+       "sets": 3
+      },
+      {
+       "name": "Curl + rope pushdown",
+       "prescription": "2 × 12",
+       "sets": 2
+      },
+      {
+       "name": "Farmer carry, 40 yd",
+       "prescription": "3",
+       "sets": 3
+      },
+      {
+       "name": "Side plank",
+       "prescription": "3 × 40 s ea",
+       "sets": 3
+      }
+     ]
+    },
+    {
+     "label": "Taper",
+     "start": "2027-11-01",
+     "end": "2027-11-14",
+     "exercises": [
+      {
+       "name": "Goblet or belt squat",
+       "prescription": "2 × 8",
+       "sets": 2
+      },
+      {
+       "name": "Single-leg RDL",
+       "prescription": "2 × 8 ea",
+       "sets": 2
+      },
+      {
+       "name": "Lateral step-down",
+       "prescription": "2 × 10 ea",
+       "sets": 2
+      },
+      {
+       "name": "Lat pulldown / pull-up",
+       "prescription": "2 × 8",
+       "sets": 2
+      },
+      {
+       "name": "Kneeling 1-arm cable row",
+       "prescription": "2 × 10 ea",
+       "sets": 2
+      },
+      {
+       "name": "Kneeling landmine press",
+       "prescription": "2 × 8 ea",
+       "sets": 2
+      },
+      {
+       "name": "Push-up plus",
+       "prescription": "2 × 10",
+       "sets": 2
+      },
+      {
+       "name": "Farmer carry, 40 yd",
+       "prescription": "2",
+       "sets": 2
+      },
+      {
+       "name": "Side plank",
+       "prescription": "2 × 30 s ea",
+       "sets": 2
+      }
+     ]
+    }
+   ]
+  },
+  "Scol": {
+   "name": "Scoliosis + shoulder",
+   "short": "Scol",
+   "focus": "Wednesday · 40 min",
+   "notes": [
+    "Swap in your PT’s Schroth or SEAS corrections once you have them."
+   ],
+   "versions": [
+    {
+     "label": "All phases",
+     "start": "2026-12-07",
+     "end": "2027-11-14",
+     "exercises": [
+      {
+       "name": "Self-correction holds (PT’s)",
+       "prescription": "5 × 30 s",
+       "sets": 5
+      },
+      {
+       "name": "Foam-roller thoracic extension",
+       "prescription": "2 × 10",
+       "sets": 2
+      },
+      {
+       "name": "Quadruped reach-through",
+       "prescription": "2 × 8 ea",
+       "sets": 2
+      },
+      {
+       "name": "Open book, full arc",
+       "prescription": "2 × 8 ea",
+       "sets": 2
+      },
+      {
+       "name": "Dead hang, self-corrected",
+       "prescription": "3 × 20–30 s",
+       "sets": 3
+      },
+      {
+       "name": "Shoulder CARs",
+       "prescription": "2 × 5 ea",
+       "sets": 2
+      },
+      {
+       "name": "Wall slide with lift-off",
+       "prescription": "2 × 10",
+       "sets": 2
+      },
+      {
+       "name": "Prone Y, T, W",
+       "prescription": "2 × 8 each",
+       "sets": 2
+      },
+      {
+       "name": "Cable ER at 90°",
+       "prescription": "3 × 12 ea, +1 right",
+       "sets": 3
+      },
+      {
+       "name": "Serratus wall slide",
+       "prescription": "2 × 10",
+       "sets": 2
+      },
+      {
+       "name": "Pec and lat stretch",
+       "prescription": "2 × 45 s ea",
+       "sets": 2
+      }
+     ]
+    }
+   ]
+  },
+  "Tend": {
+   "name": "Tendon + small muscles",
+   "short": "Tendon",
+   "focus": "Friday · 35 min",
+   "versions": [
+    {
+     "label": "Phase 1",
+     "start": "2026-12-07",
+     "end": "2027-02-28",
+     "exercises": [
+      {
+       "name": "Spanish squat hold",
+       "prescription": "4 × 30 s",
+       "sets": 4
+      },
+      {
+       "name": "1-leg calf raise, slow",
+       "prescription": "3 × 12 ea",
+       "sets": 3
+      },
+      {
+       "name": "Seated calf raise, heavy",
+       "prescription": "3 × 12",
+       "sets": 3
+      },
+      {
+       "name": "Tibialis raise",
+       "prescription": "3 × 20",
+       "sets": 3
+      },
+      {
+       "name": "Copenhagen plank",
+       "prescription": "3 × 20 s ea",
+       "sets": 3
+      },
+      {
+       "name": "Glute med raise, ankle wt",
+       "prescription": "3 × 15 ea",
+       "sets": 3
+      },
+      {
+       "name": "Face pull",
+       "prescription": "3 × 15",
+       "sets": 3
+      },
+      {
+       "name": "Plate pinch or wrist roller",
+       "prescription": "3 × 30 s",
+       "sets": 3
+      },
+      {
+       "name": "Neck, light band, 4 ways",
+       "prescription": "2 × 12",
+       "sets": 2
+      }
+     ]
+    },
+    {
+     "label": "Phase 2",
+     "start": "2027-03-01",
+     "end": "2027-05-30",
+     "exercises": [
+      {
+       "name": "Spanish squat hold",
+       "prescription": "5 × 45 s",
+       "sets": 5
+      },
+      {
+       "name": "1-leg calf raise, slow",
+       "prescription": "3 × 10 ea +load",
+       "sets": 3
+      },
+      {
+       "name": "Seated calf raise, heavy",
+       "prescription": "3 × 10",
+       "sets": 3
+      },
+      {
+       "name": "Tibialis raise",
+       "prescription": "3 × 20",
+       "sets": 3
+      },
+      {
+       "name": "Copenhagen plank",
+       "prescription": "3 × 25 s ea",
+       "sets": 3
+      },
+      {
+       "name": "Glute med raise, ankle wt",
+       "prescription": "3 × 15 ea",
+       "sets": 3
+      },
+      {
+       "name": "Face pull",
+       "prescription": "3 × 15",
+       "sets": 3
+      },
+      {
+       "name": "Plate pinch or wrist roller",
+       "prescription": "3 × 40 s",
+       "sets": 3
+      },
+      {
+       "name": "Neck, light band, 4 ways",
+       "prescription": "2 × 12",
+       "sets": 2
+      }
+     ]
+    },
+    {
+     "label": "Phase 3",
+     "start": "2027-05-31",
+     "end": "2027-08-29",
+     "exercises": [
+      {
+       "name": "Spanish squat hold",
+       "prescription": "5 × 45 s",
+       "sets": 5
+      },
+      {
+       "name": "1-leg calf raise, slow",
+       "prescription": "3 × 8 ea +load",
+       "sets": 3
+      },
+      {
+       "name": "Seated calf raise, heavy",
+       "prescription": "3 × 10",
+       "sets": 3
+      },
+      {
+       "name": "Tibialis raise",
+       "prescription": "3 × 20",
+       "sets": 3
+      },
+      {
+       "name": "Copenhagen plank",
+       "prescription": "3 × 30 s ea",
+       "sets": 3
+      },
+      {
+       "name": "Glute med raise, ankle wt",
+       "prescription": "3 × 15 ea",
+       "sets": 3
+      },
+      {
+       "name": "Face pull",
+       "prescription": "3 × 15",
+       "sets": 3
+      },
+      {
+       "name": "Plate pinch or wrist roller",
+       "prescription": "3 × 45 s",
+       "sets": 3
+      },
+      {
+       "name": "Neck, light band, 4 ways",
+       "prescription": "2 × 15",
+       "sets": 2
+      }
+     ]
+    },
+    {
+     "label": "Phase 4",
+     "start": "2027-08-30",
+     "end": "2027-10-31",
+     "exercises": [
+      {
+       "name": "Spanish squat hold",
+       "prescription": "4 × 45 s",
+       "sets": 4
+      },
+      {
+       "name": "1-leg calf raise, slow",
+       "prescription": "3 × 10 ea",
+       "sets": 3
+      },
+      {
+       "name": "Seated calf raise, heavy",
+       "prescription": "3 × 10",
+       "sets": 3
+      },
+      {
+       "name": "Tibialis raise",
+       "prescription": "2 × 20",
+       "sets": 2
+      },
+      {
+       "name": "Copenhagen plank",
+       "prescription": "3 × 25 s ea",
+       "sets": 3
+      },
+      {
+       "name": "Glute med raise, ankle wt",
+       "prescription": "3 × 15 ea",
+       "sets": 3
+      },
+      {
+       "name": "Face pull",
+       "prescription": "3 × 15",
+       "sets": 3
+      },
+      {
+       "name": "Plate pinch or wrist roller",
+       "prescription": "3 × 40 s",
+       "sets": 3
+      },
+      {
+       "name": "Neck, light band, 4 ways",
+       "prescription": "2 × 12",
+       "sets": 2
+      }
+     ]
+    },
+    {
+     "label": "Taper",
+     "start": "2027-11-01",
+     "end": "2027-11-14",
+     "exercises": [
+      {
+       "name": "Spanish squat hold",
+       "prescription": "3 × 30 s",
+       "sets": 3
+      },
+      {
+       "name": "1-leg calf raise, slow",
+       "prescription": "2 × 10 ea",
+       "sets": 2
+      },
+      {
+       "name": "Seated calf raise, heavy",
+       "prescription": "2 × 10",
+       "sets": 2
+      },
+      {
+       "name": "Tibialis raise",
+       "prescription": "2 × 15",
+       "sets": 2
+      },
+      {
+       "name": "Copenhagen plank",
+       "prescription": "2 × 20 s ea",
+       "sets": 2
+      },
+      {
+       "name": "Glute med raise, ankle wt",
+       "prescription": "2 × 15 ea",
+       "sets": 2
+      },
+      {
+       "name": "Face pull",
+       "prescription": "2 × 15",
+       "sets": 2
+      },
+      {
+       "name": "Plate pinch or wrist roller",
+       "prescription": "2 × 30 s",
+       "sets": 2
+      },
+      {
+       "name": "Neck, light band, 4 ways",
+       "prescription": "2 × 10",
+       "sets": 2
+      }
+     ]
+    }
+   ]
+  },
+  "Athl": {
+   "name": "Athleticism",
+   "short": "Athl",
+   "focus": "Sunday · before intervals, 30 min",
+   "versions": [
+    {
+     "label": "Phase 1",
+     "start": "2026-12-07",
+     "end": "2027-02-28",
+     "exercises": [
+      {
+       "name": "Pogo hops",
+       "prescription": "2 × 15",
+       "sets": 2
+      },
+      {
+       "name": "Snap-down to stick",
+       "prescription": "3 × 5",
+       "sets": 3
+      },
+      {
+       "name": "Lateral bound to stick",
+       "prescription": "2 × 5 ea",
+       "sets": 2
+      },
+      {
+       "name": "Balance reach, 3 ways",
+       "prescription": "2 × 5 ea",
+       "sets": 2
+      },
+      {
+       "name": "Shuffle + carioca, 20 yd",
+       "prescription": "3 each",
+       "sets": 3
+      },
+      {
+       "name": "Floor to stand, no twist",
+       "prescription": "2 × 5",
+       "sets": 2
+      }
+     ]
+    },
+    {
+     "label": "Phase 2",
+     "start": "2027-03-01",
+     "end": "2027-05-30",
+     "exercises": [
+      {
+       "name": "Pogo hops",
+       "prescription": "3 × 20",
+       "sets": 3
+      },
+      {
+       "name": "Snap-down to stick",
+       "prescription": "3 × 5",
+       "sets": 3
+      },
+      {
+       "name": "Lateral bound to stick",
+       "prescription": "3 × 5 ea",
+       "sets": 3
+      },
+      {
+       "name": "Low box jump, step down",
+       "prescription": "3 × 5",
+       "sets": 3
+      },
+      {
+       "name": "Balance reach, 3 ways",
+       "prescription": "2 × 5 ea",
+       "sets": 2
+      },
+      {
+       "name": "Shuffle + carioca, 20 yd",
+       "prescription": "3 each",
+       "sets": 3
+      },
+      {
+       "name": "Turkish get-up, light",
+       "prescription": "2 × 3 ea",
+       "sets": 2
+      },
+      {
+       "name": "Floor to stand, no twist",
+       "prescription": "2 × 5",
+       "sets": 2
+      }
+     ]
+    },
+    {
+     "label": "Phase 3",
+     "start": "2027-05-31",
+     "end": "2027-08-29",
+     "exercises": [
+      {
+       "name": "Pogo hops",
+       "prescription": "3 × 20",
+       "sets": 3
+      },
+      {
+       "name": "Snap-down to stick",
+       "prescription": "3 × 5",
+       "sets": 3
+      },
+      {
+       "name": "Lateral bound to stick",
+       "prescription": "3 × 5 ea",
+       "sets": 3
+      },
+      {
+       "name": "Low box jump, step down",
+       "prescription": "4 × 5",
+       "sets": 4
+      },
+      {
+       "name": "Balance reach, 3 ways",
+       "prescription": "3 × 5 ea",
+       "sets": 3
+      },
+      {
+       "name": "Shuffle + carioca, 20 yd",
+       "prescription": "4 each",
+       "sets": 4
+      },
+      {
+       "name": "Turkish get-up, light",
+       "prescription": "3 × 3 ea",
+       "sets": 3
+      },
+      {
+       "name": "Floor to stand, no twist",
+       "prescription": "2 × 5",
+       "sets": 2
+      }
+     ]
+    },
+    {
+     "label": "Phase 4",
+     "start": "2027-08-30",
+     "end": "2027-10-31",
+     "exercises": [
+      {
+       "name": "Pogo hops",
+       "prescription": "2 × 20",
+       "sets": 2
+      },
+      {
+       "name": "Snap-down to stick",
+       "prescription": "2 × 5",
+       "sets": 2
+      },
+      {
+       "name": "Lateral bound to stick",
+       "prescription": "2 × 5 ea",
+       "sets": 2
+      },
+      {
+       "name": "Low box jump, step down",
+       "prescription": "3 × 5",
+       "sets": 3
+      },
+      {
+       "name": "Balance reach, 3 ways",
+       "prescription": "2 × 5 ea",
+       "sets": 2
+      },
+      {
+       "name": "Shuffle + carioca, 20 yd",
+       "prescription": "3 each",
+       "sets": 3
+      },
+      {
+       "name": "Turkish get-up, light",
+       "prescription": "2 × 3 ea",
+       "sets": 2
+      },
+      {
+       "name": "Floor to stand, no twist",
+       "prescription": "3 × 5",
+       "sets": 3
+      }
+     ]
+    },
+    {
+     "label": "Taper",
+     "start": "2027-11-01",
+     "end": "2027-11-14",
+     "exercises": [
+      {
+       "name": "Balance reach, 3 ways",
+       "prescription": "2 × 5 ea",
+       "sets": 2
+      },
+      {
+       "name": "Shuffle + carioca, 20 yd",
+       "prescription": "2 each",
+       "sets": 2
+      },
+      {
+       "name": "Turkish get-up, light",
+       "prescription": "2 × 2 ea",
+       "sets": 2
+      },
+      {
+       "name": "Floor to stand, no twist",
+       "prescription": "3 × 5",
+       "sets": 3
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "routines": [
+  {
+   "name": "Warm-up",
+   "minutes": 15,
+   "when": "Before every session",
+   "start": "2026-12-07",
+   "end": "2027-11-14",
+   "steps": [
+    "Cat-camel 10",
+    "Open book 8 ea",
+    "Child’s pose side reach 3 × 30 s, one extra right",
+    "Dead hang 3 × 20–30 s",
+    "Bird-dog 6 ea",
+    "Hip flexor stretch 45 s ea",
+    "Then one easy set each: band external rotation 15 ea, pull-apart 15, chin tucks + neck holds, short-foot 5 × 10 s, glute med raise 15 ea"
+   ]
+  },
+  {
+   "name": "Breathwork",
+   "minutes": 15,
+   "when": "Every night, rest days too",
+   "daily": true,
+   "start": "2026-12-07",
+   "end": "2027-08-29",
+   "steps": [
+    "90/90 diaphragm breathing, 5 min",
+    "Rotational breathing into the left ribs, 3 min",
+    "Side rib expansion, 10 ea, 2 extra right",
+    "Breathing trainer, 30 breaths, moderate",
+    "Wind-down, 4 s in, 6–8 s out, 2 min"
+   ]
+  },
+  {
+   "name": "Breathwork · morning",
+   "when": "Twice a day from Aug 30",
+   "daily": true,
+   "start": "2027-08-30",
+   "end": "2027-11-14",
+   "steps": [
+    "Breathing trainer, 30 breaths; start at 50% of max pressure, +5–10% a week",
+    "90/90 and rotational breathing, 5 min",
+    "Incentive spirometer, 10 slow breaths",
+    "Huff cough, 2 rounds"
+   ]
+  },
+  {
+   "name": "Breathwork · night",
+   "when": "Twice a day from Aug 30",
+   "daily": true,
+   "start": "2027-08-30",
+   "end": "2027-11-14",
+   "steps": [
+    "Breathing trainer, 30 breaths; start at 50% of max pressure, +5–10% a week",
+    "90/90 and rotational breathing, 5 min",
+    "Incentive spirometer, 10 slow breaths",
+    "Huff cough, 2 rounds"
+   ]
+  }
+ ],
+ "effort": [
+  {
+   "term": "Hard",
+   "meaning": "8–9 out of 10, a few words only."
+  },
+  {
+   "term": "Zone 2",
+   "meaning": "3–4 out of 10, full conversation."
+  },
+  {
+   "term": "Intervals",
+   "meaning": "On the bike, Wednesdays. Easy spinning between."
+  },
+  {
+   "term": "Long run",
+   "meaning": "Run up to the distance shown, then hike the rest of the time."
+  }
+ ],
+ "notes": [
+  {
+   "title": "When to change the plan",
+   "start": "2026-11-30",
+   "end": "2027-08-01",
+   "bullets": [
+    "Losing under 0.3 lb a week for two weeks: cut 150 kcal on training days. Over 1 lb a week: add 200.",
+    "Back score 2 over baseline for 48 hours: cut the next week’s volume by 25%.",
+    "Lifts down 10% or resting heart rate up 7 beats: a week at maintenance, one session swapped for rest.",
+    "Low mood, low libido or repeated illness: stop the cut and tell your doctor.",
+    "Leg numbness or weakness, night pain, chest pain or unusual breathlessness: stop and get seen."
+   ]
+  },
+  {
+   "title": "When to change the plan",
+   "start": "2027-08-02",
+   "end": "2027-11-14",
+   "bullets": [
+    "Weight drifting more than 2 lb from 200: adjust by 150 to 200 kcal.",
+    "Back score 2 over baseline for 48 hours: cut the next week’s volume by 25%.",
+    "New pain lasting over 48 hours: drop that movement and tell your PT.",
+    "Any illness: rest until well. Protecting the surgery date comes first.",
+    "Leg numbness or weakness, night pain, chest pain or unusual breathlessness: stop and get seen."
+   ]
+  },
+  {
+   "title": "This month",
+   "start": "2026-11-30",
+   "end": "2026-12-31",
+   "bullets": [
+    "Nov 30 to Dec 6: finish the old plan, kept light.",
+    "Week 1 starts Mon, Dec 7 with baseline tests on Tue, Wed and Thu.",
+    "Book blood work, a lung function test, the PT and the surgeon. Buy a breathing trainer that reads max pressure.",
+    "Take the two questionnaires (catastrophizing, fear of movement).",
+    "Lift at 8 to 10 reps; learn every movement. The cut starts at 0.5 to 0.75 lb a week."
+   ]
+  },
+  {
+   "title": "December checklist",
+   "start": "2026-11-30",
+   "end": "2027-01-03",
+   "bullets": [
+    "Blood work: blood count, ferritin, vitamin D, A1c, lipids",
+    "Lung function test (spirometry), max inspiratory pressure if offered",
+    "Book 3–6 Schroth or SEAS PT visits",
+    "Surgeon: date, side, chest tube, bending X-rays, their prehab rules",
+    "Buy a breathing trainer that reads max pressure",
+    "Questionnaires: catastrophizing and fear of movement"
+   ]
+  },
+  {
+   "title": "This month",
+   "start": "2027-01-01",
+   "end": "2027-01-31",
+   "bullets": [
+    "Deload ends Jan 3. From Jan 4, intervals are 4 × 3 min and Sundays are hill repeats.",
+    "Swap the Wednesday placeholder for your PT’s Schroth or SEAS corrections.",
+    "If the catastrophizing score was 30 or more, start pain-focused CBT.",
+    "Deload week starts Jan 25."
+   ]
+  },
+  {
+   "title": "This month",
+   "start": "2027-02-01",
+   "end": "2027-02-28",
+   "bullets": [
+    "From Feb 1, Wednesday intervals are 4 × 4 min.",
+    "Week of Feb 22: deload and test week 12. Retake the fitness tests.",
+    "Goal for Mar 1: about 213 lb."
+   ]
+  },
+  {
+   "title": "This month",
+   "start": "2027-03-01",
+   "end": "2027-03-31",
+   "bullets": [
+    "Phase 2: 5 to 8 reps, Nordic curls replace sliders, box jumps join Sunday.",
+    "Saturdays move to hilly trails. A light pack (up to 15 lb) is optional.",
+    "Deload week starts Mar 29."
+   ]
+  },
+  {
+   "title": "This month",
+   "start": "2027-04-01",
+   "end": "2027-04-30",
+   "bullets": [
+    "Keep adding weight when every set hits the top of the rep range.",
+    "Deload week starts Apr 26.",
+    "Saturdays build to 130 minutes; take 30 to 60 g of carbs an hour."
+   ]
+  },
+  {
+   "title": "This month",
+   "start": "2027-05-01",
+   "end": "2027-05-31",
+   "bullets": [
+    "Week of May 24: deload and test week 25. Retake the questionnaires.",
+    "Goal for May 30: about 205 lb.",
+    "Phase 3 starts May 31: 3 to 6 reps, 5 × 4 intervals."
+   ]
+  },
+  {
+   "title": "This month",
+   "start": "2027-06-01",
+   "end": "2027-06-30",
+   "bullets": [
+    "Heaviest lifting: trap bar 5 × 3 to 5, stop with 2 reps left.",
+    "Repeat blood work this month.",
+    "Deload week starts Jun 28."
+   ]
+  },
+  {
+   "title": "June checkpoints",
+   "start": "2027-06-01",
+   "end": "2027-06-30",
+   "bullets": [
+    "Repeat blood work: blood count, ferritin, vitamin D",
+    "Check in with your PT on the scoliosis corrections",
+    "Photograph shoulder and trunk range from the same spot as December"
+   ]
+  },
+  {
+   "title": "This month",
+   "start": "2027-07-01",
+   "end": "2027-07-31",
+   "bullets": [
+    "Longest Saturdays: up to 165 minutes, mostly hiking.",
+    "Deload week starts Jul 26.",
+    "The cut ends Sun, Aug 1. Aim for about 200 lb."
+   ]
+  },
+  {
+   "title": "This month",
+   "start": "2027-08-01",
+   "end": "2027-08-31",
+   "bullets": [
+    "From Aug 2: maintenance calories until surgery.",
+    "Week of Aug 23: deload and test week 38. Measure max inspiratory pressure.",
+    "Phase 4 starts Aug 30: breathing trainer twice a day, post-op skills 3 days a week, no maximal lifts."
+   ]
+  },
+  {
+   "title": "This month",
+   "start": "2027-09-01",
+   "end": "2027-09-30",
+   "bullets": [
+    "Hold, don’t build. No races, no new sports.",
+    "Book pre-op labs, a repeat lung test and the anesthesia visit.",
+    "Deload week starts Sep 27. Set up the house this month."
+   ]
+  },
+  {
+   "title": "Before surgery",
+   "start": "2027-08-30",
+   "end": "2027-11-14",
+   "bullets": [
+    "Pre-op labs and a repeat lung test",
+    "Anesthesia visit",
+    "Move everyday items to waist-to-shoulder height",
+    "Shower chair, slip-on shoes, grabber, firm pillow",
+    "Practice: log roll, hip hinge, sit-to-stand, car in and out, splinted cough"
+   ]
+  },
+  {
+   "title": "This month",
+   "start": "2027-10-01",
+   "end": "2027-10-31",
+   "bullets": [
+    "From mid-October, hike technical trails instead of running them.",
+    "Week of Oct 25: deload and final tests. No trap-bar test.",
+    "Get the team’s list of medicines and supplements to stop."
+   ]
+  },
+  {
+   "title": "This month",
+   "start": "2027-11-01",
+   "end": "2027-11-14",
+   "bullets": [
+    "Taper Nov 1 to 14: volume down about 40%; keep short hard efforts.",
+    "Last lifting Thu, Nov 11. Sleep 8 hours or more.",
+    "Surgery Mon, Nov 15. From then on, your team’s plan replaces this one."
+   ]
+  },
+  {
+   "title": "Surgery week",
+   "start": "2027-11-08",
+   "end": "2027-11-15",
+   "bullets": [
+    "Follow the team’s fasting and stop-list instructions exactly",
+    "Pack: incentive spirometer, slip-on shoes, phone charger, loose shirt that opens in front",
+    "Breathwork the evening of Nov 14",
+    "After surgery: walking and breathing as the team directs"
+   ]
+  },
+  {
+   "title": "After surgery",
+   "start": "2027-11-15",
+   "end": "2027-12-05",
+   "bullets": [
+    "Recovery: your team’s plan."
+   ]
+  },
+  {
+   "title": "Food",
+   "bullets": [
+    "Protein 200 g every day. The base day and what to add are in the meal plan.",
+    "Cut: rest 2,800 · training 3,200 · Saturday 3,600 kcal. Deload weeks: 2,800 · 3,000 · 3,200.",
+    "From Aug 2, maintenance: 3,100 · 3,500 · 4,100. Taper: 3,100 · 3,300 · 3,500."
+   ]
+  },
+  {
+   "title": "Test week numbers · week 1",
+   "start": "2026-12-07",
+   "end": "2026-12-13",
+   "bullets": [
+    "Weight average",
+    "Resting heart rate",
+    "Bike 20 min: average watts",
+    "Trap bar 5 reps: lb",
+    "Dead hang: seconds",
+    "Max inspiratory pressure",
+    "Side plank L and R",
+    "Calf raises L and R",
+    "Back 0–10"
+   ]
+  },
+  {
+   "title": "Test week numbers · week 12",
+   "start": "2027-02-22",
+   "end": "2027-02-28",
+   "bullets": [
+    "Weight average",
+    "Resting heart rate",
+    "Bike 20 min: average watts",
+    "Trap bar 5 reps: lb",
+    "Dead hang: seconds",
+    "Max inspiratory pressure",
+    "Side plank L and R",
+    "Calf raises L and R",
+    "Back 0–10"
+   ]
+  },
+  {
+   "title": "Test week numbers · week 25",
+   "start": "2027-05-24",
+   "end": "2027-05-30",
+   "bullets": [
+    "Weight average",
+    "Resting heart rate",
+    "Bike 20 min: average watts",
+    "Trap bar 5 reps: lb",
+    "Dead hang: seconds",
+    "Max inspiratory pressure",
+    "Side plank L and R",
+    "Calf raises L and R",
+    "Back 0–10"
+   ]
+  },
+  {
+   "title": "Test week numbers · week 38",
+   "start": "2027-08-23",
+   "end": "2027-08-29",
+   "bullets": [
+    "Weight average",
+    "Resting heart rate",
+    "Bike 20 min: average watts",
+    "Trap bar 5 reps: lb",
+    "Dead hang: seconds",
+    "Max inspiratory pressure",
+    "Side plank L and R",
+    "Calf raises L and R",
+    "Back 0–10"
+   ]
+  },
+  {
+   "title": "Test week numbers · week 47",
+   "start": "2027-10-25",
+   "end": "2027-10-31",
+   "bullets": [
+    "Weight average",
+    "Resting heart rate",
+    "Bike 20 min: average watts",
+    "Trap bar 5 reps: lb",
+    "Dead hang: seconds",
+    "Max inspiratory pressure",
+    "Side plank L and R",
+    "Calf raises L and R",
+    "Back 0–10"
+   ]
+  }
+ ],
+ "days": [
+  {
+   "date": "2026-11-30",
+   "items": [],
+   "label": "Bridge week: old plan, kept light"
+  },
+  {
+   "date": "2026-12-01",
+   "items": [],
+   "label": "Bridge week: old plan, kept light"
+  },
+  {
+   "date": "2026-12-02",
+   "items": [],
+   "label": "Bridge week: old plan, kept light"
+  },
+  {
+   "date": "2026-12-03",
+   "items": [],
+   "label": "Bridge week: old plan, kept light"
+  },
+  {
+   "date": "2026-12-04",
+   "items": [],
+   "label": "Bridge week: old plan, kept light"
+  },
+  {
+   "date": "2026-12-05",
+   "items": [],
+   "label": "Bridge week: old plan, kept light"
+  },
+  {
+   "date": "2026-12-06",
+   "items": [],
+   "label": "Bridge week: old plan, kept light"
+  },
+  {
+   "date": "2026-12-07",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2026-12-08",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A",
+     "detail": "trap-bar test set"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 25
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2026-12-09",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike test",
+     "minutes": 20
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 15
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2026-12-10",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B",
+     "detail": "plank, calf, hang tests"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2026-12-11",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 50
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2026-12-12",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 75,
+     "detail": "run ≤ 8 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "cut-sat"
+  },
+  {
+   "date": "2026-12-13",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Run + pickups",
+     "minutes": 30,
+     "detail": "6 pickups"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2026-12-14",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2026-12-15",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 25
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2026-12-16",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "6 × 1 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 15
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2026-12-17",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2026-12-18",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 50
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2026-12-19",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 80,
+     "detail": "run ≤ 8 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "cut-sat"
+  },
+  {
+   "date": "2026-12-20",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Run + pickups",
+     "minutes": 30,
+     "detail": "6 pickups"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2026-12-21",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2026-12-22",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 25
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2026-12-23",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "6 × 1 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 15
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2026-12-24",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2026-12-25",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 50
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2026-12-26",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 85,
+     "detail": "run ≤ 8 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "cut-sat"
+  },
+  {
+   "date": "2026-12-27",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Run + pickups",
+     "minutes": 30,
+     "detail": "6 pickups"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2026-12-28",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2026-12-29",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 20
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2026-12-30",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "4 × 1 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 15
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2026-12-31",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-01-01",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 40
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-01-02",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 60,
+     "detail": "run ≤ 6 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "dl-sat"
+  },
+  {
+   "date": "2027-01-03",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Easy run",
+     "minutes": 30
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-01-04",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-01-05",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 25
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-01-06",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "4 × 3 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 15
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-01-07",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-01-08",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 50
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-01-09",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 90,
+     "detail": "run ≤ 8 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "cut-sat"
+  },
+  {
+   "date": "2027-01-10",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "8 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-01-11",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-01-12",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 25
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-01-13",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "4 × 3 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 15
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-01-14",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-01-15",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 50
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-01-16",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 95,
+     "detail": "run ≤ 8 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "cut-sat"
+  },
+  {
+   "date": "2027-01-17",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "8 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-01-18",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-01-19",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 25
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-01-20",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "4 × 3 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 15
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-01-21",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-01-22",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 50
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-01-23",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 100,
+     "detail": "run ≤ 8 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "cut-sat"
+  },
+  {
+   "date": "2027-01-24",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "8 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-01-25",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-01-26",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 20
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-01-27",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "3 × 3 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 15
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-01-28",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-01-29",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 40
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-01-30",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 70,
+     "detail": "run ≤ 6 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "dl-sat"
+  },
+  {
+   "date": "2027-01-31",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Easy run",
+     "minutes": 30
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-02-01",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-02-02",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 25
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-02-03",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "4 × 4 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 15
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-02-04",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-02-05",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 50
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-02-06",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 100,
+     "detail": "run ≤ 8 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "cut-sat"
+  },
+  {
+   "date": "2027-02-07",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "8 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-02-08",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-02-09",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 25
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-02-10",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "4 × 4 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 15
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-02-11",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-02-12",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 50
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-02-13",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 105,
+     "detail": "run ≤ 8 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "cut-sat"
+  },
+  {
+   "date": "2027-02-14",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "8 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-02-15",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-02-16",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 25
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-02-17",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "4 × 4 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 15
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-02-18",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-02-19",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 50
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-02-20",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 105,
+     "detail": "run ≤ 8 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "cut-sat"
+  },
+  {
+   "date": "2027-02-21",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "8 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-02-22",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-02-23",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A",
+     "detail": "trap-bar test set"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 20
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-02-24",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike test",
+     "minutes": 20
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 15
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-02-25",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B",
+     "detail": "plank, calf, hang tests"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-02-26",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 40
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-02-27",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 75,
+     "detail": "run ≤ 6 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "dl-sat"
+  },
+  {
+   "date": "2027-02-28",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Easy run",
+     "minutes": 30
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-03-01",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-03-02",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 30
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-03-03",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "4 × 4 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-03-04",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-03-05",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-03-06",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 105,
+     "detail": "run ≤ 10 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "cut-sat"
+  },
+  {
+   "date": "2027-03-07",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "10 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-03-08",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-03-09",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 30
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-03-10",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "4 × 4 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-03-11",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-03-12",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-03-13",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 110,
+     "detail": "run ≤ 10 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "cut-sat"
+  },
+  {
+   "date": "2027-03-14",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "10 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-03-15",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-03-16",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 30
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-03-17",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "4 × 4 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-03-18",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-03-19",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-03-20",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 115,
+     "detail": "run ≤ 10 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "cut-sat"
+  },
+  {
+   "date": "2027-03-21",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "10 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-03-22",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-03-23",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 30
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-03-24",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "4 × 4 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-03-25",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-03-26",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-03-27",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 120,
+     "detail": "run ≤ 10 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "cut-sat"
+  },
+  {
+   "date": "2027-03-28",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "10 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-03-29",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-03-30",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 20
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-03-31",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "3 × 3 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 15
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-04-01",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-04-02",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 40
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-04-03",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 75,
+     "detail": "run ≤ 6 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "dl-sat"
+  },
+  {
+   "date": "2027-04-04",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Easy run",
+     "minutes": 30
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-04-05",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-04-06",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 30
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-04-07",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "4 × 4 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-04-08",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-04-09",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-04-10",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 120,
+     "detail": "run ≤ 10 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "cut-sat"
+  },
+  {
+   "date": "2027-04-11",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "10 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-04-12",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-04-13",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 30
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-04-14",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "4 × 4 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-04-15",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-04-16",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-04-17",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 125,
+     "detail": "run ≤ 10 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "cut-sat"
+  },
+  {
+   "date": "2027-04-18",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "10 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-04-19",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-04-20",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 30
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-04-21",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "4 × 4 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-04-22",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-04-23",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-04-24",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 130,
+     "detail": "run ≤ 10 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "cut-sat"
+  },
+  {
+   "date": "2027-04-25",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "10 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-04-26",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-04-27",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 20
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-04-28",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "3 × 3 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 15
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-04-29",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-04-30",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 40
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-05-01",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 75,
+     "detail": "run ≤ 6 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "dl-sat"
+  },
+  {
+   "date": "2027-05-02",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Easy run",
+     "minutes": 30
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-05-03",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-05-04",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 30
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-05-05",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "4 × 4 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-05-06",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-05-07",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-05-08",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 130,
+     "detail": "run ≤ 10 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "cut-sat"
+  },
+  {
+   "date": "2027-05-09",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "10 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-05-10",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-05-11",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 30
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-05-12",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "4 × 4 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-05-13",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-05-14",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-05-15",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 135,
+     "detail": "run ≤ 10 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "cut-sat"
+  },
+  {
+   "date": "2027-05-16",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "10 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-05-17",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-05-18",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 30
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-05-19",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "4 × 4 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-05-20",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-05-21",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-05-22",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 135,
+     "detail": "run ≤ 10 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "cut-sat"
+  },
+  {
+   "date": "2027-05-23",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "10 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-05-24",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-05-25",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A",
+     "detail": "trap-bar test set"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 20
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-05-26",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike test",
+     "minutes": 20
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 15
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-05-27",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B",
+     "detail": "plank, calf, hang tests"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-05-28",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 40
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-05-29",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 75,
+     "detail": "run ≤ 6 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "dl-sat"
+  },
+  {
+   "date": "2027-05-30",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Easy run",
+     "minutes": 30
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-05-31",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-06-01",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-06-02",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "5 × 4 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-06-03",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-06-04",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 60
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-06-05",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 135,
+     "detail": "run ≤ 12 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "cut-sat"
+  },
+  {
+   "date": "2027-06-06",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "12 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-06-07",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-06-08",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-06-09",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "5 × 4 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-06-10",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-06-11",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 60
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-06-12",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 140,
+     "detail": "run ≤ 12 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "cut-sat"
+  },
+  {
+   "date": "2027-06-13",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "12 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-06-14",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-06-15",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-06-16",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "5 × 4 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-06-17",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-06-18",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 60
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-06-19",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 150,
+     "detail": "run ≤ 12 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "cut-sat"
+  },
+  {
+   "date": "2027-06-20",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "12 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-06-21",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-06-22",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-06-23",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "5 × 4 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-06-24",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-06-25",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 60
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-06-26",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 155,
+     "detail": "run ≤ 12 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "cut-sat"
+  },
+  {
+   "date": "2027-06-27",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "12 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-06-28",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-06-29",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 20
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-06-30",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "3 × 3 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 15
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-07-01",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-07-02",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 40
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-07-03",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 75,
+     "detail": "run ≤ 6 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "dl-sat"
+  },
+  {
+   "date": "2027-07-04",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Easy run",
+     "minutes": 30
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-07-05",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-07-06",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-07-07",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "5 × 4 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-07-08",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-07-09",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 60
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-07-10",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 150,
+     "detail": "run ≤ 12 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "cut-sat"
+  },
+  {
+   "date": "2027-07-11",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "12 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-07-12",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-07-13",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-07-14",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "5 × 4 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-07-15",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-07-16",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 60
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-07-17",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 160,
+     "detail": "run ≤ 12 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "cut-sat"
+  },
+  {
+   "date": "2027-07-18",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "12 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-07-19",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-07-20",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-07-21",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "5 × 4 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-07-22",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-07-23",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 60
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-07-24",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 165,
+     "detail": "run ≤ 12 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "cut-sat"
+  },
+  {
+   "date": "2027-07-25",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "12 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "cut-train"
+  },
+  {
+   "date": "2027-07-26",
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-07-27",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 20
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-07-28",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "3 × 3 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 15
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-07-29",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-07-30",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 40
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-07-31",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 75,
+     "detail": "run ≤ 6 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "dl-sat"
+  },
+  {
+   "date": "2027-08-01",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Easy run",
+     "minutes": 30
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "dl-train"
+  },
+  {
+   "date": "2027-08-02",
+   "items": [],
+   "target": "mt-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-08-03",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 35
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-08-04",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "5 × 4 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-08-05",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-08-06",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 60
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-08-07",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 160,
+     "detail": "run ≤ 12 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "mt-sat"
+  },
+  {
+   "date": "2027-08-08",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "12 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-08-09",
+   "items": [],
+   "target": "mt-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-08-10",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 35
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-08-11",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "5 × 4 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-08-12",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-08-13",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 60
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-08-14",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 165,
+     "detail": "run ≤ 12 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "mt-sat"
+  },
+  {
+   "date": "2027-08-15",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "12 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-08-16",
+   "items": [],
+   "target": "mt-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-08-17",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 35
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-08-18",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "5 × 4 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-08-19",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-08-20",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 60
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-08-21",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 165,
+     "detail": "run ≤ 12 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "mt-sat"
+  },
+  {
+   "date": "2027-08-22",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "12 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-08-23",
+   "items": [],
+   "target": "mt-rest",
+   "label": "Rest · walk 30–45 min, optional"
+  },
+  {
+   "date": "2027-08-24",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A",
+     "detail": "trap-bar test set"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 20
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-08-25",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike test",
+     "minutes": 20
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 15
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-08-26",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B",
+     "detail": "plank, calf, hang tests"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-08-27",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 40
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-08-28",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 75,
+     "detail": "run ≤ 6 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "mt-sat"
+  },
+  {
+   "date": "2027-08-29",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Easy run",
+     "minutes": 30
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-08-30",
+   "items": [],
+   "target": "mt-rest",
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+  },
+  {
+   "date": "2027-08-31",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 30
+    },
+    {
+     "type": "other",
+     "title": "Post-op skills",
+     "minutes": 5
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-09-01",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "4 × 4 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-09-02",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    },
+    {
+     "type": "other",
+     "title": "Post-op skills",
+     "minutes": 5
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-09-03",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-09-04",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 120,
+     "detail": "run ≤ 8 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "mt-sat"
+  },
+  {
+   "date": "2027-09-05",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "8 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-09-06",
+   "items": [],
+   "target": "mt-rest",
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+  },
+  {
+   "date": "2027-09-07",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 30
+    },
+    {
+     "type": "other",
+     "title": "Post-op skills",
+     "minutes": 5
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-09-08",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "4 × 4 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-09-09",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    },
+    {
+     "type": "other",
+     "title": "Post-op skills",
+     "minutes": 5
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-09-10",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-09-11",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 120,
+     "detail": "run ≤ 8 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "mt-sat"
+  },
+  {
+   "date": "2027-09-12",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "8 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-09-13",
+   "items": [],
+   "target": "mt-rest",
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+  },
+  {
+   "date": "2027-09-14",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 30
+    },
+    {
+     "type": "other",
+     "title": "Post-op skills",
+     "minutes": 5
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-09-15",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "4 × 4 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-09-16",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    },
+    {
+     "type": "other",
+     "title": "Post-op skills",
+     "minutes": 5
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-09-17",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-09-18",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 120,
+     "detail": "run ≤ 8 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "mt-sat"
+  },
+  {
+   "date": "2027-09-19",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "8 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-09-20",
+   "items": [],
+   "target": "mt-rest",
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+  },
+  {
+   "date": "2027-09-21",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 30
+    },
+    {
+     "type": "other",
+     "title": "Post-op skills",
+     "minutes": 5
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-09-22",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "4 × 4 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-09-23",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    },
+    {
+     "type": "other",
+     "title": "Post-op skills",
+     "minutes": 5
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-09-24",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-09-25",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 120,
+     "detail": "run ≤ 8 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "mt-sat"
+  },
+  {
+   "date": "2027-09-26",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "8 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-09-27",
+   "items": [],
+   "target": "mt-rest",
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+  },
+  {
+   "date": "2027-09-28",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 20
+    },
+    {
+     "type": "other",
+     "title": "Post-op skills",
+     "minutes": 5
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-09-29",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "3 × 3 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 15
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-09-30",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    },
+    {
+     "type": "other",
+     "title": "Post-op skills",
+     "minutes": 5
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-10-01",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 40
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-10-02",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 75,
+     "detail": "run ≤ 6 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "mt-sat"
+  },
+  {
+   "date": "2027-10-03",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Easy run",
+     "minutes": 30
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-10-04",
+   "items": [],
+   "target": "mt-rest",
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+  },
+  {
+   "date": "2027-10-05",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 30
+    },
+    {
+     "type": "other",
+     "title": "Post-op skills",
+     "minutes": 5
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-10-06",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "4 × 4 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-10-07",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    },
+    {
+     "type": "other",
+     "title": "Post-op skills",
+     "minutes": 5
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-10-08",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-10-09",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 120,
+     "detail": "run ≤ 8 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "mt-sat"
+  },
+  {
+   "date": "2027-10-10",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "8 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-10-11",
+   "items": [],
+   "target": "mt-rest",
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+  },
+  {
+   "date": "2027-10-12",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 30
+    },
+    {
+     "type": "other",
+     "title": "Post-op skills",
+     "minutes": 5
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-10-13",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "4 × 4 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-10-14",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    },
+    {
+     "type": "other",
+     "title": "Post-op skills",
+     "minutes": 5
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-10-15",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-10-16",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 120,
+     "detail": "run ≤ 8 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "mt-sat"
+  },
+  {
+   "date": "2027-10-17",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "8 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-10-18",
+   "items": [],
+   "target": "mt-rest",
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+  },
+  {
+   "date": "2027-10-19",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 30
+    },
+    {
+     "type": "other",
+     "title": "Post-op skills",
+     "minutes": 5
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-10-20",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "4 × 4 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-10-21",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    },
+    {
+     "type": "other",
+     "title": "Post-op skills",
+     "minutes": 5
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-10-22",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-10-23",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 110,
+     "detail": "run ≤ 8 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "mt-sat"
+  },
+  {
+   "date": "2027-10-24",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "8 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-10-25",
+   "items": [],
+   "target": "mt-rest",
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+  },
+  {
+   "date": "2027-10-26",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 20
+    },
+    {
+     "type": "other",
+     "title": "Post-op skills",
+     "minutes": 5
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-10-27",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike test",
+     "minutes": 20
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 15
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-10-28",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B",
+     "detail": "plank, calf, hang tests"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    },
+    {
+     "type": "other",
+     "title": "Post-op skills",
+     "minutes": 5
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-10-29",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 40
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-10-30",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 75,
+     "detail": "run ≤ 6 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "mt-sat"
+  },
+  {
+   "date": "2027-10-31",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Athleticism",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Easy run",
+     "minutes": 30
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "mt-train"
+  },
+  {
+   "date": "2027-11-01",
+   "items": [],
+   "target": "tp-rest",
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+  },
+  {
+   "date": "2027-11-02",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A (light)",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 20
+    },
+    {
+     "type": "other",
+     "title": "Post-op skills",
+     "minutes": 5
+    }
+   ],
+   "target": "tp-train"
+  },
+  {
+   "date": "2027-11-03",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "3 × 3 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 15
+    }
+   ],
+   "target": "tp-train"
+  },
+  {
+   "date": "2027-11-04",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B (light)",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    },
+    {
+     "type": "other",
+     "title": "Post-op skills",
+     "minutes": 5
+    }
+   ],
+   "target": "tp-train"
+  },
+  {
+   "date": "2027-11-05",
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 40
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles (light)",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "tp-train"
+  },
+  {
+   "date": "2027-11-06",
+   "items": [
+    {
+     "type": "run",
+     "title": "Long run",
+     "minutes": 75,
+     "detail": "run ≤ 5 mi, then hike"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 10
+    }
+   ],
+   "target": "tp-sat"
+  },
+  {
+   "date": "2027-11-07",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Balance + get-ups",
+     "workout": "Athl",
+     "minutes": 30
+    },
+    {
+     "type": "run",
+     "title": "Hills",
+     "detail": "6 × 1 min"
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility",
+     "minutes": 20
+    }
+   ],
+   "target": "tp-train"
+  },
+  {
+   "date": "2027-11-08",
+   "items": [],
+   "target": "tp-rest",
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+  },
+  {
+   "date": "2027-11-09",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A (light)",
+     "workout": "A"
+    },
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 20
+    },
+    {
+     "type": "other",
+     "title": "Post-op skills",
+     "minutes": 5
+    }
+   ],
+   "target": "tp-train"
+  },
+  {
+   "date": "2027-11-10",
+   "items": [
+    {
+     "type": "bike",
+     "title": "Bike intervals",
+     "detail": "3 × 3 min"
+    },
+    {
+     "type": "strength",
+     "title": "Scoliosis + shoulder",
+     "workout": "Scol",
+     "minutes": 40
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 15
+    }
+   ],
+   "target": "tp-train"
+  },
+  {
+   "date": "2027-11-11",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B (light)",
+     "workout": "B"
+    },
+    {
+     "type": "bike",
+     "title": "Z2 bike",
+     "minutes": 20
+    },
+    {
+     "type": "other",
+     "title": "Post-op skills",
+     "minutes": 5
+    }
+   ],
+   "target": "tp-train",
+   "label": "Last lifting day"
+  },
+  {
+   "date": "2027-11-12",
+   "items": [
+    {
+     "type": "run",
+     "title": "Easy run",
+     "minutes": 30
+    },
+    {
+     "type": "mobility",
+     "title": "Mobility"
+    }
+   ],
+   "target": "tp-train"
+  },
+  {
+   "date": "2027-11-13",
+   "items": [
+    {
+     "type": "hike",
+     "title": "Walk",
+     "detail": "45–60 min"
+    }
+   ],
+   "target": "tp-sat"
+  },
+  {
+   "date": "2027-11-14",
+   "items": [
+    {
+     "type": "hike",
+     "title": "Walk",
+     "detail": "20 min"
+    }
+   ],
+   "target": "tp-train",
+   "label": "Surgery tomorrow"
+  },
+  {
+   "date": "2027-11-15",
+   "items": [],
+   "label": "ASC. Breathe, walk and rest as the team directs."
+  },
+  {
+   "date": "2027-11-16",
+   "items": [],
+   "label": "Recovery: your team’s plan"
+  },
+  {
+   "date": "2027-11-17",
+   "items": [],
+   "label": "Recovery: your team’s plan"
+  },
+  {
+   "date": "2027-11-18",
+   "items": [],
+   "label": "Recovery: your team’s plan"
+  },
+  {
+   "date": "2027-11-19",
+   "items": [],
+   "label": "Recovery: your team’s plan"
+  },
+  {
+   "date": "2027-11-20",
+   "items": [],
+   "label": "Recovery: your team’s plan"
+  },
+  {
+   "date": "2027-11-21",
+   "items": [],
+   "label": "Recovery: your team’s plan"
+  },
+  {
+   "date": "2027-11-22",
+   "items": [],
+   "label": "Recovery: your team’s plan"
+  },
+  {
+   "date": "2027-11-23",
+   "items": [],
+   "label": "Recovery: your team’s plan"
+  },
+  {
+   "date": "2027-11-24",
+   "items": [],
+   "label": "Recovery: your team’s plan"
+  },
+  {
+   "date": "2027-11-25",
+   "items": [],
+   "label": "Recovery: your team’s plan"
+  },
+  {
+   "date": "2027-11-26",
+   "items": [],
+   "label": "Recovery: your team’s plan"
+  },
+  {
+   "date": "2027-11-27",
+   "items": [],
+   "label": "Recovery: your team’s plan"
+  },
+  {
+   "date": "2027-11-28",
+   "items": [],
+   "label": "Recovery: your team’s plan"
+  },
+  {
+   "date": "2027-11-29",
+   "items": [],
+   "label": "Recovery: your team’s plan"
+  },
+  {
+   "date": "2027-11-30",
+   "items": [],
+   "label": "Recovery: your team’s plan"
+  },
+  {
+   "date": "2027-12-01",
+   "items": [],
+   "label": "Recovery: your team’s plan"
+  },
+  {
+   "date": "2027-12-02",
+   "items": [],
+   "label": "Recovery: your team’s plan"
+  },
+  {
+   "date": "2027-12-03",
+   "items": [],
+   "label": "Recovery: your team’s plan"
+  },
+  {
+   "date": "2027-12-04",
+   "items": [],
+   "label": "Recovery: your team’s plan"
+  },
+  {
+   "date": "2027-12-05",
+   "items": [],
+   "label": "Recovery: your team’s plan"
+  }
+ ]
+}

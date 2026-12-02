@@ -1,7 +1,7 @@
 import { itemLabel, typeColor } from '../lib/labels'
-import { workoutOn, dayOf, type Plan } from '../lib/plan'
+import { workoutOn, dayOf, routinesOn, type Plan } from '../lib/plan'
 import { formatDuration, pace } from '../lib/progress'
-import { logKey, useStore } from '../lib/store'
+import { logKey, routineDone, useStore } from '../lib/store'
 import { CheckIcon, card } from './ui'
 
 /** A finished day, folded: what was done, with the numbers logged, and a way back in. */
@@ -23,7 +23,7 @@ export function DaySummary({ plan, date }: { plan: Plan; date: string }) {
         <button onClick={() => updateDay(plan.id, date, (d) => ({ ...d, finished: undefined }))} className="hit rounded-full bg-neutral-100 px-4 py-1.5 text-sm font-medium text-neutral-700">Edit</button>
       </div>
       <ul className="space-y-1.5 text-sm">
-        {plan.routine && log.spine && <li className="text-neutral-600">✓ {plan.routine.name}</li>}
+        {routinesOn(plan, day).filter(({ index }) => routineDone(log, index)).map(({ routine, index }) => <li key={`r${index}`} className="text-neutral-600">✓ {routine.name}</li>)}
         {day.items.map((it, i) => {
           const l = log.items?.[i] ?? {}
           const skipped = l.status === 'skipped'
