@@ -11,8 +11,8 @@ export const STATE_LABEL: Record<DayState, string> = { done: 'done', partial: 'p
 export function shortLabel(it: PlanItem, plan?: Plan): string {
   if (it.type === 'race') return it.miles ? `${it.miles} mi` : 'Race'
   if (it.type === 'strength') return (it.workout && plan?.workouts[it.workout]?.short) || (it.workout ? `Str ${it.workout}` : 'Str')
-  if (it.type === 'run') return it.miles != null ? `${it.miles} mi` : 'Run'
-  if (it.type === 'bike') return 'Bike'
+  if (it.type === 'run') return it.miles != null ? `${it.miles} mi` : it.minutes != null ? `Run ${it.minutes}′` : it.title.split(' ')[0]
+  if (it.type === 'bike') return it.minutes != null && !it.detail ? `Bike ${it.minutes}′` : 'Bike'
   if (it.type === 'hike') return 'Hike'
   return it.title.split(' ')[0]
 }

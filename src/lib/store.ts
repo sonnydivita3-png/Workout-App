@@ -1,6 +1,6 @@
 import { create } from 'zustand'
 import { createJSONStorage, persist } from 'zustand/middleware'
-import bundled from '../plans/ice-age-50k.json'
+import bundled from '../plans/asc-prep.json'
 import { checkPlan, type Plan } from './plan'
 
 export type Status = 'done' | 'skipped'
@@ -15,7 +15,9 @@ export interface ItemLog {
 }
 export interface DayLog {
   items?: Record<number, ItemLog>
+  /** The first routine done (older logs); `routines` keeps each by its index. */
   spine?: boolean
+  routines?: Record<number, boolean>
   note?: string
   /** Workout done was tapped: the day shows as a short summary until reopened. */
   finished?: boolean
@@ -23,7 +25,7 @@ export interface DayLog {
 export type Theme = 'dark' | 'light' | 'auto'
 
 export interface State {
-  /** The plan being followed (null: the bundled Ice Age 50K plan). */
+  /** The plan being followed (null: the bundled plan, src/plans/asc-prep.json). */
   plan: Plan | null
   /** Keyed by `${plan id}|${date}`, so a new plan starts with a clean log and an old one keeps its own. */
   logs: Record<string, DayLog>
@@ -131,5 +133,14 @@ export function finishDay(planId: string, date: string, count: number, as: Statu
     const items = { ...d.items }
     for (let i = 0; i < count; i++) if (!items[i]?.status) items[i] = { ...items[i], status: as }
     return { ...d, items, finished: true }
+  })
+}
+
+/** Whether a day's routine was done (the first routine was once logged as `spine`). */
+export const routineDone = (log: DayLog, index: number) => log.routines?.[index] ?? (index === 0 ? !!log.spine : false)
+export function toggleRoutine(planId: string, date: string, index: number) {
+  useStore.getState().updateDay(planId, date, (d) => {
+    const done = !routineDone(d, index)
+    return index === 0 ? { ...d, spine: done, routines: { ...d.routines, 0: done } } : { ...d, routines: { ...d.routines, [index]: done } }
   })
 }

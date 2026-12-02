@@ -1,6 +1,6 @@
 import { useState } from 'react'
 import { shortDate } from '../lib/dates'
-import { notesOn, phaseOf, workoutOn } from '../lib/plan'
+import { notesOn, phaseOf, routinesOf, workoutOn } from '../lib/plan'
 import { usePlan } from '../lib/store'
 import { card, sectionTitle } from './ui'
 
@@ -19,13 +19,13 @@ export function PlanView({ today }: { today: string }) {
 
       {Object.keys(plan.workouts).map((key) => <WorkoutTables key={key} id={key} date={date} />)}
 
-      {plan.routine && (
-        <section className={card}>
-          <p className={sectionTitle}>{plan.routine.name}{plan.routine.minutes ? ` · ${plan.routine.minutes} min` : ''}</p>
-          {plan.routine.when && <p className="mb-2 text-sm text-neutral-500">{plan.routine.when}</p>}
-          <ol className="list-decimal space-y-1 pl-5 text-sm">{plan.routine.steps.map((s) => <li key={s}>{s}</li>)}</ol>
+      {routinesOf(plan).map((r) => (
+        <section key={r.name} className={card}>
+          <p className={sectionTitle}>{r.name}{r.minutes ? ` · ${r.minutes} min` : ''}</p>
+          {(r.when || r.start || r.end) && <p className="mb-2 text-sm text-neutral-500">{[r.when, r.start && r.end ? `${shortDate(r.start)}–${shortDate(r.end)}` : r.start ? `From ${shortDate(r.start)}` : r.end ? `Until ${shortDate(r.end)}` : ''].filter(Boolean).join(' · ')}</p>}
+          <ol className="list-decimal space-y-1 pl-5 text-sm">{r.steps.map((s) => <li key={s}>{s}</li>)}</ol>
         </section>
-      )}
+      ))}
 
       {plan.effort && (
         <section className={card}>

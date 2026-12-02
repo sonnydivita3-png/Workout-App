@@ -1,32 +1,32 @@
 import { describe, expect, it } from 'vitest'
-import raw from '../plans/ice-age-50k.json'
+import raw from '../plans/asc-prep.json'
 import { makeBackup, readBackup } from './backup'
 import { checkPlan, dayOf, type Plan } from './plan'
 import { migrateSaved, type DayLog } from './store'
 import { dayState, formatDuration, pace, parseDuration, weekAverage, weekMiles } from './progress'
 
 const plan = (checkPlan(raw) as { plan: Plan }).plan
-const tue = dayOf(plan, '2026-12-01')!
+const tue = dayOf(plan, '2026-12-08')!
 
 describe('how a day went', () => {
   it('is done, partly done, skipped, missed or still to do', () => {
-    expect(dayState(tue, { items: { 0: { status: 'done' }, 1: { status: 'done' } } }, '2026-12-01')).toBe('done')
-    expect(dayState(tue, { items: { 0: { status: 'done' } } }, '2026-12-01')).toBe('partial')
-    expect(dayState(tue, { items: { 0: { status: 'skipped' }, 1: { status: 'skipped' } } }, '2026-12-04')).toBe('skipped')
-    expect(dayState(tue, undefined, '2026-12-02')).toBe('missed')
-    expect(dayState(tue, undefined, '2026-12-01')).toBe('open')
-    expect(dayState(dayOf(plan, '2026-11-30'), undefined, '2026-12-04')).toBe('rest')
+    expect(dayState(tue, { items: { 0: { status: 'done' }, 1: { status: 'done' } } }, '2026-12-08')).toBe('done')
+    expect(dayState(tue, { items: { 0: { status: 'done' } } }, '2026-12-08')).toBe('partial')
+    expect(dayState(tue, { items: { 0: { status: 'skipped' }, 1: { status: 'skipped' } } }, '2026-12-11')).toBe('skipped')
+    expect(dayState(tue, undefined, '2026-12-09')).toBe('missed')
+    expect(dayState(tue, undefined, '2026-12-08')).toBe('open')
+    expect(dayState(dayOf(plan, '2026-12-07'), undefined, '2026-12-11')).toBe('rest')
   })
 })
 
 describe('a week’s miles', () => {
-  it('counts logged miles, or the plan’s for a run marked done without them', () => {
+  it('counts logged miles (this plan sets runs by time, so there are no planned miles)', () => {
     const logs: Record<string, DayLog> = {
-      [`${plan.id}|2026-12-01`]: { items: { 1: { status: 'done' } } }, // easy 3, no numbers
-      [`${plan.id}|2026-12-03`]: { items: { 1: { status: 'done', miles: 4.3 } } },
-      [`${plan.id}|2026-12-05`]: { items: { 0: { status: 'skipped' } } },
+      [`${plan.id}|2026-12-08`]: { items: { 1: { status: 'done' } } }, // Z2 run, no numbers
+      [`${plan.id}|2026-12-11`]: { items: { 0: { status: 'done', miles: 4.3 } } },
+      [`${plan.id}|2026-12-12`]: { items: { 0: { status: 'done', miles: 6.1 } } },
     }
-    expect(weekMiles(plan, plan.weeks[0], logs)).toEqual({ planned: 13, done: 7.3 })
+    expect(weekMiles(plan, plan.weeks[0], logs)).toEqual({ planned: 0, done: 10.4 })
   })
 })
 
