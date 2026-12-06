@@ -33,6 +33,16 @@ export interface Target {
   carbs?: number | string
   fat?: number
   note?: string
+  /** What to eat on days with this target (replaces the plan's `food.meals`). */
+  meals?: Meal[]
+  /** Extra food notes for these days, shown after the plan's. */
+  notes?: string[]
+}
+
+/** A meal: "Breakfast" and what's in it. */
+export interface Meal {
+  name: string
+  food?: string
 }
 
 export interface Exercise {
@@ -116,6 +126,8 @@ export interface Plan {
   /** One routine (older plans); `routines` takes several. */
   routine?: Routine
   routines?: Routine[]
+  /** The diet shown on every day: meals (unless a day's target has its own) and notes. Shown, not tracked. */
+  food?: { meals?: Meal[]; notes?: string[] }
   effort?: { term: string; meaning: string }[]
   notes?: Note[]
   days: PlanDay[]
@@ -127,6 +139,7 @@ const isObj = (v: unknown): v is Record<string, unknown> => !!v && typeof v === 
 const isStr = (v: unknown): v is string => typeof v === 'string' && v.trim().length > 0
 const isNum = (v: unknown): v is number => typeof v === 'number' && Number.isFinite(v) && v >= 0
 const isStrList = (v: unknown) => Array.isArray(v) && v.every(isStr)
+const isMeals = (v: unknown) => Array.isArray(v) && v.every((m) => isObj(m) && isStr(m.name) && (m.food == null || typeof m.food === 'string'))
 
 /**
  * Check a plan file. Returns the plan, or the problems found (each with where it is), so a file from Claude that's a
@@ -148,6 +161,8 @@ export function checkPlan(raw: unknown): { plan: Plan } | { errors: string[] } {
     if (!isObj(t)) { err(`targets.${k}`, 'must be an object'); continue }
     for (const f of ['kcal', 'protein', 'fat'] as const) if (t[f] != null && !isNum(t[f])) err(`targets.${k}.${f}`, 'must be a number')
     if (t.carbs != null && !isNum(t.carbs) && !isStr(t.carbs)) err(`targets.${k}.carbs`, 'must be a number or text like "720–810"')
+    if (t.meals != null && !isMeals(t.meals)) err(`targets.${k}.meals`, 'must be a list of { name, food }')
+    if (t.notes != null && !isStrList(t.notes)) err(`targets.${k}.notes`, 'must be a list of text')
   }
   const workouts = isObj(p.workouts) ? p.workouts : (err('workouts', 'must be an object (it can be empty: {})'), {})
   for (const [k, w] of Object.entries(workouts)) {
@@ -186,6 +201,13 @@ export function checkPlan(raw: unknown): { plan: Plan } | { errors: string[] } {
     for (const f of ['start', 'end'] as const) if (r[f] != null && !isDate(r[f])) err(`${at}.${f}`, 'must be a date like 2026-11-16')
   }
   if (p.routine != null) checkRoutine(p.routine, 'routine')
+  if (p.food != null) {
+    if (!isObj(p.food)) err('food', 'must be an object')
+    else {
+      if (p.food.meals != null && !isMeals(p.food.meals)) err('food.meals', 'must be a list of { name, food }')
+      if (p.food.notes != null && !isStrList(p.food.notes)) err('food.notes', 'must be a list of text')
+    }
+  }
   if (p.routines != null) {
     if (!Array.isArray(p.routines)) err('routines', 'must be a list')
     else p.routines.forEach((r, i) => checkRoutine(r, `routines[${i}]`))
@@ -259,4 +281,10 @@ export function calendarWeeks(plan: Plan): Week[] {
   const out: Week[] = []
   for (; monday <= plan.end; monday = addDaysIso(monday, 7)) out.push(plan.weeks.find((w) => w.start === monday) ?? { number: 0, start: monday })
   return out
+}
+
+/** What to eat on a day: its target's meals (or the plan's), and the plan's food notes then the target's. */
+export function foodOn(plan: Plan, day: PlanDay | undefined): { meals: Meal[]; notes: string[] } {
+  const t = targetOf(plan, day)
+  return { meals: t?.meals ?? plan.food?.meals ?? [], notes: [...(plan.food?.notes ?? []), ...(t?.notes ?? [])] }
 }

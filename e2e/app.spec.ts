@@ -17,7 +17,13 @@ test('today: check off a lifting day, a run and the routines, and it’s all sti
   const errors = await open(page)
   await expect(page.getByRole('heading', { name: 'Today' })).toBeVisible()
   await expect(page.getByText('Week 1 of 49 · Test week')).toBeVisible()
-  await expect(page.getByText('3,200 kcal · P200')).toBeVisible()
+  // The day's food, right on Today.
+  const food = page.getByRole('region', { name: 'Food' })
+  await expect(food.getByText('3,200 kcal · 200 g protein')).toBeVisible()
+  await expect(food.getByText('Training day')).toBeVisible()
+  await expect(food.getByText('Recovery bowl')).toBeVisible()
+  await expect(food.getByText('Big dinner')).toBeVisible()
+  await expect(food.getByText('Two meals a day. Protein 200 g every day.')).toBeVisible()
 
   // Strength A, Phase 1: tick an exercise and log a set.
   const a = page.getByRole('region', { name: 'Strength A' })
@@ -60,7 +66,8 @@ test('today: check off a lifting day, a run and the routines, and it’s all sti
   await expect(week1.getByText('Test')).toBeVisible()
   await expect(week1.getByText(/Sat 75 min/)).toBeVisible()
   await expect(week1.getByRole('button', { name: /Dec 8: Strength A, Z2 run, done/ })).toBeVisible()
-  await expect(week1.getByRole('button', { name: /Dec 7: rest, rest day/ })).toBeVisible()
+  await expect(week1.getByRole('button', { name: /Dec 11: rest, rest day/ })).toBeVisible()
+  await expect(week1.getByRole('button', { name: /Dec 7: Z2 run, Tendon \+ small muscles, missed/ })).toBeVisible()
   await expect(page.getByRole('region', { name: 'Bridge week' })).toBeVisible()
   expect(errors).toEqual([])
 })
@@ -70,8 +77,10 @@ test('skipping, rest days, other days, phases and surgery day', async ({ page })
   await page.getByRole('region', { name: 'Z2 run' }).getByRole('button', { name: 'Skip' }).click()
   await expect(page.getByRole('region', { name: 'Z2 run' }).getByRole('button', { name: 'Skipped' })).toBeVisible()
 
-  // Monday is a rest day: breathwork, no warm-up.
-  await page.getByRole('button', { name: 'Previous day' }).click()
+  // Friday is the rest day: breathwork, no warm-up, the rest-day food target.
+  for (let i = 0; i < 3; i++) await page.getByRole('button', { name: 'Next day' }).click()
+  await expect(page.getByRole('heading', { name: 'Fri, Dec 11' })).toBeVisible()
+  await expect(page.getByRole('region', { name: 'Food' }).getByText('2,800 kcal · 200 g protein')).toBeVisible()
   await expect(page.locator('p').getByText('Rest day', { exact: true })).toBeVisible()
   await expect(page.getByText('Rest · walk 30–45 min, optional')).toBeVisible()
   await expect(page.getByRole('checkbox', { name: 'Breathwork done' })).toBeVisible()

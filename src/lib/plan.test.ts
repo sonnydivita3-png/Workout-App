@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import raw from '../plans/asc-prep.json'
 import guide from '../../docs/plan-format.md?raw'
-import { addDaysIso, checkPlan, dayOf, notesOn, phaseOf, routinesOn, weekOf, workoutOn } from './plan'
+import { addDaysIso, checkPlan, dayOf, foodOn, notesOn, phaseOf, routinesOn, weekOf, workoutOn } from './plan'
 
 const plan = (() => {
   const r = checkPlan(raw)
@@ -36,7 +36,13 @@ describe('the ASC surgery prep plan file', () => {
 
   it('has the days as printed', () => {
     const titles = (d: string) => day(d).items.map((i) => i.title)
-    expect(day('2026-12-07')).toMatchObject({ items: [], label: 'Rest · walk 30–45 min, optional' })
+    // Monday: Z2 run and tendon work. Friday: rest.
+    expect(titles('2026-12-07')).toEqual(['Z2 run', 'Tendon + small muscles'])
+    expect(day('2026-12-07').items[0]).toMatchObject({ minutes: 50 })
+    expect(day('2026-12-11')).toMatchObject({ items: [], label: 'Rest · walk 30–45 min, optional' })
+    expect(day('2027-09-03')).toMatchObject({ items: [], label: 'Rest · walk 30–45 min, optional · post-op skills, 5 min' })
+    expect(titles('2027-11-08')).toEqual(['Z2 run', 'Tendon + small muscles (light)'])
+    expect(day('2027-11-12')).toMatchObject({ items: [], label: 'Rest · walk 30–45 min, optional · post-op skills, 5 min' })
     expect(day('2026-12-08').items).toEqual([{ type: 'strength', title: 'Strength A', workout: 'A', detail: 'trap-bar test set' }, { type: 'run', title: 'Z2 run', minutes: 25 }])
     expect(titles('2026-12-09')).toEqual(['Bike test', 'Scoliosis + shoulder', 'Z2 bike'])
     expect(day('2026-12-12').items[0]).toEqual({ type: 'run', title: 'Long run', minutes: 75, detail: 'run ≤ 8 mi, then hike' })
@@ -54,13 +60,13 @@ describe('the ASC surgery prep plan file', () => {
   })
 
   it('has the daily food targets as printed', () => {
-    expect([kcal('2026-12-07'), kcal('2026-12-08'), kcal('2026-12-12')]).toEqual([2800, 3200, 3600]) // cut
-    expect([kcal('2026-12-28'), kcal('2026-12-29'), kcal('2027-01-02'), kcal('2027-01-03')]).toEqual([2800, 3000, 3200, 3000]) // deload
+    expect([kcal('2026-12-11'), kcal('2026-12-07'), kcal('2026-12-08'), kcal('2026-12-12')]).toEqual([2800, 3200, 3200, 3600]) // cut: Friday rest, Monday training
+    expect([kcal('2027-01-01'), kcal('2026-12-28'), kcal('2027-01-02'), kcal('2027-01-03')]).toEqual([2800, 3000, 3200, 3000]) // deload
     expect([kcal('2027-02-23'), kcal('2027-02-27')]).toEqual([3000, 3200]) // test week 12 eats like a deload
     expect([kcal('2027-07-27'), kcal('2027-07-31')]).toEqual([3000, 3200]) // last cut deload
-    expect([kcal('2027-08-02'), kcal('2027-08-03'), kcal('2027-08-07')]).toEqual([3100, 3500, 4100]) // maintenance
+    expect([kcal('2027-08-06'), kcal('2027-08-02'), kcal('2027-08-07')]).toEqual([3100, 3500, 4100]) // maintenance
     expect([kcal('2027-09-28'), kcal('2027-10-02')]).toEqual([3500, 4100]) // maintenance deload
-    expect([kcal('2027-11-01'), kcal('2027-11-02'), kcal('2027-11-06'), kcal('2027-11-14')]).toEqual([3100, 3300, 3500, 3300]) // taper
+    expect([kcal('2027-11-05'), kcal('2027-11-01'), kcal('2027-11-06'), kcal('2027-11-14')]).toEqual([3100, 3300, 3500, 3300]) // taper
     expect(plan.targets['cut-train'].protein).toBe(200)
     expect(day('2026-12-02').target).toBeUndefined()
     expect(day('2027-11-15').target).toBeUndefined()
@@ -92,11 +98,21 @@ describe('the ASC surgery prep plan file', () => {
   it('shows the warm-up on session days and breathwork every night, twice a day from Aug 30', () => {
     const on = (d: string) => routinesOn(plan, day(d)).map((r) => r.routine.name)
     expect(on('2026-12-02')).toEqual([]) // bridge week
-    expect(on('2026-12-07')).toEqual(['Breathwork']) // rest day
+    expect(on('2026-12-11')).toEqual(['Breathwork']) // Friday rest
+    expect(on('2026-12-07')).toEqual(['Warm-up', 'Breathwork'])
     expect(on('2026-12-08')).toEqual(['Warm-up', 'Breathwork'])
-    expect(on('2027-08-30')).toEqual(['Breathwork · morning', 'Breathwork · night'])
+    expect(on('2027-09-03')).toEqual(['Breathwork · morning', 'Breathwork · night'])
     expect(on('2027-08-31')).toEqual(['Warm-up', 'Breathwork · morning', 'Breathwork · night'])
     expect(on('2027-11-15')).toEqual([])
+  })
+
+  it('shows the food protocol with each day’s target', () => {
+    expect(foodOn(plan, day('2026-12-07'))).toEqual({ meals: [{ name: 'Recovery bowl', food: 'after training' }, { name: 'Big dinner' }],
+      notes: ['Two meals a day. Protein 200 g every day.', 'What to add by day is in the meal plan.'] })
+    // A target's own meals replace the plan's, and its notes come after.
+    const p = { ...plan, targets: { ...plan.targets, 'cut-sat': { ...plan.targets['cut-sat'], meals: [{ name: 'Breakfast', food: 'Oats' }], notes: ['Carbs during the long run.'] } } }
+    expect(foodOn(p, day('2026-12-12'))).toMatchObject({ meals: [{ name: 'Breakfast', food: 'Oats' }], notes: [expect.any(String), expect.any(String), 'Carbs during the long run.'] })
+    expect(foodOn(plan, undefined).meals).toHaveLength(2)
   })
 
   it('finds the week, phase and notes for a date', () => {
@@ -133,6 +149,7 @@ describe('checking a plan file', () => {
       'day 2027-01-04: is listed twice',
     ]))
     expect(checkPlan(null)).toEqual({ errors: [expect.stringContaining('not a plan')] })
+    expect(checkPlan({ ...minimal, food: { meals: [{ food: 'x' }] } })).toEqual({ errors: ['food.meals: must be a list of { name, food }'] })
     expect(checkPlan({ ...minimal, workouts: { A: { name: 'A', versions: [{ label: 'x', start: '2027-01-01', end: '2027-02-01', exercises: [{ name: 'Row', prescription: '3 × 10', sets: 0 }] }] } } }))
       .toEqual({ errors: ['workouts.A.versions[0].exercises[0].sets: must be a whole number from 1 to 20'] })
   })

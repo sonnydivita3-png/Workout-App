@@ -1,13 +1,13 @@
 import { daysBetween, dayNum, longDate } from '../lib/dates'
-import { addDaysIso, dayOf, phaseOf, routinesOn, targetOf, weekOf } from '../lib/plan'
+import { addDaysIso, dayOf, foodOn, phaseOf, routinesOn, targetOf, weekOf } from '../lib/plan'
 import { dayState } from '../lib/progress'
 import { STATE_DOT, STATE_LABEL } from '../lib/dayStyle'
 import { finishDay, logKey, routineDone, toggleRoutine, usePlan, useStore } from '../lib/store'
 import { ActivityCard, StrengthCard } from './ItemCards'
 import { DaySummary } from './DaySummary'
 import { RoutineCard } from './RoutineCard'
+import { FoodCard } from './FoodCard'
 import { Chevron, card, sectionTitle } from './ui'
-import { targetLine } from '../lib/labels'
 
 /** One day of the plan: what to do, checked off as it's done. */
 export function TodayView({ date, setDate, today }: { date: string; setDate: (d: string) => void; today: string }) {
@@ -87,12 +87,7 @@ export function TodayView({ date, setDate, today }: { date: string; setDate: (d:
               {plan.race.detail && <p className="text-sm opacity-80">{plan.race.detail}</p>}
             </div>
           )}
-          {target && (
-            <div className="flex items-center justify-between gap-3 rounded-2xl bg-surface/70 px-4 py-2.5 text-sm ring-1 ring-neutral-200/60">
-              <span className="text-neutral-500">{target.label ?? 'Target'}</span>
-              <span className="text-right font-medium">{targetLine(target)}</span>
-            </div>
-          )}
+          <FoodCard target={target} {...foodOn(plan, day)} />
           {log.finished && day.items.length > 0 ? (
             <DaySummary plan={plan} date={date} />
           ) : (

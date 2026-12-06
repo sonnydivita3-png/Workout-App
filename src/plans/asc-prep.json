@@ -366,7 +366,7 @@
  ],
  "targets": {
   "cut-rest": {
-   "label": "Rest day",
+   "label": "Friday rest",
    "kcal": 2800,
    "protein": 200
   },
@@ -391,7 +391,7 @@
    "protein": 200
   },
   "mt-rest": {
-   "label": "Rest day, maintenance",
+   "label": "Friday rest, maintenance",
    "kcal": 3100,
    "protein": 200
   },
@@ -406,7 +406,7 @@
    "protein": 200
   },
   "tp-rest": {
-   "label": "Rest day, taper",
+   "label": "Friday rest, taper",
    "kcal": 3100,
    "protein": 200
   },
@@ -1079,7 +1079,7 @@
   "Tend": {
    "name": "Tendon + small muscles",
    "short": "Tendon",
-   "focus": "Friday · 35 min",
+   "focus": "Monday · 35 min",
    "versions": [
     {
      "label": "Phase 1",
@@ -1838,8 +1838,8 @@
   {
    "title": "Food",
    "bullets": [
-    "Protein 200 g every day. The base day and what to add are in the meal plan.",
-    "Cut: rest 2,800 · training 3,200 · Saturday 3,600 kcal. Deload weeks: 2,800 · 3,000 · 3,200.",
+    "Two meals: recovery bowl after training, big dinner. Protein 200 g every day.",
+    "Cut: Friday rest 2,800 · training 3,200 · Saturday 3,600 kcal. Deload weeks: 2,800 · 3,000 · 3,200.",
     "From Aug 2, maintenance: 3,100 · 3,500 · 4,100. Taper: 3,100 · 3,300 · 3,500."
    ]
   },
@@ -1962,9 +1962,20 @@
   },
   {
    "date": "2026-12-07",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 50
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
   },
   {
    "date": "2026-12-08",
@@ -2024,20 +2035,9 @@
   },
   {
    "date": "2026-12-11",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 50
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "cut-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2026-12-12",
@@ -2081,9 +2081,20 @@
   },
   {
    "date": "2026-12-14",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 50
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
   },
   {
    "date": "2026-12-15",
@@ -2141,20 +2152,9 @@
   },
   {
    "date": "2026-12-18",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 50
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "cut-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2026-12-19",
@@ -2198,9 +2198,20 @@
   },
   {
    "date": "2026-12-21",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 50
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
   },
   {
    "date": "2026-12-22",
@@ -2258,20 +2269,9 @@
   },
   {
    "date": "2026-12-25",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 50
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "cut-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2026-12-26",
@@ -2315,9 +2315,20 @@
   },
   {
    "date": "2026-12-28",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 40
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "dl-train"
   },
   {
    "date": "2026-12-29",
@@ -2375,20 +2386,9 @@
   },
   {
    "date": "2027-01-01",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 40
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "dl-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-01-02",
@@ -2431,9 +2431,20 @@
   },
   {
    "date": "2027-01-04",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 50
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
   },
   {
    "date": "2027-01-05",
@@ -2491,20 +2502,9 @@
   },
   {
    "date": "2027-01-08",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 50
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "cut-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-01-09",
@@ -2547,9 +2547,20 @@
   },
   {
    "date": "2027-01-11",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 50
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
   },
   {
    "date": "2027-01-12",
@@ -2607,20 +2618,9 @@
   },
   {
    "date": "2027-01-15",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 50
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "cut-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-01-16",
@@ -2663,9 +2663,20 @@
   },
   {
    "date": "2027-01-18",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 50
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
   },
   {
    "date": "2027-01-19",
@@ -2723,20 +2734,9 @@
   },
   {
    "date": "2027-01-22",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 50
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "cut-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-01-23",
@@ -2779,9 +2779,20 @@
   },
   {
    "date": "2027-01-25",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 40
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "dl-train"
   },
   {
    "date": "2027-01-26",
@@ -2839,20 +2850,9 @@
   },
   {
    "date": "2027-01-29",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 40
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "dl-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-01-30",
@@ -2895,9 +2895,20 @@
   },
   {
    "date": "2027-02-01",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 50
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
   },
   {
    "date": "2027-02-02",
@@ -2955,20 +2966,9 @@
   },
   {
    "date": "2027-02-05",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 50
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "cut-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-02-06",
@@ -3011,9 +3011,20 @@
   },
   {
    "date": "2027-02-08",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 50
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
   },
   {
    "date": "2027-02-09",
@@ -3071,20 +3082,9 @@
   },
   {
    "date": "2027-02-12",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 50
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "cut-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-02-13",
@@ -3127,9 +3127,20 @@
   },
   {
    "date": "2027-02-15",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 50
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
   },
   {
    "date": "2027-02-16",
@@ -3187,20 +3198,9 @@
   },
   {
    "date": "2027-02-19",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 50
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "cut-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-02-20",
@@ -3243,9 +3243,20 @@
   },
   {
    "date": "2027-02-22",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 40
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "dl-train"
   },
   {
    "date": "2027-02-23",
@@ -3305,20 +3316,9 @@
   },
   {
    "date": "2027-02-26",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 40
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "dl-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-02-27",
@@ -3361,9 +3361,20 @@
   },
   {
    "date": "2027-03-01",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
   },
   {
    "date": "2027-03-02",
@@ -3421,20 +3432,9 @@
   },
   {
    "date": "2027-03-05",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 55
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "cut-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-03-06",
@@ -3477,9 +3477,20 @@
   },
   {
    "date": "2027-03-08",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
   },
   {
    "date": "2027-03-09",
@@ -3537,20 +3548,9 @@
   },
   {
    "date": "2027-03-12",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 55
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "cut-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-03-13",
@@ -3593,9 +3593,20 @@
   },
   {
    "date": "2027-03-15",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
   },
   {
    "date": "2027-03-16",
@@ -3653,20 +3664,9 @@
   },
   {
    "date": "2027-03-19",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 55
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "cut-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-03-20",
@@ -3709,9 +3709,20 @@
   },
   {
    "date": "2027-03-22",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
   },
   {
    "date": "2027-03-23",
@@ -3769,20 +3780,9 @@
   },
   {
    "date": "2027-03-26",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 55
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "cut-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-03-27",
@@ -3825,9 +3825,20 @@
   },
   {
    "date": "2027-03-29",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 40
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "dl-train"
   },
   {
    "date": "2027-03-30",
@@ -3885,20 +3896,9 @@
   },
   {
    "date": "2027-04-02",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 40
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "dl-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-04-03",
@@ -3941,9 +3941,20 @@
   },
   {
    "date": "2027-04-05",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
   },
   {
    "date": "2027-04-06",
@@ -4001,20 +4012,9 @@
   },
   {
    "date": "2027-04-09",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 55
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "cut-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-04-10",
@@ -4057,9 +4057,20 @@
   },
   {
    "date": "2027-04-12",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
   },
   {
    "date": "2027-04-13",
@@ -4117,20 +4128,9 @@
   },
   {
    "date": "2027-04-16",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 55
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "cut-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-04-17",
@@ -4173,9 +4173,20 @@
   },
   {
    "date": "2027-04-19",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
   },
   {
    "date": "2027-04-20",
@@ -4233,20 +4244,9 @@
   },
   {
    "date": "2027-04-23",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 55
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "cut-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-04-24",
@@ -4289,9 +4289,20 @@
   },
   {
    "date": "2027-04-26",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 40
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "dl-train"
   },
   {
    "date": "2027-04-27",
@@ -4349,20 +4360,9 @@
   },
   {
    "date": "2027-04-30",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 40
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "dl-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-05-01",
@@ -4405,9 +4405,20 @@
   },
   {
    "date": "2027-05-03",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
   },
   {
    "date": "2027-05-04",
@@ -4465,20 +4476,9 @@
   },
   {
    "date": "2027-05-07",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 55
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "cut-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-05-08",
@@ -4521,9 +4521,20 @@
   },
   {
    "date": "2027-05-10",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
   },
   {
    "date": "2027-05-11",
@@ -4581,20 +4592,9 @@
   },
   {
    "date": "2027-05-14",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 55
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "cut-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-05-15",
@@ -4637,9 +4637,20 @@
   },
   {
    "date": "2027-05-17",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
   },
   {
    "date": "2027-05-18",
@@ -4697,20 +4708,9 @@
   },
   {
    "date": "2027-05-21",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 55
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "cut-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-05-22",
@@ -4753,9 +4753,20 @@
   },
   {
    "date": "2027-05-24",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 40
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "dl-train"
   },
   {
    "date": "2027-05-25",
@@ -4815,20 +4826,9 @@
   },
   {
    "date": "2027-05-28",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 40
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "dl-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-05-29",
@@ -4871,9 +4871,20 @@
   },
   {
    "date": "2027-05-31",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 60
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
   },
   {
    "date": "2027-06-01",
@@ -4931,20 +4942,9 @@
   },
   {
    "date": "2027-06-04",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 60
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "cut-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-06-05",
@@ -4987,9 +4987,20 @@
   },
   {
    "date": "2027-06-07",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 60
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
   },
   {
    "date": "2027-06-08",
@@ -5047,20 +5058,9 @@
   },
   {
    "date": "2027-06-11",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 60
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "cut-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-06-12",
@@ -5103,9 +5103,20 @@
   },
   {
    "date": "2027-06-14",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 60
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
   },
   {
    "date": "2027-06-15",
@@ -5163,20 +5174,9 @@
   },
   {
    "date": "2027-06-18",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 60
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "cut-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-06-19",
@@ -5219,9 +5219,20 @@
   },
   {
    "date": "2027-06-21",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 60
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
   },
   {
    "date": "2027-06-22",
@@ -5279,20 +5290,9 @@
   },
   {
    "date": "2027-06-25",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 60
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "cut-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-06-26",
@@ -5335,9 +5335,20 @@
   },
   {
    "date": "2027-06-28",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 40
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "dl-train"
   },
   {
    "date": "2027-06-29",
@@ -5395,20 +5406,9 @@
   },
   {
    "date": "2027-07-02",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 40
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "dl-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-07-03",
@@ -5451,9 +5451,20 @@
   },
   {
    "date": "2027-07-05",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 60
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
   },
   {
    "date": "2027-07-06",
@@ -5511,20 +5522,9 @@
   },
   {
    "date": "2027-07-09",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 60
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "cut-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-07-10",
@@ -5567,9 +5567,20 @@
   },
   {
    "date": "2027-07-12",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 60
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
   },
   {
    "date": "2027-07-13",
@@ -5627,20 +5638,9 @@
   },
   {
    "date": "2027-07-16",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 60
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "cut-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-07-17",
@@ -5683,9 +5683,20 @@
   },
   {
    "date": "2027-07-19",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 60
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "cut-train"
   },
   {
    "date": "2027-07-20",
@@ -5743,20 +5754,9 @@
   },
   {
    "date": "2027-07-23",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 60
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "cut-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-07-24",
@@ -5799,9 +5799,20 @@
   },
   {
    "date": "2027-07-26",
-   "items": [],
-   "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 40
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "dl-train"
   },
   {
    "date": "2027-07-27",
@@ -5859,20 +5870,9 @@
   },
   {
    "date": "2027-07-30",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 40
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "dl-train"
+   "items": [],
+   "target": "cut-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-07-31",
@@ -5915,9 +5915,20 @@
   },
   {
    "date": "2027-08-02",
-   "items": [],
-   "target": "mt-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 60
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "mt-train"
   },
   {
    "date": "2027-08-03",
@@ -5975,20 +5986,9 @@
   },
   {
    "date": "2027-08-06",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 60
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "mt-train"
+   "items": [],
+   "target": "mt-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-08-07",
@@ -6031,9 +6031,20 @@
   },
   {
    "date": "2027-08-09",
-   "items": [],
-   "target": "mt-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 60
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "mt-train"
   },
   {
    "date": "2027-08-10",
@@ -6091,20 +6102,9 @@
   },
   {
    "date": "2027-08-13",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 60
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "mt-train"
+   "items": [],
+   "target": "mt-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-08-14",
@@ -6147,9 +6147,20 @@
   },
   {
    "date": "2027-08-16",
-   "items": [],
-   "target": "mt-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 60
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "mt-train"
   },
   {
    "date": "2027-08-17",
@@ -6207,20 +6218,9 @@
   },
   {
    "date": "2027-08-20",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 60
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "mt-train"
+   "items": [],
+   "target": "mt-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-08-21",
@@ -6263,9 +6263,20 @@
   },
   {
    "date": "2027-08-23",
-   "items": [],
-   "target": "mt-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 40
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "mt-train"
   },
   {
    "date": "2027-08-24",
@@ -6325,20 +6336,9 @@
   },
   {
    "date": "2027-08-27",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 40
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "mt-train"
+   "items": [],
+   "target": "mt-rest",
+   "label": "Rest · walk 30–45 min, optional"
   },
   {
    "date": "2027-08-28",
@@ -6381,9 +6381,20 @@
   },
   {
    "date": "2027-08-30",
-   "items": [],
-   "target": "mt-rest",
-   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "mt-train"
   },
   {
    "date": "2027-08-31",
@@ -6451,20 +6462,9 @@
   },
   {
    "date": "2027-09-03",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 55
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "mt-train"
+   "items": [],
+   "target": "mt-rest",
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
   },
   {
    "date": "2027-09-04",
@@ -6507,9 +6507,20 @@
   },
   {
    "date": "2027-09-06",
-   "items": [],
-   "target": "mt-rest",
-   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "mt-train"
   },
   {
    "date": "2027-09-07",
@@ -6577,20 +6588,9 @@
   },
   {
    "date": "2027-09-10",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 55
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "mt-train"
+   "items": [],
+   "target": "mt-rest",
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
   },
   {
    "date": "2027-09-11",
@@ -6633,9 +6633,20 @@
   },
   {
    "date": "2027-09-13",
-   "items": [],
-   "target": "mt-rest",
-   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "mt-train"
   },
   {
    "date": "2027-09-14",
@@ -6703,20 +6714,9 @@
   },
   {
    "date": "2027-09-17",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 55
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "mt-train"
+   "items": [],
+   "target": "mt-rest",
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
   },
   {
    "date": "2027-09-18",
@@ -6759,9 +6759,20 @@
   },
   {
    "date": "2027-09-20",
-   "items": [],
-   "target": "mt-rest",
-   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "mt-train"
   },
   {
    "date": "2027-09-21",
@@ -6829,20 +6840,9 @@
   },
   {
    "date": "2027-09-24",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 55
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "mt-train"
+   "items": [],
+   "target": "mt-rest",
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
   },
   {
    "date": "2027-09-25",
@@ -6885,9 +6885,20 @@
   },
   {
    "date": "2027-09-27",
-   "items": [],
-   "target": "mt-rest",
-   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 40
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "mt-train"
   },
   {
    "date": "2027-09-28",
@@ -6955,20 +6966,9 @@
   },
   {
    "date": "2027-10-01",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 40
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "mt-train"
+   "items": [],
+   "target": "mt-rest",
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
   },
   {
    "date": "2027-10-02",
@@ -7011,9 +7011,20 @@
   },
   {
    "date": "2027-10-04",
-   "items": [],
-   "target": "mt-rest",
-   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "mt-train"
   },
   {
    "date": "2027-10-05",
@@ -7081,20 +7092,9 @@
   },
   {
    "date": "2027-10-08",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 55
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "mt-train"
+   "items": [],
+   "target": "mt-rest",
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
   },
   {
    "date": "2027-10-09",
@@ -7137,9 +7137,20 @@
   },
   {
    "date": "2027-10-11",
-   "items": [],
-   "target": "mt-rest",
-   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "mt-train"
   },
   {
    "date": "2027-10-12",
@@ -7207,20 +7218,9 @@
   },
   {
    "date": "2027-10-15",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 55
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "mt-train"
+   "items": [],
+   "target": "mt-rest",
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
   },
   {
    "date": "2027-10-16",
@@ -7263,9 +7263,20 @@
   },
   {
    "date": "2027-10-18",
-   "items": [],
-   "target": "mt-rest",
-   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 55
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "mt-train"
   },
   {
    "date": "2027-10-19",
@@ -7333,20 +7344,9 @@
   },
   {
    "date": "2027-10-22",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 55
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "mt-train"
+   "items": [],
+   "target": "mt-rest",
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
   },
   {
    "date": "2027-10-23",
@@ -7389,9 +7389,20 @@
   },
   {
    "date": "2027-10-25",
-   "items": [],
-   "target": "mt-rest",
-   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 40
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "mt-train"
   },
   {
    "date": "2027-10-26",
@@ -7460,20 +7471,9 @@
   },
   {
    "date": "2027-10-29",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 40
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "mt-train"
+   "items": [],
+   "target": "mt-rest",
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
   },
   {
    "date": "2027-10-30",
@@ -7516,9 +7516,20 @@
   },
   {
    "date": "2027-11-01",
-   "items": [],
-   "target": "tp-rest",
-   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 40
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles (light)",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "tp-train"
   },
   {
    "date": "2027-11-02",
@@ -7586,20 +7597,9 @@
   },
   {
    "date": "2027-11-05",
-   "items": [
-    {
-     "type": "run",
-     "title": "Z2 run",
-     "minutes": 40
-    },
-    {
-     "type": "strength",
-     "title": "Tendon + small muscles (light)",
-     "workout": "Tend",
-     "minutes": 35
-    }
-   ],
-   "target": "tp-train"
+   "items": [],
+   "target": "tp-rest",
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
   },
   {
    "date": "2027-11-06",
@@ -7642,9 +7642,20 @@
   },
   {
    "date": "2027-11-08",
-   "items": [],
-   "target": "tp-rest",
-   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+   "items": [
+    {
+     "type": "run",
+     "title": "Z2 run",
+     "minutes": 40
+    },
+    {
+     "type": "strength",
+     "title": "Tendon + small muscles (light)",
+     "workout": "Tend",
+     "minutes": 35
+    }
+   ],
+   "target": "tp-train"
   },
   {
    "date": "2027-11-09",
@@ -7713,18 +7724,9 @@
   },
   {
    "date": "2027-11-12",
-   "items": [
-    {
-     "type": "run",
-     "title": "Easy run",
-     "minutes": 30
-    },
-    {
-     "type": "mobility",
-     "title": "Mobility"
-    }
-   ],
-   "target": "tp-train"
+   "items": [],
+   "target": "tp-rest",
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
   },
   {
    "date": "2027-11-13",
@@ -7854,5 +7856,20 @@
    "items": [],
    "label": "Recovery: your team’s plan"
   }
- ]
+ ],
+ "food": {
+  "meals": [
+   {
+    "name": "Recovery bowl",
+    "food": "after training"
+   },
+   {
+    "name": "Big dinner"
+   }
+  ],
+  "notes": [
+   "Two meals a day. Protein 200 g every day.",
+   "What to add by day is in the meal plan."
+  ]
+ }
 }
