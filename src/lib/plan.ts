@@ -24,6 +24,8 @@ export interface PlanDay {
   /** A key of `targets`. */
   target?: string
   items: PlanItem[]
+  /** This day's meals, when they change day to day (replaces the target's and the plan's). */
+  meals?: Meal[]
 }
 
 export interface Target {
@@ -43,6 +45,8 @@ export interface Target {
 export interface Meal {
   name: string
   food?: string
+  /** What this day adds to it: "1 banana", "2 cups rice". */
+  add?: string
 }
 
 export interface Exercise {
@@ -127,7 +131,7 @@ export interface Plan {
   routine?: Routine
   routines?: Routine[]
   /** The diet shown on every day: meals (unless a day's target has its own) and notes. Shown, not tracked. */
-  food?: { meals?: Meal[]; notes?: string[] }
+  food?: { meals?: Meal[]; notes?: string[]; /** What's in each meal, by its name, for meals listed without `food`. */ recipes?: Record<string, string> }
   effort?: { term: string; meaning: string }[]
   notes?: Note[]
   days: PlanDay[]
@@ -139,7 +143,7 @@ const isObj = (v: unknown): v is Record<string, unknown> => !!v && typeof v === 
 const isStr = (v: unknown): v is string => typeof v === 'string' && v.trim().length > 0
 const isNum = (v: unknown): v is number => typeof v === 'number' && Number.isFinite(v) && v >= 0
 const isStrList = (v: unknown) => Array.isArray(v) && v.every(isStr)
-const isMeals = (v: unknown) => Array.isArray(v) && v.every((m) => isObj(m) && isStr(m.name) && (m.food == null || typeof m.food === 'string'))
+const isMeals = (v: unknown) => Array.isArray(v) && v.every((m) => isObj(m) && isStr(m.name) && (m.food == null || typeof m.food === 'string') && (m.add == null || typeof m.add === 'string'))
 
 /**
  * Check a plan file. Returns the plan, or the problems found (each with where it is), so a file from Claude that's a
@@ -206,6 +210,7 @@ export function checkPlan(raw: unknown): { plan: Plan } | { errors: string[] } {
     else {
       if (p.food.meals != null && !isMeals(p.food.meals)) err('food.meals', 'must be a list of { name, food }')
       if (p.food.notes != null && !isStrList(p.food.notes)) err('food.notes', 'must be a list of text')
+      if (p.food.recipes != null && !(isObj(p.food.recipes) && Object.values(p.food.recipes).every(isStr))) err('food.recipes', 'must map meal names to text')
     }
   }
   if (p.routines != null) {
@@ -223,6 +228,7 @@ export function checkPlan(raw: unknown): { plan: Plan } | { errors: string[] } {
       if (seen.has(d.date)) err(dat, 'is listed twice')
       seen.add(d.date)
       if (d.target != null && !(isStr(d.target) && d.target in targets)) err(`${dat}.target`, `"${String(d.target)}" isn't in targets`)
+      if (d.meals != null && !isMeals(d.meals)) err(`${dat}.meals`, 'must be a list of { name, food, add }')
       if (!Array.isArray(d.items)) return err(`${dat}.items`, 'must be a list (empty for a rest day)')
       d.items.forEach((it, j) => {
         const iat = `${dat}.items[${j}]`
@@ -286,5 +292,9 @@ export function calendarWeeks(plan: Plan): Week[] {
 /** What to eat on a day: its target's meals (or the plan's), and the plan's food notes then the target's. */
 export function foodOn(plan: Plan, day: PlanDay | undefined): { meals: Meal[]; notes: string[] } {
   const t = targetOf(plan, day)
-  return { meals: t?.meals ?? plan.food?.meals ?? [], notes: [...(plan.food?.notes ?? []), ...(t?.notes ?? [])] }
+  // A day outside the plan's eating (a bridge week, recovery) has no target and no meals of its own: nothing to show.
+  if (!day || (!t && !day.meals)) return { meals: [], notes: [] }
+  const recipes = plan.food?.recipes ?? {}
+  const meals = (day.meals ?? t?.meals ?? plan.food?.meals ?? []).map((m) => (m.food == null && Object.hasOwn(recipes, m.name) ? { ...m, food: recipes[m.name] } : m))
+  return { meals, notes: [...(plan.food?.notes ?? []), ...(t?.notes ?? [])] }
 }

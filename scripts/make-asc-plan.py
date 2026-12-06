@@ -326,6 +326,77 @@ for n, kind, *_ in W:
         s = wk_start(n)
         notes.append(dict(title=f'Test week numbers · week {n}', start=iso(s), end=iso(s + dt.timedelta(days=6)), bullets=TESTS))
 
+# ---- food (from the meal plan) ----
+BOWL = ('1 cup plain nonfat Greek yogurt, 1.5 scoops whey, 1 cup frozen wild blueberries, ½ cup dry oats, 1 tbsp ground '
+        'flaxseed, 1 tbsp natural cocoa powder, 1 oz walnuts. Coffee or green tea. About 780 kcal, 72 g protein.')
+PLATES = {
+ 'salmon': ('Dinner: salmon', '9 oz cooked salmon, 18 oz baked sweet potato, 2 cups broccoli, 1 tbsp olive oil. 1,160 kcal, 73 g protein.'),
+ 'chicken': ('Dinner: chicken burrito bowl', '6 oz cooked chicken breast, 1 cup black beans, 1.5 cups cooked brown rice, 2 cups sautéed peppers '
+             'and onions, ½ avocado, ½ cup salsa, ½ tbsp olive oil. 1,140 kcal, 81 g protein.'),
+ 'steak': ('Dinner: steak and potatoes', '7 oz cooked top sirloin, 18 oz baked potatoes, 1 cup cooked spinach with garlic, 2 tbsp olive oil. '
+           '1,130 kcal, 77 g protein. The lowest-fiber plate, easier on your gut before Saturday’s long session.'),
+}
+PLATE_BY_WEEKDAY = ['salmon', 'chicken', 'salmon', 'chicken', 'steak', 'salmon', 'chicken']  # Mon..Sun
+SALAD = ('Salad', '3 cups spinach or arugula, 1 cup cherry tomatoes, ½ cup cooked beets, ½ cup chickpeas, 1 tbsp extra-virgin olive oil '
+         'with vinegar. 340 kcal, 13 g protein.')
+DESSERT = ('Dessert', '1.5 cups plain nonfat Greek yogurt, ½ cup frozen tart cherries, 1 oz pumpkin seeds, 2 tsp honey. 440 kcal, 44 g protein.')
+# What to add by day: (recovery bowl, during training, dinner), by target.
+ADDS = {
+ 'cut-rest': ('1 banana', None, None), 'cut-train': ('1 banana', None, '2 cups rice'), 'cut-sat': ('1 banana', '75 g carbs', '2.5 cups rice'),
+ 'dl-train': ('1 banana', None, '1 cup rice'), 'dl-sat': ('1 banana', None, '2 cups rice'),
+ 'mt-rest': ('1 banana', None, '1.5 cups rice'), 'mt-train': ('2 bananas', '50 g carbs', '2 cups rice'),
+ 'mt-sat': ('2 bananas, oats and honey', '100 g carbs', '3 cups rice'),
+ 'tp-rest': ('1 banana', None, '1.5 cups rice'), 'tp-train': ('2 bananas', None, '2 cups rice'), 'tp-sat': ('2 bananas', None, '3 cups rice'),
+}
+def meals_for(date, target):
+    bowl, during, dinner = ADDS[target]
+    rest = target.endswith('-rest')
+    plate_name, plate = PLATES[PLATE_BY_WEEKDAY[D(date).weekday()]]
+    # Ingredients come from food.recipes, by name; a day lists only its meals and what it adds.
+    out = [dict(name='Recovery bowl', add=bowl)]
+    if during: out.append(dict(name='During training', add=during))
+    out.append(dict(name=plate_name, **({'add': dinner} if dinner else {})))
+    out += [dict(name=SALAD[0]), dict(name=DESSERT[0])]
+    return out
+for d in days:
+    if d.get('target') in ADDS: d['meals'] = meals_for(d['date'], d['target'])
+SAT_CARBS = 'Saturday’s during-training carbs are a floor. On sessions over 2 hours, go up to 30 to 60 g an hour, and take 1 cup of rice off dinner for every extra 50 g.'
+for k in ('cut-sat', 'mt-sat'): T[k]['notes'] = [SAT_CARBS]
+for k in ('cut-rest', 'mt-rest', 'tp-rest'): T[k]['notes'] = ['Rest day: the recovery bowl is simply your first meal, at your usual time.']
+FOOD = dict(recipes={
+ 'Recovery bowl': 'Within an hour after training (on Friday, your first meal). ' + BOWL,
+ 'During training': 'Sports drink or gels, sipped during the session.',
+ **{name: food for name, food in PLATES.values()}, SALAD[0]: SALAD[1], DESSERT[0]: DESSERT[1],
+}, notes=[
+ 'Two meals and no lunch: the recovery bowl within an hour after your morning session, then a big dinner. On Friday, the bowl is simply your first meal. Protein 200 g a day.',
+ 'Before training: water, and coffee or green tea if you like. Training on an empty stomach is fine for most sessions.',
+ 'If the back half of a weekday session drags, sip 25 to 50 g of carbs during it and take the same off dinner (50 g is 1 cup of rice).',
+ 'Finish dinner 2 to 3 hours before bed.',
+ 'Optional, for tendons: 15 g of collagen or gelatin with a kiwi or an orange on waking, 30 to 60 minutes before training. About 100 kcal; don’t count it toward protein.',
+ 'Carb blocks, about 200 kcal each: 1 cup cooked rice · 8 oz baked potato or sweet potato (in place of a cup of rice) · 2 bananas · ½ cup dry oats and 1 tbsp honey · 50 g carbs of sports drink or gels.',
+ 'Weigh and log the food for the first two weeks, then spot-check.',
+])
+notes += [
+ dict(title='Meal plan', bullets=['Two meals a day: a recovery bowl after training and a big dinner (plate, salad, dessert). The day’s meals and what to add are on Today.',
+   'Dinner plates: salmon Mon, Wed, Sat · chicken burrito bowl Tue, Thu, Sun · steak and potatoes Fri.',
+   'Fat is about a third of calories, mostly olive oil, nuts, seeds, fish and avocado. Get antioxidants from food, not high-dose vitamin C and E pills.']),
+ dict(title='Prep once, eat all week', bullets=['Bake all the chicken at 425°F for 20 to 25 minutes, to 165°F inside; slice into three containers.',
+   'Cook about 6 cups of dry rice (about 17 cups cooked). Put 1.5 cups in each chicken container and portion the rest by day: 2 cups for training days, 2.5 cups for Saturday.',
+   'Bake the sweet potatoes at 400°F for 45 to 60 minutes, or microwave one each salmon night for 8 to 10 minutes.',
+   'Rinse the beans and chickpeas, drain the beets and wash the greens, so the salad takes two minutes.',
+   'Recovery bowl: stir the whey into the yogurt, then add the frozen berries, raw oats, flax, cocoa and walnuts. Mixing it the night before softens the oats.',
+   'Salmon: 400°F for 12 to 15 minutes, until it flakes and reads 145°F. Steak: sear 3 to 5 minutes a side, to at least 145°F, rest 3 minutes.',
+   'Dessert: yogurt, cherries straight from the freezer, seeds and honey.']),
+ dict(title='Weekly groceries (cut period)', bullets=['Fish and meat: salmon, three 12 oz fillets (2.25 lb) · chicken breast 1.5 lb · one 9 to 10 oz top sirloin',
+   'Dairy and protein: plain nonfat Greek yogurt, five 32 oz tubs · whey, about 11 scoops',
+   'Produce: 8 bananas · 4 lb sweet potatoes · 1.5 lb russet or gold potatoes · two 16 oz tubs of spinach or arugula · 4 pints cherry tomatoes · 2 avocados · 1 head garlic',
+   'Frozen: wild blueberries about 2.5 lb (7 cups) · tart cherries 1 lb · broccoli, two 12 oz bags · pepper and onion mix, two 14 to 16 oz bags · chopped spinach, one 10 oz bag',
+   'Cans and jars: black beans, two 15 oz · chickpeas, three 15 oz · beets, three 15 oz cans or 8 oz packs · salsa, one 16 oz jar',
+   'Pantry: oats (42 oz, about 4 weeks) · rice (5 lb, about 2 weeks) · walnuts and pumpkin seeds (1 lb each, about 2 weeks) · ground flaxseed (keep it in the fridge) · natural cocoa · extra-virgin olive oil, about 7 oz a week · honey, about 5 tbsp a week · vinegar · coffee or green tea · sports drink or gels, 75 g carbs for Saturday · seasonings',
+   'Optional: collagen or gelatin, and kiwis or oranges',
+   'From Aug 2: add about 6 more bananas, 2 more cups of cooked rice, a little more oats and honey, and sports drink for about 350 g of carbs a week.']),
+]
+
 plan = {
  'format': 'durata-plan', 'version': 1, 'id': 'asc-prep-2027', 'name': 'ASC surgery prep',
  'description': '49 weeks, Dec 7, 2026 to surgery on Mon, Nov 15, 2027. Every session starts with the 15-minute warm-up; breathwork every night.',
@@ -333,9 +404,7 @@ plan = {
  'race': dict(date='2027-11-15', name='ASC surgery', detail='Breathe, walk and rest as the team directs.', label='Surgery'),
  'phases': phases, 'weeks': weeks, 'targets': T, 'workouts': workouts, 'routines': routines,
  'effort': effort, 'notes': notes, 'days': days,
- # Shown on Today with the day's kcal target. The meal plan's day-by-day additions go in each target's `meals`.
- 'food': dict(meals=[dict(name='Recovery bowl', food='after training'), dict(name='Big dinner')],
-              notes=['Two meals a day. Protein 200 g every day.', 'What to add by day is in the meal plan.']),
+ 'food': FOOD,
 }
 json.dump(plan, open(sys.argv[1], 'w'), ensure_ascii=False, indent=1)
 print(len(days), 'days', days[0]['date'], days[-1]['date'])

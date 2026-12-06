@@ -368,7 +368,10 @@
   "cut-rest": {
    "label": "Friday rest",
    "kcal": 2800,
-   "protein": 200
+   "protein": 200,
+   "notes": [
+    "Rest day: the recovery bowl is simply your first meal, at your usual time."
+   ]
   },
   "cut-train": {
    "label": "Training day",
@@ -378,7 +381,10 @@
   "cut-sat": {
    "label": "Saturday",
    "kcal": 3600,
-   "protein": 200
+   "protein": 200,
+   "notes": [
+    "Saturday’s during-training carbs are a floor. On sessions over 2 hours, go up to 30 to 60 g an hour, and take 1 cup of rice off dinner for every extra 50 g."
+   ]
   },
   "dl-train": {
    "label": "Training day, deload week",
@@ -393,7 +399,10 @@
   "mt-rest": {
    "label": "Friday rest, maintenance",
    "kcal": 3100,
-   "protein": 200
+   "protein": 200,
+   "notes": [
+    "Rest day: the recovery bowl is simply your first meal, at your usual time."
+   ]
   },
   "mt-train": {
    "label": "Training day, maintenance",
@@ -403,12 +412,18 @@
   "mt-sat": {
    "label": "Saturday, maintenance",
    "kcal": 4100,
-   "protein": 200
+   "protein": 200,
+   "notes": [
+    "Saturday’s during-training carbs are a floor. On sessions over 2 hours, go up to 30 to 60 g an hour, and take 1 cup of rice off dinner for every extra 50 g."
+   ]
   },
   "tp-rest": {
    "label": "Friday rest, taper",
    "kcal": 3100,
-   "protein": 200
+   "protein": 200,
+   "notes": [
+    "Rest day: the recovery bowl is simply your first meal, at your usual time."
+   ]
   },
   "tp-train": {
    "label": "Training day, taper",
@@ -1922,6 +1937,39 @@
     "Calf raises L and R",
     "Back 0–10"
    ]
+  },
+  {
+   "title": "Meal plan",
+   "bullets": [
+    "Two meals a day: a recovery bowl after training and a big dinner (plate, salad, dessert). The day’s meals and what to add are on Today.",
+    "Dinner plates: salmon Mon, Wed, Sat · chicken burrito bowl Tue, Thu, Sun · steak and potatoes Fri.",
+    "Fat is about a third of calories, mostly olive oil, nuts, seeds, fish and avocado. Get antioxidants from food, not high-dose vitamin C and E pills."
+   ]
+  },
+  {
+   "title": "Prep once, eat all week",
+   "bullets": [
+    "Bake all the chicken at 425°F for 20 to 25 minutes, to 165°F inside; slice into three containers.",
+    "Cook about 6 cups of dry rice (about 17 cups cooked). Put 1.5 cups in each chicken container and portion the rest by day: 2 cups for training days, 2.5 cups for Saturday.",
+    "Bake the sweet potatoes at 400°F for 45 to 60 minutes, or microwave one each salmon night for 8 to 10 minutes.",
+    "Rinse the beans and chickpeas, drain the beets and wash the greens, so the salad takes two minutes.",
+    "Recovery bowl: stir the whey into the yogurt, then add the frozen berries, raw oats, flax, cocoa and walnuts. Mixing it the night before softens the oats.",
+    "Salmon: 400°F for 12 to 15 minutes, until it flakes and reads 145°F. Steak: sear 3 to 5 minutes a side, to at least 145°F, rest 3 minutes.",
+    "Dessert: yogurt, cherries straight from the freezer, seeds and honey."
+   ]
+  },
+  {
+   "title": "Weekly groceries (cut period)",
+   "bullets": [
+    "Fish and meat: salmon, three 12 oz fillets (2.25 lb) · chicken breast 1.5 lb · one 9 to 10 oz top sirloin",
+    "Dairy and protein: plain nonfat Greek yogurt, five 32 oz tubs · whey, about 11 scoops",
+    "Produce: 8 bananas · 4 lb sweet potatoes · 1.5 lb russet or gold potatoes · two 16 oz tubs of spinach or arugula · 4 pints cherry tomatoes · 2 avocados · 1 head garlic",
+    "Frozen: wild blueberries about 2.5 lb (7 cups) · tart cherries 1 lb · broccoli, two 12 oz bags · pepper and onion mix, two 14 to 16 oz bags · chopped spinach, one 10 oz bag",
+    "Cans and jars: black beans, two 15 oz · chickpeas, three 15 oz · beets, three 15 oz cans or 8 oz packs · salsa, one 16 oz jar",
+    "Pantry: oats (42 oz, about 4 weeks) · rice (5 lb, about 2 weeks) · walnuts and pumpkin seeds (1 lb each, about 2 weeks) · ground flaxseed (keep it in the fridge) · natural cocoa · extra-virgin olive oil, about 7 oz a week · honey, about 5 tbsp a week · vinegar · coffee or green tea · sports drink or gels, 75 g carbs for Saturday · seasonings",
+    "Optional: collagen or gelatin, and kiwis or oranges",
+    "From Aug 2: add about 6 more bananas, 2 more cups of cooked rice, a little more oats and honey, and sports drink for about 350 g of carbs a week."
+   ]
   }
  ],
  "days": [
@@ -1975,7 +2023,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2026-12-08",
@@ -1992,7 +2056,23 @@
      "minutes": 25
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2026-12-09",
@@ -2014,7 +2094,23 @@
      "minutes": 15
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2026-12-10",
@@ -2031,13 +2127,44 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2026-12-11",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2026-12-12",
@@ -2054,7 +2181,27 @@
      "minutes": 10
     }
    ],
-   "target": "cut-sat"
+   "target": "cut-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "During training",
+     "add": "75 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2026-12-13",
@@ -2077,7 +2224,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2026-12-14",
@@ -2094,7 +2257,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2026-12-15",
@@ -2110,7 +2289,23 @@
      "minutes": 25
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2026-12-16",
@@ -2132,7 +2327,23 @@
      "minutes": 15
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2026-12-17",
@@ -2148,13 +2359,44 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2026-12-18",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2026-12-19",
@@ -2171,7 +2413,27 @@
      "minutes": 10
     }
    ],
-   "target": "cut-sat"
+   "target": "cut-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "During training",
+     "add": "75 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2026-12-20",
@@ -2194,7 +2456,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2026-12-21",
@@ -2211,7 +2489,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2026-12-22",
@@ -2227,7 +2521,23 @@
      "minutes": 25
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2026-12-23",
@@ -2249,7 +2559,23 @@
      "minutes": 15
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2026-12-24",
@@ -2265,13 +2591,44 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2026-12-25",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2026-12-26",
@@ -2288,7 +2645,27 @@
      "minutes": 10
     }
    ],
-   "target": "cut-sat"
+   "target": "cut-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "During training",
+     "add": "75 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2026-12-27",
@@ -2311,7 +2688,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2026-12-28",
@@ -2328,7 +2721,23 @@
      "minutes": 35
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2026-12-29",
@@ -2344,7 +2753,23 @@
      "minutes": 20
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2026-12-30",
@@ -2366,7 +2791,23 @@
      "minutes": 15
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2026-12-31",
@@ -2382,13 +2823,44 @@
      "minutes": 20
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-01",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-02",
@@ -2405,7 +2877,23 @@
      "minutes": 10
     }
    ],
-   "target": "dl-sat"
+   "target": "dl-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-03",
@@ -2427,7 +2915,23 @@
      "minutes": 20
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-04",
@@ -2444,7 +2948,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-05",
@@ -2460,7 +2980,23 @@
      "minutes": 25
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-06",
@@ -2482,7 +3018,23 @@
      "minutes": 15
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-07",
@@ -2498,13 +3050,44 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-08",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-09",
@@ -2521,7 +3104,27 @@
      "minutes": 10
     }
    ],
-   "target": "cut-sat"
+   "target": "cut-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "During training",
+     "add": "75 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-10",
@@ -2543,7 +3146,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-11",
@@ -2560,7 +3179,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-12",
@@ -2576,7 +3211,23 @@
      "minutes": 25
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-13",
@@ -2598,7 +3249,23 @@
      "minutes": 15
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-14",
@@ -2614,13 +3281,44 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-15",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-16",
@@ -2637,7 +3335,27 @@
      "minutes": 10
     }
    ],
-   "target": "cut-sat"
+   "target": "cut-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "During training",
+     "add": "75 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-17",
@@ -2659,7 +3377,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-18",
@@ -2676,7 +3410,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-19",
@@ -2692,7 +3442,23 @@
      "minutes": 25
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-20",
@@ -2714,7 +3480,23 @@
      "minutes": 15
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-21",
@@ -2730,13 +3512,44 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-22",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-23",
@@ -2753,7 +3566,27 @@
      "minutes": 10
     }
    ],
-   "target": "cut-sat"
+   "target": "cut-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "During training",
+     "add": "75 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-24",
@@ -2775,7 +3608,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-25",
@@ -2792,7 +3641,23 @@
      "minutes": 35
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-26",
@@ -2808,7 +3673,23 @@
      "minutes": 20
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-27",
@@ -2830,7 +3711,23 @@
      "minutes": 15
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-28",
@@ -2846,13 +3743,44 @@
      "minutes": 20
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-29",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-30",
@@ -2869,7 +3797,23 @@
      "minutes": 10
     }
    ],
-   "target": "dl-sat"
+   "target": "dl-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-01-31",
@@ -2891,7 +3835,23 @@
      "minutes": 20
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-02-01",
@@ -2908,7 +3868,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-02-02",
@@ -2924,7 +3900,23 @@
      "minutes": 25
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-02-03",
@@ -2946,7 +3938,23 @@
      "minutes": 15
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-02-04",
@@ -2962,13 +3970,44 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-02-05",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-02-06",
@@ -2985,7 +4024,27 @@
      "minutes": 10
     }
    ],
-   "target": "cut-sat"
+   "target": "cut-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "During training",
+     "add": "75 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-02-07",
@@ -3007,7 +4066,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-02-08",
@@ -3024,7 +4099,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-02-09",
@@ -3040,7 +4131,23 @@
      "minutes": 25
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-02-10",
@@ -3062,7 +4169,23 @@
      "minutes": 15
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-02-11",
@@ -3078,13 +4201,44 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-02-12",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-02-13",
@@ -3101,7 +4255,27 @@
      "minutes": 10
     }
    ],
-   "target": "cut-sat"
+   "target": "cut-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "During training",
+     "add": "75 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-02-14",
@@ -3123,7 +4297,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-02-15",
@@ -3140,7 +4330,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-02-16",
@@ -3156,7 +4362,23 @@
      "minutes": 25
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-02-17",
@@ -3178,7 +4400,23 @@
      "minutes": 15
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-02-18",
@@ -3194,13 +4432,44 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-02-19",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-02-20",
@@ -3217,7 +4486,27 @@
      "minutes": 10
     }
    ],
-   "target": "cut-sat"
+   "target": "cut-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "During training",
+     "add": "75 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-02-21",
@@ -3239,7 +4528,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-02-22",
@@ -3256,7 +4561,23 @@
      "minutes": 35
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-02-23",
@@ -3273,7 +4594,23 @@
      "minutes": 20
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-02-24",
@@ -3295,7 +4632,23 @@
      "minutes": 15
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-02-25",
@@ -3312,13 +4665,44 @@
      "minutes": 20
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-02-26",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-02-27",
@@ -3335,7 +4719,23 @@
      "minutes": 10
     }
    ],
-   "target": "dl-sat"
+   "target": "dl-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-02-28",
@@ -3357,7 +4757,23 @@
      "minutes": 20
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-01",
@@ -3374,7 +4790,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-02",
@@ -3390,7 +4822,23 @@
      "minutes": 30
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-03",
@@ -3412,7 +4860,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-04",
@@ -3428,13 +4892,44 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-05",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-06",
@@ -3451,7 +4946,27 @@
      "minutes": 10
     }
    ],
-   "target": "cut-sat"
+   "target": "cut-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "During training",
+     "add": "75 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-07",
@@ -3473,7 +4988,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-08",
@@ -3490,7 +5021,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-09",
@@ -3506,7 +5053,23 @@
      "minutes": 30
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-10",
@@ -3528,7 +5091,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-11",
@@ -3544,13 +5123,44 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-12",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-13",
@@ -3567,7 +5177,27 @@
      "minutes": 10
     }
    ],
-   "target": "cut-sat"
+   "target": "cut-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "During training",
+     "add": "75 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-14",
@@ -3589,7 +5219,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-15",
@@ -3606,7 +5252,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-16",
@@ -3622,7 +5284,23 @@
      "minutes": 30
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-17",
@@ -3644,7 +5322,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-18",
@@ -3660,13 +5354,44 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-19",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-20",
@@ -3683,7 +5408,27 @@
      "minutes": 10
     }
    ],
-   "target": "cut-sat"
+   "target": "cut-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "During training",
+     "add": "75 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-21",
@@ -3705,7 +5450,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-22",
@@ -3722,7 +5483,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-23",
@@ -3738,7 +5515,23 @@
      "minutes": 30
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-24",
@@ -3760,7 +5553,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-25",
@@ -3776,13 +5585,44 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-26",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-27",
@@ -3799,7 +5639,27 @@
      "minutes": 10
     }
    ],
-   "target": "cut-sat"
+   "target": "cut-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "During training",
+     "add": "75 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-28",
@@ -3821,7 +5681,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-29",
@@ -3838,7 +5714,23 @@
      "minutes": 35
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-30",
@@ -3854,7 +5746,23 @@
      "minutes": 20
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-03-31",
@@ -3876,7 +5784,23 @@
      "minutes": 15
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-04-01",
@@ -3892,13 +5816,44 @@
      "minutes": 20
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-04-02",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-04-03",
@@ -3915,7 +5870,23 @@
      "minutes": 10
     }
    ],
-   "target": "dl-sat"
+   "target": "dl-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-04-04",
@@ -3937,7 +5908,23 @@
      "minutes": 20
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-04-05",
@@ -3954,7 +5941,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-04-06",
@@ -3970,7 +5973,23 @@
      "minutes": 30
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-04-07",
@@ -3992,7 +6011,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-04-08",
@@ -4008,13 +6043,44 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-04-09",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-04-10",
@@ -4031,7 +6097,27 @@
      "minutes": 10
     }
    ],
-   "target": "cut-sat"
+   "target": "cut-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "During training",
+     "add": "75 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-04-11",
@@ -4053,7 +6139,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-04-12",
@@ -4070,7 +6172,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-04-13",
@@ -4086,7 +6204,23 @@
      "minutes": 30
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-04-14",
@@ -4108,7 +6242,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-04-15",
@@ -4124,13 +6274,44 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-04-16",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-04-17",
@@ -4147,7 +6328,27 @@
      "minutes": 10
     }
    ],
-   "target": "cut-sat"
+   "target": "cut-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "During training",
+     "add": "75 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-04-18",
@@ -4169,7 +6370,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-04-19",
@@ -4186,7 +6403,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-04-20",
@@ -4202,7 +6435,23 @@
      "minutes": 30
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-04-21",
@@ -4224,7 +6473,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-04-22",
@@ -4240,13 +6505,44 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-04-23",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-04-24",
@@ -4263,7 +6559,27 @@
      "minutes": 10
     }
    ],
-   "target": "cut-sat"
+   "target": "cut-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "During training",
+     "add": "75 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-04-25",
@@ -4285,7 +6601,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-04-26",
@@ -4302,7 +6634,23 @@
      "minutes": 35
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-04-27",
@@ -4318,7 +6666,23 @@
      "minutes": 20
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-04-28",
@@ -4340,7 +6704,23 @@
      "minutes": 15
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-04-29",
@@ -4356,13 +6736,44 @@
      "minutes": 20
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-04-30",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-01",
@@ -4379,7 +6790,23 @@
      "minutes": 10
     }
    ],
-   "target": "dl-sat"
+   "target": "dl-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-02",
@@ -4401,7 +6828,23 @@
      "minutes": 20
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-03",
@@ -4418,7 +6861,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-04",
@@ -4434,7 +6893,23 @@
      "minutes": 30
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-05",
@@ -4456,7 +6931,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-06",
@@ -4472,13 +6963,44 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-07",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-08",
@@ -4495,7 +7017,27 @@
      "minutes": 10
     }
    ],
-   "target": "cut-sat"
+   "target": "cut-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "During training",
+     "add": "75 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-09",
@@ -4517,7 +7059,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-10",
@@ -4534,7 +7092,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-11",
@@ -4550,7 +7124,23 @@
      "minutes": 30
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-12",
@@ -4572,7 +7162,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-13",
@@ -4588,13 +7194,44 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-14",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-15",
@@ -4611,7 +7248,27 @@
      "minutes": 10
     }
    ],
-   "target": "cut-sat"
+   "target": "cut-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "During training",
+     "add": "75 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-16",
@@ -4633,7 +7290,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-17",
@@ -4650,7 +7323,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-18",
@@ -4666,7 +7355,23 @@
      "minutes": 30
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-19",
@@ -4688,7 +7393,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-20",
@@ -4704,13 +7425,44 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-21",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-22",
@@ -4727,7 +7479,27 @@
      "minutes": 10
     }
    ],
-   "target": "cut-sat"
+   "target": "cut-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "During training",
+     "add": "75 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-23",
@@ -4749,7 +7521,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-24",
@@ -4766,7 +7554,23 @@
      "minutes": 35
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-25",
@@ -4783,7 +7587,23 @@
      "minutes": 20
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-26",
@@ -4805,7 +7625,23 @@
      "minutes": 15
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-27",
@@ -4822,13 +7658,44 @@
      "minutes": 20
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-28",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-29",
@@ -4845,7 +7712,23 @@
      "minutes": 10
     }
    ],
-   "target": "dl-sat"
+   "target": "dl-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-30",
@@ -4867,7 +7750,23 @@
      "minutes": 20
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-05-31",
@@ -4884,7 +7783,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-06-01",
@@ -4900,7 +7815,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-06-02",
@@ -4922,7 +7853,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-06-03",
@@ -4938,13 +7885,44 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-06-04",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-06-05",
@@ -4961,7 +7939,27 @@
      "minutes": 10
     }
    ],
-   "target": "cut-sat"
+   "target": "cut-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "During training",
+     "add": "75 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-06-06",
@@ -4983,7 +7981,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-06-07",
@@ -5000,7 +8014,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-06-08",
@@ -5016,7 +8046,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-06-09",
@@ -5038,7 +8084,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-06-10",
@@ -5054,13 +8116,44 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-06-11",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-06-12",
@@ -5077,7 +8170,27 @@
      "minutes": 10
     }
    ],
-   "target": "cut-sat"
+   "target": "cut-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "During training",
+     "add": "75 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-06-13",
@@ -5099,7 +8212,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-06-14",
@@ -5116,7 +8245,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-06-15",
@@ -5132,7 +8277,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-06-16",
@@ -5154,7 +8315,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-06-17",
@@ -5170,13 +8347,44 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-06-18",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-06-19",
@@ -5193,7 +8401,27 @@
      "minutes": 10
     }
    ],
-   "target": "cut-sat"
+   "target": "cut-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "During training",
+     "add": "75 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-06-20",
@@ -5215,7 +8443,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-06-21",
@@ -5232,7 +8476,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-06-22",
@@ -5248,7 +8508,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-06-23",
@@ -5270,7 +8546,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-06-24",
@@ -5286,13 +8578,44 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-06-25",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-06-26",
@@ -5309,7 +8632,27 @@
      "minutes": 10
     }
    ],
-   "target": "cut-sat"
+   "target": "cut-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "During training",
+     "add": "75 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-06-27",
@@ -5331,7 +8674,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-06-28",
@@ -5348,7 +8707,23 @@
      "minutes": 35
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-06-29",
@@ -5364,7 +8739,23 @@
      "minutes": 20
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-06-30",
@@ -5386,7 +8777,23 @@
      "minutes": 15
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-01",
@@ -5402,13 +8809,44 @@
      "minutes": 20
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-02",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-03",
@@ -5425,7 +8863,23 @@
      "minutes": 10
     }
    ],
-   "target": "dl-sat"
+   "target": "dl-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-04",
@@ -5447,7 +8901,23 @@
      "minutes": 20
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-05",
@@ -5464,7 +8934,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-06",
@@ -5480,7 +8966,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-07",
@@ -5502,7 +9004,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-08",
@@ -5518,13 +9036,44 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-09",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-10",
@@ -5541,7 +9090,27 @@
      "minutes": 10
     }
    ],
-   "target": "cut-sat"
+   "target": "cut-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "During training",
+     "add": "75 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-11",
@@ -5563,7 +9132,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-12",
@@ -5580,7 +9165,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-13",
@@ -5596,7 +9197,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-14",
@@ -5618,7 +9235,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-15",
@@ -5634,13 +9267,44 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-16",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-17",
@@ -5657,7 +9321,27 @@
      "minutes": 10
     }
    ],
-   "target": "cut-sat"
+   "target": "cut-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "During training",
+     "add": "75 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-18",
@@ -5679,7 +9363,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-19",
@@ -5696,7 +9396,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-20",
@@ -5712,7 +9428,23 @@
      "minutes": 35
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-21",
@@ -5734,7 +9466,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-22",
@@ -5750,13 +9498,44 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-23",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-24",
@@ -5773,7 +9552,27 @@
      "minutes": 10
     }
    ],
-   "target": "cut-sat"
+   "target": "cut-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "During training",
+     "add": "75 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-25",
@@ -5795,7 +9594,23 @@
      "minutes": 20
     }
    ],
-   "target": "cut-train"
+   "target": "cut-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-26",
@@ -5812,7 +9627,23 @@
      "minutes": 35
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-27",
@@ -5828,7 +9659,23 @@
      "minutes": 20
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-28",
@@ -5850,7 +9697,23 @@
      "minutes": 15
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-29",
@@ -5866,13 +9729,44 @@
      "minutes": 20
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-30",
    "items": [],
    "target": "cut-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-07-31",
@@ -5889,7 +9783,23 @@
      "minutes": 10
     }
    ],
-   "target": "dl-sat"
+   "target": "dl-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-01",
@@ -5911,7 +9821,23 @@
      "minutes": 20
     }
    ],
-   "target": "dl-train"
+   "target": "dl-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "1 cup rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-02",
@@ -5928,7 +9854,27 @@
      "minutes": 35
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-03",
@@ -5944,7 +9890,27 @@
      "minutes": 35
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-04",
@@ -5966,7 +9932,27 @@
      "minutes": 20
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-05",
@@ -5982,13 +9968,49 @@
      "minutes": 20
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-06",
    "items": [],
    "target": "mt-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "1.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-07",
@@ -6005,7 +10027,27 @@
      "minutes": 10
     }
    ],
-   "target": "mt-sat"
+   "target": "mt-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas, oats and honey"
+    },
+    {
+     "name": "During training",
+     "add": "100 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "3 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-08",
@@ -6027,7 +10069,27 @@
      "minutes": 20
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-09",
@@ -6044,7 +10106,27 @@
      "minutes": 35
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-10",
@@ -6060,7 +10142,27 @@
      "minutes": 35
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-11",
@@ -6082,7 +10184,27 @@
      "minutes": 20
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-12",
@@ -6098,13 +10220,49 @@
      "minutes": 20
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-13",
    "items": [],
    "target": "mt-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "1.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-14",
@@ -6121,7 +10279,27 @@
      "minutes": 10
     }
    ],
-   "target": "mt-sat"
+   "target": "mt-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas, oats and honey"
+    },
+    {
+     "name": "During training",
+     "add": "100 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "3 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-15",
@@ -6143,7 +10321,27 @@
      "minutes": 20
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-16",
@@ -6160,7 +10358,27 @@
      "minutes": 35
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-17",
@@ -6176,7 +10394,27 @@
      "minutes": 35
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-18",
@@ -6198,7 +10436,27 @@
      "minutes": 20
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-19",
@@ -6214,13 +10472,49 @@
      "minutes": 20
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-20",
    "items": [],
    "target": "mt-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "1.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-21",
@@ -6237,7 +10531,27 @@
      "minutes": 10
     }
    ],
-   "target": "mt-sat"
+   "target": "mt-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas, oats and honey"
+    },
+    {
+     "name": "During training",
+     "add": "100 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "3 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-22",
@@ -6259,7 +10573,27 @@
      "minutes": 20
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-23",
@@ -6276,7 +10610,27 @@
      "minutes": 35
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-24",
@@ -6293,7 +10647,27 @@
      "minutes": 20
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-25",
@@ -6315,7 +10689,27 @@
      "minutes": 15
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-26",
@@ -6332,13 +10726,49 @@
      "minutes": 20
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-27",
    "items": [],
    "target": "mt-rest",
-   "label": "Rest · walk 30–45 min, optional"
+   "label": "Rest · walk 30–45 min, optional",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "1.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-28",
@@ -6355,7 +10785,27 @@
      "minutes": 10
     }
    ],
-   "target": "mt-sat"
+   "target": "mt-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas, oats and honey"
+    },
+    {
+     "name": "During training",
+     "add": "100 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "3 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-29",
@@ -6377,7 +10827,27 @@
      "minutes": 20
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-30",
@@ -6394,7 +10864,27 @@
      "minutes": 35
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-08-31",
@@ -6415,7 +10905,27 @@
      "minutes": 5
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-09-01",
@@ -6437,7 +10947,27 @@
      "minutes": 20
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-09-02",
@@ -6458,13 +10988,49 @@
      "minutes": 5
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-09-03",
    "items": [],
    "target": "mt-rest",
-   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "1.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-09-04",
@@ -6481,7 +11047,27 @@
      "minutes": 10
     }
    ],
-   "target": "mt-sat"
+   "target": "mt-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas, oats and honey"
+    },
+    {
+     "name": "During training",
+     "add": "100 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "3 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-09-05",
@@ -6503,7 +11089,27 @@
      "minutes": 20
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-09-06",
@@ -6520,7 +11126,27 @@
      "minutes": 35
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-09-07",
@@ -6541,7 +11167,27 @@
      "minutes": 5
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-09-08",
@@ -6563,7 +11209,27 @@
      "minutes": 20
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-09-09",
@@ -6584,13 +11250,49 @@
      "minutes": 5
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-09-10",
    "items": [],
    "target": "mt-rest",
-   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "1.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-09-11",
@@ -6607,7 +11309,27 @@
      "minutes": 10
     }
    ],
-   "target": "mt-sat"
+   "target": "mt-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas, oats and honey"
+    },
+    {
+     "name": "During training",
+     "add": "100 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "3 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-09-12",
@@ -6629,7 +11351,27 @@
      "minutes": 20
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-09-13",
@@ -6646,7 +11388,27 @@
      "minutes": 35
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-09-14",
@@ -6667,7 +11429,27 @@
      "minutes": 5
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-09-15",
@@ -6689,7 +11471,27 @@
      "minutes": 20
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-09-16",
@@ -6710,13 +11512,49 @@
      "minutes": 5
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-09-17",
    "items": [],
    "target": "mt-rest",
-   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "1.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-09-18",
@@ -6733,7 +11571,27 @@
      "minutes": 10
     }
    ],
-   "target": "mt-sat"
+   "target": "mt-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas, oats and honey"
+    },
+    {
+     "name": "During training",
+     "add": "100 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "3 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-09-19",
@@ -6755,7 +11613,27 @@
      "minutes": 20
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-09-20",
@@ -6772,7 +11650,27 @@
      "minutes": 35
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-09-21",
@@ -6793,7 +11691,27 @@
      "minutes": 5
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-09-22",
@@ -6815,7 +11733,27 @@
      "minutes": 20
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-09-23",
@@ -6836,13 +11774,49 @@
      "minutes": 5
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-09-24",
    "items": [],
    "target": "mt-rest",
-   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "1.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-09-25",
@@ -6859,7 +11833,27 @@
      "minutes": 10
     }
    ],
-   "target": "mt-sat"
+   "target": "mt-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas, oats and honey"
+    },
+    {
+     "name": "During training",
+     "add": "100 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "3 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-09-26",
@@ -6881,7 +11875,27 @@
      "minutes": 20
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-09-27",
@@ -6898,7 +11912,27 @@
      "minutes": 35
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-09-28",
@@ -6919,7 +11953,27 @@
      "minutes": 5
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-09-29",
@@ -6941,7 +11995,27 @@
      "minutes": 15
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-09-30",
@@ -6962,13 +12036,49 @@
      "minutes": 5
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-01",
    "items": [],
    "target": "mt-rest",
-   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "1.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-02",
@@ -6985,7 +12095,27 @@
      "minutes": 10
     }
    ],
-   "target": "mt-sat"
+   "target": "mt-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas, oats and honey"
+    },
+    {
+     "name": "During training",
+     "add": "100 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "3 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-03",
@@ -7007,7 +12137,27 @@
      "minutes": 20
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-04",
@@ -7024,7 +12174,27 @@
      "minutes": 35
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-05",
@@ -7045,7 +12215,27 @@
      "minutes": 5
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-06",
@@ -7067,7 +12257,27 @@
      "minutes": 20
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-07",
@@ -7088,13 +12298,49 @@
      "minutes": 5
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-08",
    "items": [],
    "target": "mt-rest",
-   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "1.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-09",
@@ -7111,7 +12357,27 @@
      "minutes": 10
     }
    ],
-   "target": "mt-sat"
+   "target": "mt-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas, oats and honey"
+    },
+    {
+     "name": "During training",
+     "add": "100 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "3 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-10",
@@ -7133,7 +12399,27 @@
      "minutes": 20
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-11",
@@ -7150,7 +12436,27 @@
      "minutes": 35
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-12",
@@ -7171,7 +12477,27 @@
      "minutes": 5
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-13",
@@ -7193,7 +12519,27 @@
      "minutes": 20
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-14",
@@ -7214,13 +12560,49 @@
      "minutes": 5
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-15",
    "items": [],
    "target": "mt-rest",
-   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "1.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-16",
@@ -7237,7 +12619,27 @@
      "minutes": 10
     }
    ],
-   "target": "mt-sat"
+   "target": "mt-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas, oats and honey"
+    },
+    {
+     "name": "During training",
+     "add": "100 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "3 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-17",
@@ -7259,7 +12661,27 @@
      "minutes": 20
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-18",
@@ -7276,7 +12698,27 @@
      "minutes": 35
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-19",
@@ -7297,7 +12739,27 @@
      "minutes": 5
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-20",
@@ -7319,7 +12781,27 @@
      "minutes": 20
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-21",
@@ -7340,13 +12822,49 @@
      "minutes": 5
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-22",
    "items": [],
    "target": "mt-rest",
-   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "1.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-23",
@@ -7363,7 +12881,27 @@
      "minutes": 10
     }
    ],
-   "target": "mt-sat"
+   "target": "mt-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas, oats and honey"
+    },
+    {
+     "name": "During training",
+     "add": "100 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "3 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-24",
@@ -7385,7 +12923,27 @@
      "minutes": 20
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-25",
@@ -7402,7 +12960,27 @@
      "minutes": 35
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-26",
@@ -7423,7 +13001,27 @@
      "minutes": 5
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-27",
@@ -7445,7 +13043,27 @@
      "minutes": 15
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-28",
@@ -7467,13 +13085,49 @@
      "minutes": 5
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-29",
    "items": [],
    "target": "mt-rest",
-   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "1.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-30",
@@ -7490,7 +13144,27 @@
      "minutes": 10
     }
    ],
-   "target": "mt-sat"
+   "target": "mt-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas, oats and honey"
+    },
+    {
+     "name": "During training",
+     "add": "100 g carbs"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "3 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-10-31",
@@ -7512,7 +13186,27 @@
      "minutes": 20
     }
    ],
-   "target": "mt-train"
+   "target": "mt-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "During training",
+     "add": "50 g carbs"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-11-01",
@@ -7529,7 +13223,23 @@
      "minutes": 35
     }
    ],
-   "target": "tp-train"
+   "target": "tp-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-11-02",
@@ -7550,7 +13260,23 @@
      "minutes": 5
     }
    ],
-   "target": "tp-train"
+   "target": "tp-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-11-03",
@@ -7572,7 +13298,23 @@
      "minutes": 15
     }
    ],
-   "target": "tp-train"
+   "target": "tp-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-11-04",
@@ -7593,13 +13335,45 @@
      "minutes": 5
     }
    ],
-   "target": "tp-train"
+   "target": "tp-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-11-05",
    "items": [],
    "target": "tp-rest",
-   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "1.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-11-06",
@@ -7616,7 +13390,23 @@
      "minutes": 10
     }
    ],
-   "target": "tp-sat"
+   "target": "tp-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "3 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-11-07",
@@ -7638,7 +13428,23 @@
      "minutes": 20
     }
    ],
-   "target": "tp-train"
+   "target": "tp-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-11-08",
@@ -7655,7 +13461,23 @@
      "minutes": 35
     }
    ],
-   "target": "tp-train"
+   "target": "tp-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-11-09",
@@ -7676,7 +13498,23 @@
      "minutes": 5
     }
    ],
-   "target": "tp-train"
+   "target": "tp-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-11-10",
@@ -7698,7 +13536,23 @@
      "minutes": 15
     }
    ],
-   "target": "tp-train"
+   "target": "tp-train",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-11-11",
@@ -7720,13 +13574,45 @@
     }
    ],
    "target": "tp-train",
-   "label": "Last lifting day"
+   "label": "Last lifting day",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-11-12",
    "items": [],
    "target": "tp-rest",
-   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min"
+   "label": "Rest · walk 30–45 min, optional · post-op skills, 5 min",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "1.5 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-11-13",
@@ -7737,7 +13623,23 @@
      "detail": "45–60 min"
     }
    ],
-   "target": "tp-sat"
+   "target": "tp-sat",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "3 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-11-14",
@@ -7749,7 +13651,23 @@
     }
    ],
    "target": "tp-train",
-   "label": "Surgery tomorrow"
+   "label": "Surgery tomorrow",
+   "meals": [
+    {
+     "name": "Recovery bowl",
+     "add": "2 bananas"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "2 cups rice"
+    },
+    {
+     "name": "Salad"
+    },
+    {
+     "name": "Dessert"
+    }
+   ]
   },
   {
    "date": "2027-11-15",
@@ -7858,18 +13776,23 @@
   }
  ],
  "food": {
-  "meals": [
-   {
-    "name": "Recovery bowl",
-    "food": "after training"
-   },
-   {
-    "name": "Big dinner"
-   }
-  ],
+  "recipes": {
+   "Recovery bowl": "Within an hour after training (on Friday, your first meal). 1 cup plain nonfat Greek yogurt, 1.5 scoops whey, 1 cup frozen wild blueberries, ½ cup dry oats, 1 tbsp ground flaxseed, 1 tbsp natural cocoa powder, 1 oz walnuts. Coffee or green tea. About 780 kcal, 72 g protein.",
+   "During training": "Sports drink or gels, sipped during the session.",
+   "Dinner: salmon": "9 oz cooked salmon, 18 oz baked sweet potato, 2 cups broccoli, 1 tbsp olive oil. 1,160 kcal, 73 g protein.",
+   "Dinner: chicken burrito bowl": "6 oz cooked chicken breast, 1 cup black beans, 1.5 cups cooked brown rice, 2 cups sautéed peppers and onions, ½ avocado, ½ cup salsa, ½ tbsp olive oil. 1,140 kcal, 81 g protein.",
+   "Dinner: steak and potatoes": "7 oz cooked top sirloin, 18 oz baked potatoes, 1 cup cooked spinach with garlic, 2 tbsp olive oil. 1,130 kcal, 77 g protein. The lowest-fiber plate, easier on your gut before Saturday’s long session.",
+   "Salad": "3 cups spinach or arugula, 1 cup cherry tomatoes, ½ cup cooked beets, ½ cup chickpeas, 1 tbsp extra-virgin olive oil with vinegar. 340 kcal, 13 g protein.",
+   "Dessert": "1.5 cups plain nonfat Greek yogurt, ½ cup frozen tart cherries, 1 oz pumpkin seeds, 2 tsp honey. 440 kcal, 44 g protein."
+  },
   "notes": [
-   "Two meals a day. Protein 200 g every day.",
-   "What to add by day is in the meal plan."
+   "Two meals and no lunch: the recovery bowl within an hour after your morning session, then a big dinner. On Friday, the bowl is simply your first meal. Protein 200 g a day.",
+   "Before training: water, and coffee or green tea if you like. Training on an empty stomach is fine for most sessions.",
+   "If the back half of a weekday session drags, sip 25 to 50 g of carbs during it and take the same off dinner (50 g is 1 cup of rice).",
+   "Finish dinner 2 to 3 hours before bed.",
+   "Optional, for tendons: 15 g of collagen or gelatin with a kiwi or an orange on waking, 30 to 60 minutes before training. About 100 kcal; don’t count it toward protein.",
+   "Carb blocks, about 200 kcal each: 1 cup cooked rice · 8 oz baked potato or sweet potato (in place of a cup of rice) · 2 bananas · ½ cup dry oats and 1 tbsp honey · 50 g carbs of sports drink or gels.",
+   "Weigh and log the food for the first two weeks, then spot-check."
   ]
  }
 }
