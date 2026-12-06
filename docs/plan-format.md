@@ -29,7 +29,7 @@ Rules for writing the file:
 | `weeks` | yes | List of `{ "number", "start" (Monday), "miles", "long", "goalLb", "down", "test" }`; only `number` and `start` are required (can be `[]`). `down` marks a down/deload week, `test` a test week. Without `miles`, the calendar shows `long` (e.g. `"90 min"`) |
 | `targets` | yes | Daily food targets by key (can be `{}`), see below |
 | `workouts` | yes | Strength or other structured workouts by key (can be `{}`), see below |
-| `food` | no | The diet, shown on Today with the day's target (not tracked): `{ "meals": [{ "name", "food" }], "notes": [text] }`. A target's own `meals` replace these on its days, and its `notes` are added |
+| `food` | no | The diet, shown on Today with the day's target (not tracked): `{ "meals": [{ "name", "food", "add" }], "notes": [text], "recipes": { meal name: text } }`. A target's own `meals` replace these on its days, and its `notes` are added. `recipes` holds what's in each meal once, by name, so days can list meals without repeating the ingredients |
 | `routines` | no | Routines checked off as one each, like a warm-up or breathwork: a list of `{ "name", "minutes", "when", "daily", "start", "end", "steps": [text] }`. A routine shows on days with a session; with `"daily": true`, every day, rest days too. `start`/`end` limit it to those dates (e.g. breathwork that becomes twice a day: two routines from that date). An older single `routine` object still works |
 | `effort` | no | Effort guide: list of `{ "term", "meaning" }` |
 | `notes` | no | List of `{ "title", "bullets": [text], "start", "end" }`. Without dates a note always shows; with dates it shows on those days |
@@ -46,6 +46,8 @@ Rules for writing the file:
 
 - `label` (optional): a word for the day, like `"Race week"` or `"Recover: no running"`.
 - `target` (optional): a key of `targets`.
+- `meals` (optional): this day's meals, when they change day to day (a weekday's dinner, say): `[{ "name", "add" }]`, with
+  what's in each from `food.recipes`, and `add` for what this day adds ("2 cups rice"). They replace the target's and the plan's.
 - `items`: what to do that day, in order. Each item:
 
 | Field | Required | What it is |
