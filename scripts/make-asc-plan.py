@@ -92,10 +92,10 @@ MAINT_FROM = D('2027-08-02')
 # ---- daily food targets (kcal, protein 200 g every day) ----
 T = {}
 for key, label, kcal in [
- ('cut-rest', 'Rest day', 2800), ('cut-train', 'Training day', 3200), ('cut-sat', 'Saturday', 3600),
+ ('cut-rest', 'Friday rest', 2800), ('cut-train', 'Training day', 3200), ('cut-sat', 'Saturday', 3600),
  ('dl-train', 'Training day, deload week', 3000), ('dl-sat', 'Saturday, deload week', 3200),
- ('mt-rest', 'Rest day, maintenance', 3100), ('mt-train', 'Training day, maintenance', 3500), ('mt-sat', 'Saturday, maintenance', 4100),
- ('tp-rest', 'Rest day, taper', 3100), ('tp-train', 'Training day, taper', 3300), ('tp-sat', 'Saturday, taper', 3500)]:
+ ('mt-rest', 'Friday rest, maintenance', 3100), ('mt-train', 'Training day, maintenance', 3500), ('mt-sat', 'Saturday, maintenance', 4100),
+ ('tp-rest', 'Friday rest, taper', 3100), ('tp-train', 'Training day, taper', 3300), ('tp-sat', 'Saturday, taper', 3500)]:
     T[key] = dict(label=label, kcal=kcal, protein=200)
 
 def targets_for(n, kind, d):
@@ -122,12 +122,13 @@ for n, kind, satmin, goal, tue_run, wed, wed_bike, fri_run, long_min, cap, sun i
     rest_t, train_t, sat_t = targets_for(n, kind, mon)
     # The final test week (Oct 25) has no trap-bar test.
     a_detail = 'trap-bar test set' if test and n != 47 else None
+    # Monday: Z2 run + tendon work. Friday: the rest day.
     week = [
-        ([], rest_t, 'Rest · walk 30–45 min, optional' + (' · post-op skills, 5 min' if po else '')),
+        ([z2run(fri_run), TEND()], train_t, None),
         ([A(a_detail), z2run(tue_run)] + ([postop()] if po else []), train_t, None),
         ([biketest() if wed == 'test' else intervals(wed), SCOL(), z2bike(wed_bike)], train_t, None),
         ([B('plank, calf, hang tests' if test else None), z2bike(20)] + ([postop()] if po else []), train_t, None),
-        ([z2run(fri_run), TEND()], train_t, None),
+        ([], rest_t, 'Rest · walk 30–45 min, optional' + (' · post-op skills, 5 min' if po else '')),
         ([long(long_min, cap), mob(10)], sat_t, None),
         ([ATHL(), pickups() if sun == 'pickups' else easy() if sun == 'easy' else hills(sun), mob(20)], train_t, None),
     ]
@@ -137,22 +138,22 @@ for n, kind, satmin, goal, tue_run, wed, wed_bike, fri_run, long_min, cap, sun i
 # Weeks 48–49: taper, then surgery on Mon, Nov 15.
 mon = wk_start(48)
 for i, (items, tgt, label) in enumerate([
-    ([], 'tp-rest', 'Rest · walk 30–45 min, optional · post-op skills, 5 min'),
+    ([z2run(40), TEND(light=True)], 'tp-train', None),
     ([A(light=True), z2run(20), postop()], 'tp-train', None),
     ([intervals('3 × 3 min'), SCOL(), z2bike(15)], 'tp-train', None),
     ([B(light=True), z2bike(20), postop()], 'tp-train', None),
-    ([z2run(40), TEND(light=True)], 'tp-train', None),
+    ([], 'tp-rest', 'Rest · walk 30–45 min, optional · post-op skills, 5 min'),
     ([long(75, 5), mob(10)], 'tp-sat', None),
     ([BAL(), hills('6 × 1 min'), mob(20)], 'tp-train', None),
 ]):
     add(mon + dt.timedelta(days=i), items, tgt, label)
 mon = wk_start(49)
 for i, (items, tgt, label) in enumerate([
-    ([], 'tp-rest', 'Rest · walk 30–45 min, optional · post-op skills, 5 min'),
+    ([z2run(40), TEND(light=True)], 'tp-train', None),
     ([A(light=True), z2run(20), postop()], 'tp-train', None),
     ([intervals('3 × 3 min'), SCOL(), z2bike(15)], 'tp-train', None),
     ([B(light=True), z2bike(20), postop()], 'tp-train', 'Last lifting day'),
-    ([easy(30), mob()], 'tp-train', None),
+    ([], 'tp-rest', 'Rest · walk 30–45 min, optional · post-op skills, 5 min'),
     ([walk('45–60 min')], 'tp-sat', None),
     ([walk('20 min')], 'tp-train', 'Surgery tomorrow'),
 ]):
@@ -225,7 +226,7 @@ workouts = {
  'B': dict(name='Strength B', short='Str B', focus='Thursday · upper body, single leg', notes=[HEAVY, 'From Aug 30: no true maximums.'], versions=table(B_NAMES, B_COLS)),
  'Scol': dict(name='Scoliosis + shoulder', short='Scol', focus='Wednesday · 40 min', notes=['Swap in your PT’s Schroth or SEAS corrections once you have them.'],
               versions=[dict(label='All phases', start='2026-12-07', end='2027-11-14', exercises=[ex(n, d) for n, d in zip(SCOL_NAMES, SCOL_DOSES)])]),
- 'Tend': dict(name='Tendon + small muscles', short='Tendon', focus='Friday · 35 min', versions=table(TEND_NAMES, TEND_COLS)),
+ 'Tend': dict(name='Tendon + small muscles', short='Tendon', focus='Monday · 35 min', versions=table(TEND_NAMES, TEND_COLS)),
  'Athl': dict(name='Athleticism', short='Athl', focus='Sunday · before intervals, 30 min', versions=table(ATH_NAMES, ATH_COLS)),
 }
 
@@ -316,8 +317,8 @@ notes = [
  dict(title='Surgery week', start='2027-11-08', end='2027-11-15', bullets=['Follow the team’s fasting and stop-list instructions exactly',
    'Pack: incentive spirometer, slip-on shoes, phone charger, loose shirt that opens in front', 'Breathwork the evening of Nov 14', 'After surgery: walking and breathing as the team directs']),
  dict(title='After surgery', start='2027-11-15', end='2027-12-05', bullets=['Recovery: your team’s plan.']),
- dict(title='Food', bullets=['Protein 200 g every day. The base day and what to add are in the meal plan.',
-   'Cut: rest 2,800 · training 3,200 · Saturday 3,600 kcal. Deload weeks: 2,800 · 3,000 · 3,200.',
+ dict(title='Food', bullets=['Two meals: recovery bowl after training, big dinner. Protein 200 g every day.',
+   'Cut: Friday rest 2,800 · training 3,200 · Saturday 3,600 kcal. Deload weeks: 2,800 · 3,000 · 3,200.',
    'From Aug 2, maintenance: 3,100 · 3,500 · 4,100. Taper: 3,100 · 3,300 · 3,500.']),
 ]
 for n, kind, *_ in W:
@@ -332,6 +333,9 @@ plan = {
  'race': dict(date='2027-11-15', name='ASC surgery', detail='Breathe, walk and rest as the team directs.', label='Surgery'),
  'phases': phases, 'weeks': weeks, 'targets': T, 'workouts': workouts, 'routines': routines,
  'effort': effort, 'notes': notes, 'days': days,
+ # Shown on Today with the day's kcal target. The meal plan's day-by-day additions go in each target's `meals`.
+ 'food': dict(meals=[dict(name='Recovery bowl', food='after training'), dict(name='Big dinner')],
+              notes=['Two meals a day. Protein 200 g every day.', 'What to add by day is in the meal plan.']),
 }
 json.dump(plan, open(sys.argv[1], 'w'), ensure_ascii=False, indent=1)
 print(len(days), 'days', days[0]['date'], days[-1]['date'])
