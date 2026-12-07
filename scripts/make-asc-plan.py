@@ -327,19 +327,18 @@ for n, kind, *_ in W:
         notes.append(dict(title=f'Test week numbers · week {n}', start=iso(s), end=iso(s + dt.timedelta(days=6)), bullets=TESTS))
 
 # ---- food (from the meal plan) ----
-BOWL = ('1 cup plain nonfat Greek yogurt, 1.5 scoops whey, 1 cup frozen wild blueberries, ½ cup dry oats, 1 tbsp ground '
-        'flaxseed, 1 tbsp natural cocoa powder, 1 oz walnuts. Coffee or green tea. About 780 kcal, 72 g protein.')
+BOWL = ('1 cup plain nonfat Greek yogurt, 2 scoops whey, 1 cup frozen wild blueberries, ½ cup dry oats, 1 tbsp ground '
+        'flaxseed, 1 tbsp natural cocoa powder, 1 oz walnuts. Coffee or green tea. About 840 kcal, 84 g protein. The only yogurt of the day.')
+GREENS = 'Plus the greens: 3 cups spinach or arugula, 1 cup cherry tomatoes, 1 oz pumpkin seeds, 1 tbsp extra-virgin olive oil and vinegar.'
 PLATES = {
- 'salmon': ('Dinner: salmon', '9 oz cooked salmon, 18 oz baked sweet potato, 2 cups broccoli, 1 tbsp olive oil. 1,160 kcal, 73 g protein.'),
- 'chicken': ('Dinner: chicken burrito bowl', '6 oz cooked chicken breast, 1 cup black beans, 1.5 cups cooked brown rice, 2 cups sautéed peppers '
-             'and onions, ½ avocado, ½ cup salsa, ½ tbsp olive oil. 1,140 kcal, 81 g protein.'),
- 'steak': ('Dinner: steak and potatoes', '7 oz cooked top sirloin, 18 oz baked potatoes, 1 cup cooked spinach with garlic, 2 tbsp olive oil. '
-           '1,130 kcal, 77 g protein. The lowest-fiber plate, easier on your gut before Saturday’s long session.'),
+ 'salmon': ('Dinner: salmon', '11 oz cooked salmon, 1 cup cooked lentils, 20 oz baked sweet potato, 2 cups broccoli, 1 tbsp olive oil. '
+            + GREENS + ' 1,880 kcal, 117 g protein with the greens.'),
+ 'chicken': ('Dinner: chicken burrito bowl', '9 oz cooked chicken breast, 1 cup black beans, 2.5 cups cooked brown rice, 2 cups sautéed peppers '
+             'and onions, ½ avocado, ½ cup salsa, 1 tbsp olive oil. ' + GREENS + ' 1,890 kcal, 124 g protein with the greens.'),
+ 'steak': ('Dinner: steak and potatoes', '10 oz cooked top sirloin, 20 oz baked potatoes, 1 cup cooked spinach with garlic, ½ avocado, 2 tbsp olive oil. '
+           + GREENS + ' 1,830 kcal, 118 g protein with the greens. The lowest-fiber dinner, easier on your gut before Saturday’s long session.'),
 }
 PLATE_BY_WEEKDAY = ['salmon', 'chicken', 'salmon', 'chicken', 'steak', 'salmon', 'chicken']  # Mon..Sun
-SALAD = ('Salad', '3 cups spinach or arugula, 1 cup cherry tomatoes, ½ cup cooked beets, ½ cup chickpeas, 1 tbsp extra-virgin olive oil '
-         'with vinegar. 340 kcal, 13 g protein.')
-DESSERT = ('Dessert', '1.5 cups plain nonfat Greek yogurt, ½ cup frozen tart cherries, 1 oz pumpkin seeds, 2 tsp honey. 440 kcal, 44 g protein.')
 # What to add by day: (recovery bowl, during training, dinner), by target.
 ADDS = {
  'cut-rest': ('1 banana', None, None), 'cut-train': ('1 banana', None, '2 cups rice'), 'cut-sat': ('1 banana', '75 g carbs', '2.5 cups rice'),
@@ -356,7 +355,6 @@ def meals_for(date, target):
     out = [dict(name='Recovery bowl', add=bowl)]
     if during: out.append(dict(name='During training', add=during))
     out.append(dict(name=plate_name, **({'add': dinner} if dinner else {})))
-    out += [dict(name=SALAD[0]), dict(name=DESSERT[0])]
     return out
 for d in days:
     if d.get('target') in ADDS: d['meals'] = meals_for(d['date'], d['target'])
@@ -366,9 +364,9 @@ for k in ('cut-rest', 'mt-rest', 'tp-rest'): T[k]['notes'] = ['Rest day: the rec
 FOOD = dict(recipes={
  'Recovery bowl': 'Within an hour after training (on Friday, your first meal). ' + BOWL,
  'During training': 'Sports drink or gels, sipped during the session.',
- **{name: food for name, food in PLATES.values()}, SALAD[0]: SALAD[1], DESSERT[0]: DESSERT[1],
+ **{name: food for name, food in PLATES.values()},
 }, notes=[
- 'Two meals and no lunch: the recovery bowl within an hour after your morning session, then a big dinner. On Friday, the bowl is simply your first meal. Protein 200 g a day.',
+ 'Two meals and no lunch: the recovery bowl within an hour after your morning session, then dinner. On Friday, the bowl is simply your first meal. Protein 200 g a day: about 84 g after training, 115 to 125 g at dinner.',
  'Before training: water, and coffee or green tea if you like. Training on an empty stomach is fine for most sessions.',
  'If the back half of a weekday session drags, sip 25 to 50 g of carbs during it and take the same off dinner (50 g is 1 cup of rice).',
  'Finish dinner 2 to 3 hours before bed.',
@@ -377,24 +375,24 @@ FOOD = dict(recipes={
  'Weigh and log the food for the first two weeks, then spot-check.',
 ])
 notes += [
- dict(title='Meal plan', bullets=['Two meals a day: a recovery bowl after training and a big dinner (plate, salad, dessert). The day’s meals and what to add are on Today.',
-   'Dinner plates: salmon Mon, Wed, Sat · chicken burrito bowl Tue, Thu, Sun · steak and potatoes Fri.',
-   'Fat is about a third of calories, mostly olive oil, nuts, seeds, fish and avocado. Get antioxidants from food, not high-dose vitamin C and E pills.']),
+ dict(title='Meal plan', bullets=['Two meals a day: a recovery bowl after training, then dinner with greens on the plate. The day’s meals and what to add are on Today.',
+   'Dinners: salmon Mon, Wed, Sat · chicken burrito bowl Tue, Thu, Sun · steak and potatoes Fri.',
+   'Fat is about 33 to 40% of calories, mostly olive oil, nuts, seeds, fish and avocado. Get antioxidants from food, not high-dose vitamin C and E pills.']),
  dict(title='Prep once, eat all week', bullets=['Bake all the chicken at 425°F for 20 to 25 minutes, to 165°F inside; slice into three containers.',
-   'Cook about 6 cups of dry rice (about 17 cups cooked). Put 1.5 cups in each chicken container and portion the rest by day: 2 cups for training days, 2.5 cups for Saturday.',
+   'Cook about 6.5 cups of dry rice (about 20 cups cooked). Put 2.5 cups in each chicken container and portion the rest by day: 2 cups for training days, 2.5 cups for Saturday.',
+   'Simmer 1¼ cups of dry lentils in 4 cups of water for 20 to 25 minutes: about 3 cups, one for each salmon night.',
    'Bake the sweet potatoes at 400°F for 45 to 60 minutes, or microwave one each salmon night for 8 to 10 minutes.',
-   'Rinse the beans and chickpeas, drain the beets and wash the greens, so the salad takes two minutes.',
+   'Rinse the beans and wash the greens, so dinner’s greens take two minutes.',
    'Recovery bowl: stir the whey into the yogurt, then add the frozen berries, raw oats, flax, cocoa and walnuts. Mixing it the night before softens the oats.',
-   'Salmon: 400°F for 12 to 15 minutes, until it flakes and reads 145°F. Steak: sear 3 to 5 minutes a side, to at least 145°F, rest 3 minutes.',
-   'Dessert: yogurt, cherries straight from the freezer, seeds and honey.']),
- dict(title='Weekly groceries (cut period)', bullets=['Fish and meat: salmon, three 12 oz fillets (2.25 lb) · chicken breast 1.5 lb · one 9 to 10 oz top sirloin',
-   'Dairy and protein: plain nonfat Greek yogurt, five 32 oz tubs · whey, about 11 scoops',
-   'Produce: 8 bananas · 4 lb sweet potatoes · 1.5 lb russet or gold potatoes · two 16 oz tubs of spinach or arugula · 4 pints cherry tomatoes · 2 avocados · 1 head garlic',
-   'Frozen: wild blueberries about 2.5 lb (7 cups) · tart cherries 1 lb · broccoli, two 12 oz bags · pepper and onion mix, two 14 to 16 oz bags · chopped spinach, one 10 oz bag',
-   'Cans and jars: black beans, two 15 oz · chickpeas, three 15 oz · beets, three 15 oz cans or 8 oz packs · salsa, one 16 oz jar',
-   'Pantry: oats (42 oz, about 4 weeks) · rice (5 lb, about 2 weeks) · walnuts and pumpkin seeds (1 lb each, about 2 weeks) · ground flaxseed (keep it in the fridge) · natural cocoa · extra-virgin olive oil, about 7 oz a week · honey, about 5 tbsp a week · vinegar · coffee or green tea · sports drink or gels, 75 g carbs for Saturday · seasonings',
+   'Salmon: 400°F for 12 to 15 minutes, until it flakes and reads 145°F. Steak: sear 3 to 5 minutes a side, to at least 145°F, rest 3 minutes.']),
+ dict(title='Weekly groceries (cut period)', bullets=['Fish and meat: salmon, three 14 oz fillets (about 2.6 lb) · chicken breast 2.25 lb · one 13 to 14 oz top sirloin',
+   'Dairy and protein: plain nonfat Greek yogurt, two 32 oz tubs · whey, 14 scoops a week',
+   'Produce: 8 bananas · 4.5 lb sweet potatoes · 1.5 lb russet or gold potatoes · two 16 oz tubs of spinach or arugula · 4 pints cherry tomatoes · 2 avocados · 1 head garlic',
+   'Frozen: wild blueberries about 2.5 lb (7 cups) · broccoli, two 12 oz bags · pepper and onion mix, two 14 to 16 oz bags · chopped spinach, one 10 oz bag',
+   'Cans and jars: black beans, two 15 oz · salsa, one 16 oz jar',
+   'Pantry: dry lentils (1 lb, about 2 weeks) · oats (42 oz, about 4 weeks) · rice (5 lb, about 2 weeks) · walnuts and pumpkin seeds (1 lb each, about 2 weeks) · ground flaxseed (keep it in the fridge) · natural cocoa · extra-virgin olive oil, about 8 oz a week · vinegar · coffee or green tea · sports drink or gels, 75 g carbs for Saturday · seasonings',
    'Optional: collagen or gelatin, and kiwis or oranges',
-   'From Aug 2: add about 6 more bananas, 2 more cups of cooked rice, a little more oats and honey, and sports drink for about 350 g of carbs a week.']),
+   'From Aug 2: add about 6 more bananas, 2 more cups of cooked rice, honey and a little more oats, and sports drink for about 350 g of carbs a week.']),
 ]
 
 plan = {

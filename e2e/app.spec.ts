@@ -26,15 +26,15 @@ test('today: check off a lifting day, a run and the routines, and it’s all sti
   await expect(food.getByText('+ 1 banana')).toBeVisible()
   await expect(food.getByText('Dinner: chicken burrito bowl')).toBeVisible()
   await expect(food.getByText('+ 2 cups rice')).toBeVisible()
-  await expect(food.getByText(/6 oz cooked chicken breast/)).toHaveCount(0)
+  await expect(food.getByText(/9 oz cooked chicken breast/)).toHaveCount(0)
   // What's in each meal, a tap away, and it stays open.
   await food.getByRole('button', { name: 'What’s in each meal' }).click()
-  await expect(food.getByText(/^6 oz cooked chicken breast, 1 cup black beans/)).toBeVisible()
+  await expect(food.getByText(/^9 oz cooked chicken breast, 1 cup black beans/)).toBeVisible()
   await expect(food.getByText(/^Two meals and no lunch/)).toBeHidden()
   await food.getByText('Food tips').click()
   await expect(food.getByText(/^Two meals and no lunch/)).toBeVisible()
   await page.reload()
-  await expect(page.getByRole('region', { name: 'Food' }).getByText(/^6 oz cooked chicken breast/)).toBeVisible()
+  await expect(page.getByRole('region', { name: 'Food' }).getByText(/^9 oz cooked chicken breast/)).toBeVisible()
   await page.getByRole('region', { name: 'Food' }).getByRole('button', { name: 'Hide details' }).click()
 
   // Strength A, Phase 1: tick an exercise and log a set.

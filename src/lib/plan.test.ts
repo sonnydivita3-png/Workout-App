@@ -108,20 +108,20 @@ describe('the ASC surgery prep plan file', () => {
 
   it('gives each day its meals from the meal plan: the weekday’s dinner plate and the period’s additions', () => {
     const meals = (d: string) => foodOn(plan, day(d)).meals.map((m) => (m.add ? `${m.name} + ${m.add}` : m.name))
-    expect(meals('2026-12-07')).toEqual(['Recovery bowl + 1 banana', 'Dinner: salmon + 2 cups rice', 'Salad', 'Dessert'])
-    expect(meals('2026-12-08')).toEqual(['Recovery bowl + 1 banana', 'Dinner: chicken burrito bowl + 2 cups rice', 'Salad', 'Dessert'])
-    expect(meals('2026-12-11')).toEqual(['Recovery bowl + 1 banana', 'Dinner: steak and potatoes', 'Salad', 'Dessert']) // cut Friday rest
-    expect(meals('2026-12-12')).toEqual(['Recovery bowl + 1 banana', 'During training + 75 g carbs', 'Dinner: salmon + 2.5 cups rice', 'Salad', 'Dessert'])
+    expect(meals('2026-12-07')).toEqual(['Recovery bowl + 1 banana', 'Dinner: salmon + 2 cups rice'])
+    expect(meals('2026-12-08')).toEqual(['Recovery bowl + 1 banana', 'Dinner: chicken burrito bowl + 2 cups rice'])
+    expect(meals('2026-12-11')).toEqual(['Recovery bowl + 1 banana', 'Dinner: steak and potatoes']) // cut Friday rest
+    expect(meals('2026-12-12')).toEqual(['Recovery bowl + 1 banana', 'During training + 75 g carbs', 'Dinner: salmon + 2.5 cups rice'])
     expect(meals('2026-12-29')[1]).toBe('Dinner: chicken burrito bowl + 1 cup rice') // deload training day
     expect(meals('2027-01-02')[1]).toBe('Dinner: salmon + 2 cups rice') // deload Saturday
     expect(meals('2027-08-06')[1]).toBe('Dinner: steak and potatoes + 1.5 cups rice') // maintenance Friday rest
     expect(meals('2027-08-03').slice(0, 2)).toEqual(['Recovery bowl + 2 bananas', 'During training + 50 g carbs'])
     expect(meals('2027-08-07').slice(0, 3)).toEqual(['Recovery bowl + 2 bananas, oats and honey', 'During training + 100 g carbs', 'Dinner: salmon + 3 cups rice'])
-    expect(meals('2027-11-06')).toEqual(['Recovery bowl + 2 bananas', 'Dinner: salmon + 3 cups rice', 'Salad', 'Dessert']) // taper Saturday
+    expect(meals('2027-11-06')).toEqual(['Recovery bowl + 2 bananas', 'Dinner: salmon + 3 cups rice']) // taper Saturday
     // What's in each comes from the recipes; notes are the plan's, then the day type's.
     const sat = foodOn(plan, day('2026-12-12'))
-    expect(sat.meals[2].food).toMatch(/^9 oz cooked salmon, 18 oz baked sweet potato/)
-    expect(sat.meals[0].food).toMatch(/^Within an hour after training \(on Friday, your first meal\)\. 1 cup plain nonfat Greek yogurt, 1.5 scoops whey/)
+    expect(sat.meals[2].food).toMatch(/^11 oz cooked salmon, 1 cup cooked lentils, 20 oz baked sweet potato.*Plus the greens: 3 cups spinach/)
+    expect(sat.meals[0].food).toMatch(/^Within an hour after training \(on Friday, your first meal\)\. 1 cup plain nonfat Greek yogurt, 2 scoops whey/)
     expect(sat.notes.at(-1)).toMatch(/^Saturday’s during-training carbs are a floor/)
     expect(sat.notes[0]).toMatch(/^Two meals and no lunch/)
     // Days outside the plan's eating show nothing.
