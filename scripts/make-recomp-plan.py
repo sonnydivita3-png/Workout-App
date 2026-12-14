@@ -68,7 +68,7 @@ W = [
 def wk_start(n): return START + dt.timedelta(weeks=n - 1)
 
 # ---- items ----
-DELOAD = '2 sets per lift, same weight'
+DELOAD = '2 work sets per lift, same weight'
 def lift(key, title, minutes=None, detail=None):
     it = dict(type='strength', title=title, workout=key)
     if minutes: it['minutes'] = minutes
@@ -96,8 +96,8 @@ for key, label, kcal in [
  ('cut-wk', 'Weekday', 3100), ('cut-dl', 'Weekday, deload week', 2900), ('cut-we', 'Weekend', 2700),
  ('rc-wk', 'Weekday, recomp', 3600), ('rc-dl', 'Weekday, recomp deload week', 3400), ('rc-we', 'Weekend, recomp', 3100)]:
     T[key] = dict(label=label, kcal=kcal, protein=200)
-PM_NOTE = 'Doing the PM session? Add 1 cup of rice at dinner, or oats and honey in the bowl: +200 kcal.'
-for k in ('cut-wk', 'rc-wk'): T[k]['notes'] = [PM_NOTE]
+T['cut-wk']['notes'] = ['Doing the PM session? Add 1 cup of rice at dinner, or oats and honey in the bowl: +200 kcal.']
+T['rc-wk']['notes'] = ['Doing the PM session? Add 2 cups of rice at dinner: +400 kcal.']
 for k in ('cut-we', 'rc-we'): T[k]['notes'] = ['Weekends: eat the recovery bowl after the gym and the walk.']
 
 days = []
@@ -106,22 +106,23 @@ def add(date, items, target):
 
 for n, kind, mon_run, tue, pm_run, thu, fri_run, goal in W:
     mon = wk_start(n)
+    pm_run = 40 if mon < D('2027-03-08') else 45  # Wed PM: easy run + mobility, 60 min
     test, down = 'T' in kind, 'D' in kind
     base = 'rc' if mon >= RECOMP_FROM else 'cut'
     wk_t, we_t = f'{base}-{"dl" if down else "wk"}', f'{base}-we'
     dl = DELOAD if down else None
-    both = lambda t: (f'{t} · deload: 2 sets per lift' if t and down else t or dl)
+    both = lambda t: (f'{t} · deload: 2 work sets per lift' if t and down else t or dl)
     week = [
         [lift('LA', 'Lower A · heavy', detail=both('Test: trap-bar 5RM' if test else None)), z2run(mon_run)]
-        + ([] if down else [pm('bike', 'PM bike + stretch', 40)]),
+        + ([] if down else [pm('bike', 'PM: Z2 bike 45 + stretch 15', 60)]),
         [cooper() if tue == 'test' else run_iv(tue), lift('UA', 'Upper A · push', detail=dl)]
-        + ([] if down else [pm('hike', 'PM walk', 40)]),
+        + ([] if down else [pm('hike', 'PM: walk', 60)]),
         [lift('LB', 'Lower B · volume', detail=dl), z2bike(20 if down else 30)]
-        + ([] if down else [pm('run', 'PM easy run', pm_run)]),
+        + ([] if down else [pm('run', f'PM: easy run {pm_run} + mobility {60 - pm_run}', 60)]),
         [biketest() if thu == 'test' else bike_iv(thu), lift('UB', 'Upper B · pull', detail=both('Test: pull-ups, incl. 8RM' if test else None))]
-        + ([] if down or n == 1 else [pm('bike', 'PM bike + arms', 40)]),
+        + ([] if down or n == 1 else [pm('bike', 'PM: Z2 bike 45 + arms or abs 15', 60)]),
         [z2run(fri_run), lift('Ath', 'Athletic + core', 25, dl)]
-        + ([] if down else [pm('mobility', 'PM stretch', 30, '2 rounds of 90 s each: ' + MOBILITY)]),
+        + ([] if down else [pm('mobility', 'PM: stretch 30 + walk 30', 60, 'stretch 2 rounds of 90 s each: ' + MOBILITY)]),
         [lift('Sat', 'Gym · upper + arms', 60, dl), walk(), mobility()],
         [lift('Sun', 'Gym · legs + core', 60, dl), walk(), mobility()],
     ]
@@ -129,14 +130,17 @@ for n, kind, mon_run, tue, pm_run, thu, fri_run, goal in W:
         add(mon + dt.timedelta(days=i), items, wk_t if i < 5 else we_t)
 
 # ---- workouts (from the backs), one version per phase ----
+WU = '2 WU + '
 def ex(name, rx):
-    first = rx.split(' ')[0]
+    first = rx.removeprefix(WU).split(' ')[0]
     return dict(name=name, prescription=rx, sets=int(first) if first.isdigit() else 1)
 
 PH = [('Phase 1', '2026-12-14', '2027-03-07'), ('Phase 2', '2027-03-08', '2027-05-30'),
       ('Phase 3', '2027-05-31', '2027-08-22'), ('Phase 4', '2027-08-23', '2027-11-28')]
 def table(names, cols):
-    return [dict(label=label, start=s, end=e, exercises=[ex(nm, d) for nm, d in zip(names, doses)]) for (label, s, e), doses in zip(PH, cols)]
+    """One version per phase; the first lift of the day is the heaviest, with 2 warm-up sets."""
+    return [dict(label=label, start=s, end=e, exercises=[ex(nm, (WU if i == 0 else '') + d) for i, (nm, d) in enumerate(zip(names, doses))])
+            for (label, s, e), doses in zip(PH, cols)]
 
 LA = (['Trap-bar deadlift', 'Rear-foot split squat', 'Hip thrust', 'Hamstring curl, slider / Nordic', 'Standing calf raise', 'Pallof press'], [
  ['4 × 6', '3 × 8 ea', '3 × 8', '3 × 6 slider', '4 × 8', '3 × 10 ea'],
@@ -153,16 +157,16 @@ LB = (['Hack squat or belt squat', 'Romanian deadlift', 'Walking lunge', 'Lying 
  ['4 × 8', '3 × 8', '3 × 12 ea', '3 × 12', '3 × 12', '3 × 12', '3 × 25 s ea'],
  ['4 × 10', '4 × 8', '3 × 12 ea', '4 × 12', '4 × 15', '4 × 15', '3 × 30 s ea'],
  ['4 × 6', '3 × 6', '3 × 8 ea', '3 × 10', '3 × 12', '3 × 12', '3 × 30 s ea']])
-UB = (['Pull-up, assisted if needed', '1-arm cable row', 'Flat dumbbell bench', 'Cable fly', 'Rear-delt fly', 'Dumbbell curl (superset)', 'Overhead triceps ext. (superset)'], [
+UB = (['Pull-up (assist if needed)', '1-arm cable row', 'Flat dumbbell bench', 'Cable fly', 'Rear-delt fly', 'Dumbbell curl (superset)', 'Overhead triceps ext. (superset)'], [
  ['4 × 6–8', '3 × 10 ea', '3 × 10', '3 × 12', '3 × 15', '3 × 12', '3 × 12'],
  ['4 × 6', '3 × 10 ea', '3 × 8', '3 × 15', '3 × 15', '3 × 10', '3 × 10'],
  ['5 × 5, +load', '4 × 10 ea', '4 × 8', '3 × 15', '4 × 15', '4 × 10', '4 × 10'],
  ['5 × 4, +load', '3 × 8 ea', '3 × 6', '3 × 12', '3 × 15', '3 × 10', '3 × 10']])
-ATH = (['Med-ball scoop toss', 'Kettlebell swing', 'Box jump, step down', 'Suitcase carry, 40 yd', 'Dead bug / ab wheel', 'Side plank'], [
- ['3 × 5 ea', '4 × 12', '3 × 5', '3 ea', '3 × 10 dead bug', '3 × 30 s ea'],
- ['4 × 5 ea', '5 × 15', '4 × 5', '4 ea', '3 × 8 wheel', '3 × 40 s ea'],
- ['4 × 5 ea', '5 × 15', '4 × 5', '4 ea', '3 × 10 wheel', '3 × 45 s ea'],
- ['4 × 4 ea', '5 × 10, heavy', '4 × 4', '4 ea', '3 × 10 wheel', '3 × 45 s ea']])
+ATH = (['Kettlebell swing, heavy', 'Med-ball scoop toss', 'Box jump, step down', 'Suitcase carry, 40 yd', 'Dead bug / ab wheel', 'Side plank'], [
+ ['4 × 10', '3 × 5 ea', '3 × 5', '3 ea', '3 × 10 dead bug', '3 × 30 s ea'],
+ ['5 × 10', '4 × 5 ea', '4 × 5', '4 ea', '3 × 8 wheel', '3 × 40 s ea'],
+ ['5 × 10', '4 × 5 ea', '4 × 5', '4 ea', '3 × 10 wheel', '3 × 45 s ea'],
+ ['5 × 8', '4 × 4 ea', '4 × 4', '4 ea', '3 × 10 wheel', '3 × 45 s ea']])
 SAT = (['Machine chest press', 'Seated cable row', 'Dumbbell lateral raise', 'EZ-bar curl', 'Dip or close-grip push-up', 'Hammer curl', 'Hanging knee raise'], [
  ['3 × 12', '3 × 12', '3 × 15', '3 × 12', '3 × 10', '2 × 12', '3 × 10'],
  ['3 × 10', '3 × 10', '4 × 15', '3 × 10', '3 × 12', '3 × 12', '3 × 12'],
@@ -173,7 +177,8 @@ SUN = (['Leg press', '45° back extension', 'Seated leg curl', 'Single-leg dumbb
  ['4 × 10', '3 × 10, +load', '3 × 12', '3 × 8 ea', '3 × 15', '3 × 15', '4'],
  ['4 × 12', '3 × 10, +load', '3 × 15', '3 × 10 ea', '3 × 20', '3 × 15', '4'],
  ['3 × 10', '3 × 10, +load', '3 × 10', '3 × 8 ea', '3 × 15', '3 × 12', '4']])
-LIFT = 'ea = each side. Stop 1–3 reps short of failure. Add weight when every set hits the target. Deload weeks: 2 sets per lift, same weight.'
+LIFT = ('2 WU = two warm-up sets before the work sets: about 50% × 5, then 75% × 3. The first lift each day is the heaviest. '
+        'ea = each side. Stop 1–3 reps short of failure. Add weight when every set hits the target. Deload weeks: 2 work sets per lift, same weight.')
 SUPERSET = 'Superset = one set of each, back to back, then rest.'
 workouts = {
  'LA': dict(name='Lower A · heavy', short='Low A', focus='Monday', notes=[LIFT], versions=table(*LA)),
@@ -201,20 +206,18 @@ phases = [
 ]
 
 routines = [
- dict(name='Warm-up', minutes=10, when='Every AM session', start='2026-12-14', end='2027-11-28', steps=[
-   'Bike or row 4 min easy', 'Cat-camel 10', 'World’s greatest stretch 3 ea', 'Band pull-apart 15', 'Glute bridge 10',
-   'Leg swings 10 ea', '2 ramp-up sets of the first lift']),
- dict(name='Scoliosis block', minutes=15, when='Every AM, after the main work', start='2026-12-14', end='2027-11-28', steps=[
-   'Self-correction holds (PT’s) 4 × 30 s', 'Rotational breathing, left ribs, 2 min', 'Foam-roller thoracic extension 1 × 10',
+ dict(name='Warm-up + scoliosis', minutes=25, when='Every AM, 30 min on Wednesdays. Then go straight into the day’s first lift.', start='2026-12-14', end='2027-11-28', steps=[
+   'Bike or row, easy, 5 min', 'Self-correction holds (PT’s) 4 × 30 s', 'Rotational breathing, left ribs, 2 min', 'Foam-roller thoracic extension 1 × 10',
    'Open book, full arc 1 × 8 ea', 'Dead hang, self-corrected 2 × 30 s',
-   'Wednesdays add: prone Y, T, W 2 × 8 each · cable ER at 90° 2 × 12 ea · serratus wall slide 2 × 10']),
+   'One round: cat-camel 10 · world’s greatest stretch 3 ea · band pull-apart 15 · glute bridge 10 · leg swings 10 ea',
+   'Wednesdays add (5 min): prone Y, T, W 2 × 8 each · cable ER at 90° 2 × 12 ea · serratus wall slide 2 × 10']),
 ]
 
 effort = [
  dict(term='Zone 2', meaning='3–4 out of 10, full conversation.'),
  dict(term='Long reps', meaning='Run intervals and hills: 90–95% of max heart rate, 8–9 out of 10; jog 3 min between.'),
  dict(term='30/15', meaning='30 s hard, 15 s easy; 3 min easy between sets.'),
- dict(term='PM', meaning='Optional second session. The day counts as done without it.'),
+ dict(term='PM', meaning='Optional second session, 60 min. The day counts as done without it.'),
 ]
 
 CHANGE_CUT = ['Losing under 0.5 lb a week for two weeks: cut 150 kcal on weekdays. Over 1.5 lb a week: add 200.',
@@ -238,7 +241,7 @@ notes = [
    'Log every session and your daily weight in your app']),
  month('2026-12-14', '2026-12-31', ['Dec 14–20 is test week 1: trap-bar 5RM Mon, Cooper test Tue, pull-ups and incline 8RM Thu. Your Dec 9 bike test is the bike baseline.',
    'Lift with 2–3 reps in reserve while you find your loads.', 'The cut starts now, at about 1 lb a week.', 'Holiday weeks stay normal: move a session, don’t drop it.']),
- month('2027-01-01', '2027-01-31', ['Jan 4–10 is a deload: 2 sets per lift, no PM sessions.', 'From Jan 11: run intervals 4 × 4 min, bike 3 × 10 × 30/15, Friday runs 50 min.', 'Deload week starts Feb 1.']),
+ month('2027-01-01', '2027-01-31', ['Jan 4–10 is a deload: 2 work sets per lift, no PM sessions.', 'From Jan 11: run intervals 4 × 4 min, bike 3 × 10 × 30/15, Friday runs 50 min.', 'Deload week starts Feb 1.']),
  month('2027-02-01', '2027-02-28', ['Feb 1–7 is a deload.', 'From Feb 8: 5 × 4 min runs, full 3 × 13 bike sets, Friday runs 55 min.', 'Mar 1–7 is a deload and test week 12.']),
  month('2027-03-01', '2027-03-31', ['Mar 1–7: deload and tests. Goal for Mar 7: about 207 lb.', 'Phase 2 from Mar 8: trap bar 5 × 5, Nordic curls, Friday runs 60 min.', 'Deload week starts Mar 29.']),
  month('2027-04-01', '2027-04-30', ['From Apr 5: run intervals 6 × 4 min.', 'Add weight when every set hits the top of the range.', 'Deload week starts Apr 26.']),
@@ -249,14 +252,17 @@ notes = [
  month('2027-09-01', '2027-09-30', ['Deload week starts Sep 13.', 'From Sep 20: run intervals 4 × 5 min.', 'Weight should sit near 196 lb while the waist keeps shrinking.']),
  month('2027-10-01', '2027-10-31', ['Deload week starts Oct 11.', 'From Oct 18: back to 5 × 4 min runs.', 'Book any lab retests (VO2max, DEXA) for the week of Nov 8.']),
  month('2027-11-01', '2027-11-28', ['Nov 8–14: deload and final test week 48.', 'Weeks 49–50 (Nov 15–28) repeat Phase 4 doses.', 'Use the week 48 numbers to set next year’s targets.']),
- dict(title='Every session', bullets=['Every AM session: the 10-minute warm-up, the main work, then the 15-minute scoliosis block.',
-   'Weekends: walk outside after the gym, then mobility.', 'PM sessions are optional.']),
+ dict(title='Every session', bullets=['Every AM starts with the 25-minute warm-up + scoliosis block (30 on Wednesdays), then straight into the first lift.',
+   'The first lift each day is the heaviest, with 2 warm-up sets (about 50% × 5, then 75% × 3).',
+   'Weekends: walk outside after the gym, then mobility.']),
+ dict(title='PM sessions · optional, 60 min', bullets=['Mon: Z2 bike 45 + stretch 15 · Tue: walk 60 · Wed: easy run 40–45 + mobility to 60 · Thu: Z2 bike 45 + arms or abs 15 · Fri: stretch 30 + walk 30.',
+   'None in deload weeks.']),
  dict(title='Mobility and flexibility', bullets=['90/90 hip switches · couch stretch · hamstring stretch · lat stretch on a bench · doorway pec stretch · side-lying thoracic rotation · child’s pose side reach.',
    'Weekends after the gym: 45–60 s each. Friday PM: 2 rounds of 90 s each.']),
  dict(title='Food', bullets=['Two meals: recovery bowl after the AM session, big dinner. Protein 200 g every day.',
    'Cut: weekdays 3,100 · deload weekdays 2,900 · weekends 2,700 kcal.',
    'Recomp from May 17: weekdays 3,600 · deload weekdays 3,400 · weekends 3,100 kcal.',
-   'PM session days: +200 kcal (1 cup of rice).']),
+   'PM session days: +200 kcal in the cut (1 cup of rice), +400 in the recomp (2 cups).']),
 ]
 for n, kind, *_ in W:
     if 'T' in kind:
@@ -284,7 +290,9 @@ ADDS = {
 def meals_for(date, target, pm):
     bowl, during, dinner = ADDS[target]
     plate_name, _ = PLATES[PLATE_BY_WEEKDAY[D(date).weekday()]]
-    if pm: dinner = f'{dinner} (+1 cup with the PM session)' if dinner else '1 cup rice with the PM session'
+    if pm:
+        extra = '2 cups' if target.startswith('rc') else '1 cup'
+        dinner = f'{dinner} (+{extra} with the PM session)' if dinner else f'{extra} rice with the PM session'
     out = [dict(name='Recovery bowl', **({'add': bowl} if bowl else {}))]
     if during: out.append(dict(name='During AM session', add=during))
     out.append(dict(name=plate_name, **({'add': dinner} if dinner else {})))
@@ -309,7 +317,7 @@ notes += [
    'Dinners: salmon Mon, Wed, Sat · chicken burrito bowl Tue, Thu, Sun · steak and potatoes Fri. Swap dinners between days as you like; keep salmon at least twice a week.',
    'Fat is about 33 to 40% of calories, mostly olive oil, nuts, seeds, fish and avocado. Get antioxidants from food, not high-dose vitamin C and E pills.']),
  dict(title='Prep once, eat all week', bullets=['Bake all the chicken at 425°F for 20 to 25 minutes, to 165°F inside; slice into three containers.',
-   'Cook about 6.5 cups of dry rice (about 20 cups cooked). Put 2.5 cups in each chicken container and portion the rest by day: 1.5 cups for each weekday, plus 1 cup for each PM session.',
+   'Cook about 6.5 cups of dry rice (about 20 cups cooked). Put 2.5 cups in each chicken container and portion the rest by day: 1.5 cups for each weekday, plus 1 cup for each PM session (2 cups in the recomp).',
    'Simmer 1¼ cups of dry lentils in 4 cups of water for 20 to 25 minutes: about 3 cups, one for each salmon night.',
    'Bake the sweet potatoes at 400°F for 45 to 60 minutes, or microwave one each salmon night for 8 to 10 minutes.',
    'Rinse the beans and wash the greens, so dinner’s greens take two minutes.',
@@ -327,7 +335,7 @@ notes += [
 
 plan = {
  'format': 'durata-plan', 'version': 1, 'id': 'recomp-vo2max-2027', 'name': 'Recomp + VO2max',
- 'description': '50 weeks, Mon, Dec 14, 2026 to Sun, Nov 28, 2027. Every AM session: warm-up, the main work, then the scoliosis block. PM sessions are optional.',
+ 'description': '50 weeks, Mon, Dec 14, 2026 to Sun, Nov 28, 2027. Every AM: the warm-up + scoliosis block, then the main work. PM sessions are optional, 60 min.',
  'start': '2026-12-14', 'end': '2027-11-28',
  'phases': phases, 'weeks': weeks, 'targets': T, 'workouts': workouts, 'routines': routines,
  'effort': effort, 'notes': notes, 'days': days, 'food': FOOD,

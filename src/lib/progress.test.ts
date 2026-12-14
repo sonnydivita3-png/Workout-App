@@ -19,7 +19,7 @@ describe('how a day went', () => {
   })
 
   it('doesn’t need the optional PM session, unless it’s all the day has', () => {
-    expect(tue.items[2]).toMatchObject({ title: 'PM walk', optional: true })
+    expect(tue.items[2]).toMatchObject({ title: 'PM: walk', optional: true })
     expect(dayState(tue, { items: { 0: { status: 'done' }, 1: { status: 'done' }, 2: { status: 'skipped' } } }, '2026-12-15')).toBe('done')
     expect(dayState(tue, { items: { 2: { status: 'done' } } }, '2026-12-15')).toBe('partial')
     const pmOnly = { date: '2026-12-15', items: [tue.items[2]] }
