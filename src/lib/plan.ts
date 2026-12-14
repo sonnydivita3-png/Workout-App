@@ -16,6 +16,8 @@ export interface PlanItem {
   fuel?: string
   /** For strength: the key of a workout in `workouts`. */
   workout?: string
+  /** Optional work (a PM session): the day counts as done without it. */
+  optional?: boolean
 }
 
 export interface PlanDay {
@@ -237,6 +239,7 @@ export function checkPlan(raw: unknown): { plan: Plan } | { errors: string[] } {
         if (!isStr(it.title)) err(`${iat}.title`, 'is missing')
         for (const f of ['miles', 'minutes'] as const) if (it[f] != null && !isNum(it[f])) err(`${iat}.${f}`, 'must be a number')
         if (it.workout != null && !(isStr(it.workout) && it.workout in workouts)) err(`${iat}.workout`, `"${String(it.workout)}" isn't in workouts`)
+        if (it.optional != null && typeof it.optional !== 'boolean') err(`${iat}.optional`, 'must be true or false')
       })
     })
   }
