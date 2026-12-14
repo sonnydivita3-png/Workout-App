@@ -242,3 +242,73 @@ test('before the plan starts, Today says when it does', async ({ page }) => {
   await expect(page.getByText('Recomp + VO2max starts Mon, Dec 14')).toBeVisible()
   await expect(page.getByText('In 9 days. Week 1 is on the Calendar tab.')).toBeVisible()
 })
+
+test('selectable 48-week program: switch in Settings, inspect warmups/workouts/calendar/weight/plan, and keep logs separate', async ({ page }) => {
+  const errors = await open(page)
+  // Log something on the default 50-week plan first.
+  await page.getByLabel('Note').fill('50-week note')
+
+  // Switch to the bundled 48-week program via Settings.
+  await page.getByRole('button', { name: 'Settings' }).click()
+  const sheet = page.getByRole('dialog', { name: 'Settings' })
+  const programs = sheet.getByRole('radiogroup', { name: 'Programs' })
+  await expect(programs.getByRole('radio', { name: /Recomp \+ VO2max/ })).toHaveAttribute('aria-checked', 'true')
+  await programs.getByRole('radio', { name: /48-Week Fat Loss, VO2max, Strength & Thoracic Spine Recomp/ }).click()
+  await expect(sheet.getByRole('status')).toContainText('336 days')
+  await sheet.getByRole('button', { name: 'Close' }).click()
+
+  // Today (Mon, Dec 14): Week 1 of 48, spine warm-up, Lower A with coaching cues, and empty note isolated from the 50-week plan.
+  await expect(page.getByText('Week 1 of 48 · Test week')).toBeVisible()
+  await expect(page.getByRole('region', { name: 'Food' }).getByText('2,650 kcal · 205 g protein · 75 g fat')).toBeVisible()
+  await expect(page.getByRole('region', { name: 'AM Spine-Safe Warm-Up + Flat-Back / Right-Thoracic Prep' })).toBeVisible()
+  await expect(page.getByLabel('Note')).toHaveValue('')
+
+  const lowerA = page.getByRole('region', { name: 'Lower A · heavy' })
+  await expect(lowerA.getByText('Monday · Heavy strength · Phase 1 · 0 of 8 exercises')).toBeVisible()
+  await lowerA.getByRole('button', { name: /Trap-bar deadlift \(high handles\)/ }).click()
+  await expect(lowerA.getByText(/Station: Life Time platform \+ trap bar/)).toBeVisible()
+  await lowerA.getByRole('checkbox', { name: 'Trap-bar deadlift (high handles) done' }).click()
+  await page.getByLabel('Note').fill('48-week note')
+
+  // Wednesday: structured Thoracic mobility & core workout with 7 exercises and no separate lifting warm-up.
+  await page.getByRole('navigation', { name: 'This week' }).getByRole('button', { name: /Wed, Dec 16/ }).click()
+  await expect(page.getByRole('region', { name: 'Thoracic mobility & core' }).getByText('0 of 7 exercises')).toBeVisible()
+  await expect(page.getByRole('region', { name: /AM Spine-Safe Warm-Up/ })).toHaveCount(0)
+
+  // Saturday: AM Run/VO2max Warm-Up + Cooper 12-Minute Run Test + Athletic finisher.
+  await page.getByRole('navigation', { name: 'This week' }).getByRole('button', { name: /Sat, Dec 19/ }).click()
+  await expect(page.getByRole('region', { name: 'AM Run/VO2max Warm-Up + Spine Elongation Prep' })).toBeVisible()
+  await expect(page.getByRole('region', { name: /Cooper 12-Minute Run Test/ })).toBeVisible()
+  await expect(page.getByRole('region', { name: 'Athletic finisher & mobility' })).toBeVisible()
+
+  // Sunday: mandatory full rest day.
+  await page.getByRole('navigation', { name: 'This week' }).getByRole('button', { name: /Sun, Dec 20/ }).click()
+  await expect(page.getByText('Rest day', { exact: true })).toBeVisible()
+
+  // Reload preserves the selected 48-week program and its log.
+  await page.reload()
+  await expect(page.getByText('Week 1 of 48 · Test week')).toBeVisible()
+  await expect(page.getByLabel('Note')).toHaveValue('48-week note')
+  expect((await saved(page)).bundledId).toBe('durata-cut-vo2max-spine-48wk-2026')
+
+  // Calendar shows 48 weeks and Weight shows 220 lb Week 1 goal.
+  await tab(page, 'Calendar').click()
+  await expect(page.getByRole('region', { name: 'Week 48', exact: true })).toBeVisible()
+  await tab(page, 'Weight').click()
+  await expect(page.getByText('Week 1: no weigh-ins yet · goal 220 lb')).toBeVisible()
+
+  // Plan tab shows both warm-up routines, auto-regulation rules, and Switch plan button.
+  await tab(page, 'Plan').click()
+  await expect(page.getByText('AM Spine-Safe Warm-Up + Flat-Back / Right-Thoracic Prep · 20 min')).toBeVisible()
+  await expect(page.getByText('AM Run/VO2max Warm-Up + Spine Elongation Prep · 20 min')).toBeVisible()
+  await expect(page.getByText('Auto-regulation & safety rules')).toBeVisible()
+
+  // Switching back to Recomp + VO2max restores the original 50-week note.
+  await page.getByRole('button', { name: 'Switch plan' }).click()
+  await page.getByRole('dialog', { name: 'Settings' }).getByRole('radio', { name: /Recomp \+ VO2max/ }).click()
+  await page.getByRole('dialog', { name: 'Settings' }).getByRole('button', { name: 'Close' }).click()
+  await tab(page, 'Today').click()
+  await expect(page.getByText('Week 1 of 50 · Test week')).toBeVisible()
+  await expect(page.getByLabel('Note')).toHaveValue('50-week note')
+  expect(errors).toEqual([])
+})

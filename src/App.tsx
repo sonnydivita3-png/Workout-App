@@ -55,7 +55,7 @@ export default function App() {
         {tab === 'today' && <TodayView date={date} setDate={setDate} today={today} />}
         {tab === 'calendar' && <CalendarView today={today} onOpen={(d) => { setDate(d); go('today') }} />}
         {tab === 'weight' && <WeightView today={today} />}
-        {tab === 'plan' && <PlanView today={today} />}
+        {tab === 'plan' && <PlanView today={today} onSwitchPlan={() => setSettings(true)} />}
       </main>
       <nav aria-label="Main" className="fixed inset-x-0 bottom-0 z-10 border-t border-neutral-200/70 bg-surface/95 pb-[env(safe-area-inset-bottom)] backdrop-blur">
         <div className="mx-auto grid max-w-md grid-cols-4">
