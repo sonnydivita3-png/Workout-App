@@ -63,27 +63,26 @@ test('today: check off a lifting day, a run and the routines, and it’s all sti
   await expect(run.getByText('11:49 /mi')).toBeVisible()
 
   // The PM session is optional.
-  await expect(page.getByRole('region', { name: 'PM bike + stretch' }).getByText('Optional')).toBeVisible()
+  await expect(page.getByRole('region', { name: 'PM: Z2 bike 45 + stretch 15' }).getByText('Optional')).toBeVisible()
 
-  // The warm-up and the scoliosis block, and a note.
-  await page.getByRole('checkbox', { name: 'Warm-up done' }).click()
-  await page.getByRole('checkbox', { name: 'Scoliosis block done' }).click()
+  // The warm-up + scoliosis block, and a note.
+  await page.getByRole('checkbox', { name: 'Warm-up + scoliosis done' }).click()
   await page.getByLabel('Note').fill('Back 1/10')
 
   await page.reload()
   await expect(page.getByRole('region', { name: 'Lower A · heavy' }).getByText('6 of 6 exercises')).toBeVisible()
   await expect(page.getByLabel('Z2 run miles')).toHaveValue('2.2')
-  await expect(page.getByRole('checkbox', { name: 'Scoliosis block done' })).toHaveAttribute('aria-checked', 'true')
+  await expect(page.getByRole('checkbox', { name: 'Warm-up + scoliosis done' })).toHaveAttribute('aria-checked', 'true')
   await expect(page.getByLabel('Note')).toHaveValue('Back 1/10')
   const s = await saved(page)
-  expect(s.logs[KEY]).toMatchObject({ spine: true, routines: { 0: true, 1: true }, note: 'Back 1/10', items: { 0: { status: 'done', ex: { 0: { done: true, sets: [{ lb: 185, reps: 6 }] } } }, 1: { status: 'done', miles: 2.2, minutes: 26 } } })
+  expect(s.logs[KEY]).toMatchObject({ spine: true, routines: { 0: true }, note: 'Back 1/10', items: { 0: { status: 'done', ex: { 0: { done: true, sets: [{ lb: 185, reps: 6 }] } } }, 1: { status: 'done', miles: 2.2, minutes: 26 } } })
 
   // The calendar shows the day done without the optional PM session.
   await tab(page, 'Calendar').click()
   const week1 = page.getByRole('region', { name: 'Week 1', exact: true })
   await expect(week1.getByText('Test')).toBeVisible()
-  await expect(week1.getByRole('button', { name: /Dec 14: Lower A · heavy, Z2 run, PM bike \+ stretch, done/ })).toBeVisible()
-  await expect(week1.getByRole('button', { name: /Dec 15: Cooper 12-min test, Upper A · push, PM walk, to do/ })).toBeVisible()
+  await expect(week1.getByRole('button', { name: /Dec 14: Lower A · heavy, Z2 run, PM: Z2 bike 45 \+ stretch 15, done/ })).toBeVisible()
+  await expect(week1.getByRole('button', { name: /Dec 15: Cooper 12-min test, Upper A · push, PM: walk, to do/ })).toBeVisible()
   await expect(week1.getByRole('button', { name: /^Dec 14:/ }).getByText('PM', { exact: false })).toHaveCount(0)
   expect(errors).toEqual([])
 })
@@ -108,16 +107,16 @@ test('skipping, weekends, deloads, phases and recomp calories', async ({ page })
   const wk4 = page.getByRole('region', { name: 'Week 4', exact: true })
   await expect(wk4.getByText('Down')).toBeVisible()
   await wk4.getByRole('button', { name: /^Jan 4:/ }).click()
-  await expect(page.getByText('Lower A · heavy · 2 sets per lift, same weight')).toBeVisible()
+  await expect(page.getByText('Lower A · heavy · 2 work sets per lift, same weight')).toBeVisible()
   await expect(page.getByRole('region', { name: 'Food' }).getByText('2,900 kcal · 200 g protein')).toBeVisible()
-  await expect(page.getByRole('region', { name: 'PM bike + stretch' })).toHaveCount(0)
+  await expect(page.getByRole('region', { name: 'PM: Z2 bike 45 + stretch 15' })).toHaveCount(0)
 
   // Phase 2: heavier lifting.
   await tab(page, 'Calendar').click()
   await page.getByRole('region', { name: 'Week 13', exact: true }).getByRole('button', { name: /^Mar 8:/ }).click()
   await expect(page.getByRole('heading', { name: 'Mon, Mar 8' })).toBeVisible()
   await expect(page.getByText('Z2 run · 35 min')).toBeVisible()
-  await expect(page.getByRole('region', { name: 'Lower A · heavy' }).getByText('5 × 5')).toBeVisible()
+  await expect(page.getByRole('region', { name: 'Lower A · heavy' }).getByText('2 WU + 5 × 5')).toBeVisible()
   await expect(page.getByText('Phase 2 · Build')).toBeVisible()
 
   // Recomp from May 17: more food, and carbs during the AM session.
@@ -186,10 +185,10 @@ test('the plan tab: workouts by phase, routines, effort guide and this month’s
   await tab(page, 'Plan').click()
   const a = page.getByRole('region', { name: 'Lower A · heavy' })
   await expect(a.getByRole('tab', { name: 'Phase 1 (now)' })).toHaveAttribute('aria-selected', 'true')
-  await expect(a.getByText('4 × 6', { exact: true })).toBeVisible()
+  await expect(a.getByText('2 WU + 4 × 6', { exact: true })).toBeVisible()
   await a.getByRole('tab', { name: 'Phase 4' }).click()
-  await expect(a.getByText('5 × 3', { exact: true })).toBeVisible()
-  await expect(page.getByText('Cat-camel 10', { exact: true })).toBeVisible()
+  await expect(a.getByText('2 WU + 5 × 3', { exact: true })).toBeVisible()
+  await expect(page.getByText('Bike or row, easy, 5 min', { exact: true })).toBeVisible()
   await expect(page.getByText('Self-correction holds (PT’s) 4 × 30 s')).toBeVisible()
   await expect(page.getByText('3–4 out of 10, full conversation.')).toBeVisible()
   await expect(page.getByText('Dec 14–20 is test week 1', { exact: false })).toBeVisible()
@@ -221,7 +220,7 @@ test('import a new plan, see what’s wrong with a bad one, and go back', async 
 test('export a backup and restore it', async ({ page }) => {
   await open(page)
   await page.getByRole('region', { name: 'Z2 run' }).getByRole('checkbox', { name: 'Z2 run done' }).click()
-  await page.getByRole('checkbox', { name: 'Scoliosis block done' }).click()
+  await page.getByRole('checkbox', { name: 'Warm-up + scoliosis done' }).click()
   await page.getByRole('button', { name: 'Settings' }).click()
   const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: /Export a backup/ }).click()])
   expect(download.suggestedFilename()).toBe('durata-backup-2026-12-14.json')
@@ -235,7 +234,7 @@ test('export a backup and restore it', async ({ page }) => {
   await expect(page.getByRole('dialog', { name: 'Settings' }).getByRole('status')).toHaveText('Backup restored.')
   await page.getByRole('dialog', { name: 'Settings' }).getByRole('button', { name: 'Close' }).click()
   await expect(page.getByRole('checkbox', { name: 'Z2 run done' })).toHaveAttribute('aria-checked', 'true')
-  await expect(page.getByRole('checkbox', { name: 'Scoliosis block done' })).toHaveAttribute('aria-checked', 'true')
+  await expect(page.getByRole('checkbox', { name: 'Warm-up + scoliosis done' })).toHaveAttribute('aria-checked', 'true')
 })
 
 test('before the plan starts, Today says when it does', async ({ page }) => {

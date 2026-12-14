@@ -38,26 +38,26 @@ describe('the Recomp + VO2max plan file', () => {
     expect(day('2026-12-14').items).toEqual([
       { type: 'strength', title: 'Lower A · heavy', workout: 'LA', detail: 'Test: trap-bar 5RM' },
       { type: 'run', title: 'Z2 run', minutes: 30 },
-      { type: 'bike', title: 'PM bike + stretch', minutes: 40, optional: true },
+      { type: 'bike', title: 'PM: Z2 bike 45 + stretch 15', minutes: 60, optional: true },
     ])
-    expect(titles('2026-12-15')).toEqual(['Cooper 12-min test', 'Upper A · push', 'PM walk'])
-    expect(titles('2026-12-16')).toEqual(['Lower B · volume', 'Z2 bike or row', 'PM easy run'])
+    expect(titles('2026-12-15')).toEqual(['Cooper 12-min test', 'Upper A · push', 'PM: walk'])
+    expect(titles('2026-12-16')).toEqual(['Lower B · volume', 'Z2 bike or row', 'PM: easy run 40 + mobility 20'])
     expect(titles('2026-12-17')).toEqual(['Bike 30/15', 'Upper B · pull']) // test week: no PM on Thursday
     expect(day('2026-12-17').items[1].detail).toBe('Test: pull-ups, incl. 8RM')
-    expect(titles('2026-12-18')).toEqual(['Z2 run', 'Athletic + core', 'PM stretch'])
+    expect(titles('2026-12-18')).toEqual(['Z2 run', 'Athletic + core', 'PM: stretch 30 + walk 30'])
     expect(titles('2026-12-19')).toEqual(['Gym · upper + arms', 'Walk', 'Mobility'])
     expect(titles('2026-12-20')).toEqual(['Gym · legs + core', 'Walk', 'Mobility'])
-    expect(titles('2026-12-24')).toEqual(['Bike 30/15', 'Upper B · pull', 'PM bike + arms'])
+    expect(titles('2026-12-24')).toEqual(['Bike 30/15', 'Upper B · pull', 'PM: Z2 bike 45 + arms or abs 15'])
     expect(day('2026-12-22').items[0]).toEqual({ type: 'run', title: 'Run intervals', detail: '4 × 3 min' })
     // Deload: shorter, 2 sets per lift, no PM sessions.
     expect(day('2027-01-04').items).toEqual([
-      { type: 'strength', title: 'Lower A · heavy', workout: 'LA', detail: '2 sets per lift, same weight' },
+      { type: 'strength', title: 'Lower A · heavy', workout: 'LA', detail: '2 work sets per lift, same weight' },
       { type: 'run', title: 'Z2 run', minutes: 25 },
     ])
     expect(day('2027-01-07').items[0]).toMatchObject({ detail: '2 × 8 × 30/15' })
     expect(day('2027-01-06').items[1]).toMatchObject({ minutes: 20 })
     // Test + deload weeks.
-    expect(day('2027-03-01').items[0].detail).toBe('Test: trap-bar 5RM · deload: 2 sets per lift')
+    expect(day('2027-03-01').items[0].detail).toBe('Test: trap-bar 5RM · deload: 2 work sets per lift')
     expect(titles('2027-03-04')).toEqual(['Bike 20-min test', 'Upper B · pull'])
     expect(titles('2027-11-09')).toEqual(['Cooper 12-min test', 'Upper A · push'])
     // Intervals through the year.
@@ -68,8 +68,11 @@ describe('the Recomp + VO2max plan file', () => {
     expect(day('2027-07-01').items[0]).toMatchObject({ detail: '4 × 11 × 30/15' })
     expect(day('2027-09-21').items[0]).toMatchObject({ detail: '4 × 5 min' })
     expect(day('2027-11-16').items[0]).toMatchObject({ detail: '4 × 4 min' })
-    expect(day('2027-06-02').items[2]).toMatchObject({ title: 'PM easy run', minutes: 40 })
-    expect(day('2027-03-10').items[2]).toMatchObject({ title: 'PM easy run', minutes: 35 })
+    // PM sessions are 60 min; Wednesday's run is 40 in Phase 1, 45 from Mar 8.
+    expect(day('2026-12-16').items[2]).toMatchObject({ minutes: 60, optional: true })
+    expect(day('2027-03-10').items[2]).toMatchObject({ title: 'PM: easy run 45 + mobility 15', minutes: 60 })
+    expect(day('2026-12-15').items[2]).toMatchObject({ minutes: 60 })
+    expect(day('2026-12-18').items[2].detail).toMatch(/^stretch 2 rounds of 90 s each: 90\/90 hip switches/)
   })
 
   it('has the daily food targets as printed', () => {
@@ -83,16 +86,20 @@ describe('the Recomp + VO2max plan file', () => {
 
   it('gives each lifting day its phase’s doses', () => {
     const rx = (k: string, d: string, name: string) => workoutOn(plan, k, d)!.version.exercises.find((e) => e.name === name)?.prescription
-    expect(rx('LA', '2026-12-14', 'Trap-bar deadlift')).toBe('4 × 6')
-    expect(rx('LA', '2027-03-01', 'Trap-bar deadlift')).toBe('4 × 6') // the Mar 1 deload is at Phase 1 weights
-    expect(rx('LA', '2027-03-08', 'Trap-bar deadlift')).toBe('5 × 5')
-    expect(rx('LA', '2027-05-31', 'Trap-bar deadlift')).toBe('5 × 4')
-    expect(rx('LA', '2027-08-23', 'Trap-bar deadlift')).toBe('5 × 3')
-    expect(rx('UA', '2027-08-31', 'Incline dumbbell press')).toBe('5 × 5')
+    // The first lift each day: 2 warm-up sets, then the work sets (what the set log counts).
+    expect(rx('LA', '2026-12-14', 'Trap-bar deadlift')).toBe('2 WU + 4 × 6')
+    expect(workoutOn(plan, 'LA', '2026-12-14')!.version.exercises[0].sets).toBe(4)
+    expect(rx('LA', '2027-03-01', 'Trap-bar deadlift')).toBe('2 WU + 4 × 6') // the Mar 1 deload is at Phase 1 weights
+    expect(rx('LA', '2027-03-08', 'Trap-bar deadlift')).toBe('2 WU + 5 × 5')
+    expect(rx('LA', '2027-05-31', 'Trap-bar deadlift')).toBe('2 WU + 5 × 4')
+    expect(rx('LA', '2027-08-23', 'Trap-bar deadlift')).toBe('2 WU + 5 × 3')
+    expect(rx('LA', '2027-08-23', 'Rear-foot split squat')).toBe('3 × 6 ea')
+    expect(rx('UA', '2027-08-31', 'Incline dumbbell press')).toBe('2 WU + 5 × 5')
+    expect(workoutOn(plan, 'Ath', '2026-12-18')!.version.exercises[0]).toEqual({ name: 'Kettlebell swing, heavy', prescription: '2 WU + 4 × 10', sets: 4 })
+    expect(rx('Ath', '2027-09-03', 'Kettlebell swing, heavy')).toBe('2 WU + 5 × 8')
     expect(rx('LB', '2027-06-02', 'Copenhagen plank')).toBe('3 × 30 s ea')
-    expect(rx('UB', '2027-06-03', 'Pull-up, assisted if needed')).toBe('5 × 5, +load')
-    expect(rx('Ath', '2027-09-03', 'Kettlebell swing')).toBe('5 × 10, heavy')
-    expect(rx('Sat', '2027-06-05', 'Machine chest press')).toBe('4 × 12')
+    expect(rx('UB', '2027-06-03', 'Pull-up (assist if needed)')).toBe('2 WU + 5 × 5, +load')
+        expect(rx('Sat', '2027-06-05', 'Machine chest press')).toBe('2 WU + 4 × 12')
     expect(rx('Sun', '2027-03-14', '45° back extension')).toBe('3 × 10, +load')
     expect(workoutOn(plan, 'Sun', '2026-12-20')!.version.exercises.find((e) => e.name === 'Farmer carry, 40 yd')!.sets).toBe(3)
     for (const d of plan.days) for (const it of d.items) if (it.type === 'strength') {
@@ -101,9 +108,9 @@ describe('the Recomp + VO2max plan file', () => {
     }
   })
 
-  it('shows the warm-up and scoliosis block every day', () => {
-    expect(routinesOn(plan, day('2026-12-14')).map((r) => r.routine.name)).toEqual(['Warm-up', 'Scoliosis block'])
-    expect(routinesOn(plan, day('2027-11-28')).map((r) => r.routine.name)).toEqual(['Warm-up', 'Scoliosis block'])
+  it('shows the 25-minute warm-up + scoliosis block every day', () => {
+    expect(routinesOn(plan, day('2026-12-14')).map((r) => r.routine.name)).toEqual(['Warm-up + scoliosis'])
+    expect(routinesOn(plan, day('2027-11-28')).map((r) => r.routine)).toMatchObject([{ minutes: 25, steps: expect.arrayContaining(['Bike or row, easy, 5 min']) }])
   })
 
   it('gives each day its meals from the meal plan: the weekday’s dinner and the period’s additions', () => {
@@ -113,7 +120,7 @@ describe('the Recomp + VO2max plan file', () => {
     expect(meals('2026-12-18')[1]).toBe('Dinner: steak and potatoes + 1.5 cups rice (+1 cup with the PM session)')
     expect(meals('2026-12-19')).toEqual(['Recovery bowl', 'Dinner: salmon']) // cut weekend
     expect(meals('2027-01-05')).toEqual(['Recovery bowl', 'Dinner: chicken burrito bowl + 1 cup rice']) // cut deload
-    expect(meals('2027-05-17')).toEqual(['Recovery bowl + 2 bananas', 'During AM session + 50 g carbs', 'Dinner: salmon + 2.5 cups rice (+1 cup with the PM session)'])
+    expect(meals('2027-05-17')).toEqual(['Recovery bowl + 2 bananas', 'During AM session + 50 g carbs', 'Dinner: salmon + 2.5 cups rice (+2 cups with the PM session)'])
     expect(meals('2027-05-25')).toEqual(['Recovery bowl + 1 banana', 'Dinner: chicken burrito bowl + 3 cups rice']) // recomp deload
     expect(meals('2027-05-23')).toEqual(['Recovery bowl + 1 banana', 'Dinner: chicken burrito bowl + 1.5 cups rice']) // recomp weekend
     const mon = foodOn(plan, day('2026-12-14'))

@@ -3,7 +3,7 @@
  "version": 1,
  "id": "recomp-vo2max-2027",
  "name": "Recomp + VO2max",
- "description": "50 weeks, Mon, Dec 14, 2026 to Sun, Nov 28, 2027. Every AM session: warm-up, the main work, then the scoliosis block. PM sessions are optional.",
+ "description": "50 weeks, Mon, Dec 14, 2026 to Sun, Nov 28, 2027. Every AM: the warm-up + scoliosis block, then the main work. PM sessions are optional, 60 min.",
  "start": "2026-12-14",
  "end": "2027-11-28",
  "phases": [
@@ -328,7 +328,7 @@
    "kcal": 3600,
    "protein": 200,
    "notes": [
-    "Doing the PM session? Add 1 cup of rice at dinner, or oats and honey in the bowl: +200 kcal."
+    "Doing the PM session? Add 2 cups of rice at dinner: +400 kcal."
    ]
   },
   "rc-dl": {
@@ -351,7 +351,7 @@
    "short": "Low A",
    "focus": "Monday",
    "notes": [
-    "ea = each side. Stop 1–3 reps short of failure. Add weight when every set hits the target. Deload weeks: 2 sets per lift, same weight."
+    "2 WU = two warm-up sets before the work sets: about 50% × 5, then 75% × 3. The first lift each day is the heaviest. ea = each side. Stop 1–3 reps short of failure. Add weight when every set hits the target. Deload weeks: 2 work sets per lift, same weight."
    ],
    "versions": [
     {
@@ -361,7 +361,7 @@
      "exercises": [
       {
        "name": "Trap-bar deadlift",
-       "prescription": "4 × 6",
+       "prescription": "2 WU + 4 × 6",
        "sets": 4
       },
       {
@@ -398,7 +398,7 @@
      "exercises": [
       {
        "name": "Trap-bar deadlift",
-       "prescription": "5 × 5",
+       "prescription": "2 WU + 5 × 5",
        "sets": 5
       },
       {
@@ -435,7 +435,7 @@
      "exercises": [
       {
        "name": "Trap-bar deadlift",
-       "prescription": "5 × 4",
+       "prescription": "2 WU + 5 × 4",
        "sets": 5
       },
       {
@@ -472,7 +472,7 @@
      "exercises": [
       {
        "name": "Trap-bar deadlift",
-       "prescription": "5 × 3",
+       "prescription": "2 WU + 5 × 3",
        "sets": 5
       },
       {
@@ -509,7 +509,7 @@
    "short": "Up A",
    "focus": "Tuesday",
    "notes": [
-    "ea = each side. Stop 1–3 reps short of failure. Add weight when every set hits the target. Deload weeks: 2 sets per lift, same weight."
+    "2 WU = two warm-up sets before the work sets: about 50% × 5, then 75% × 3. The first lift each day is the heaviest. ea = each side. Stop 1–3 reps short of failure. Add weight when every set hits the target. Deload weeks: 2 work sets per lift, same weight."
    ],
    "versions": [
     {
@@ -519,7 +519,7 @@
      "exercises": [
       {
        "name": "Incline dumbbell press",
-       "prescription": "4 × 8",
+       "prescription": "2 WU + 4 × 8",
        "sets": 4
       },
       {
@@ -561,7 +561,7 @@
      "exercises": [
       {
        "name": "Incline dumbbell press",
-       "prescription": "4 × 6",
+       "prescription": "2 WU + 4 × 6",
        "sets": 4
       },
       {
@@ -603,7 +603,7 @@
      "exercises": [
       {
        "name": "Incline dumbbell press",
-       "prescription": "4 × 6",
+       "prescription": "2 WU + 4 × 6",
        "sets": 4
       },
       {
@@ -645,7 +645,7 @@
      "exercises": [
       {
        "name": "Incline dumbbell press",
-       "prescription": "5 × 5",
+       "prescription": "2 WU + 5 × 5",
        "sets": 5
       },
       {
@@ -687,7 +687,7 @@
    "short": "Low B",
    "focus": "Wednesday",
    "notes": [
-    "ea = each side. Stop 1–3 reps short of failure. Add weight when every set hits the target. Deload weeks: 2 sets per lift, same weight."
+    "2 WU = two warm-up sets before the work sets: about 50% × 5, then 75% × 3. The first lift each day is the heaviest. ea = each side. Stop 1–3 reps short of failure. Add weight when every set hits the target. Deload weeks: 2 work sets per lift, same weight."
    ],
    "versions": [
     {
@@ -697,7 +697,7 @@
      "exercises": [
       {
        "name": "Hack squat or belt squat",
-       "prescription": "4 × 10",
+       "prescription": "2 WU + 4 × 10",
        "sets": 4
       },
       {
@@ -739,7 +739,7 @@
      "exercises": [
       {
        "name": "Hack squat or belt squat",
-       "prescription": "4 × 8",
+       "prescription": "2 WU + 4 × 8",
        "sets": 4
       },
       {
@@ -781,7 +781,7 @@
      "exercises": [
       {
        "name": "Hack squat or belt squat",
-       "prescription": "4 × 10",
+       "prescription": "2 WU + 4 × 10",
        "sets": 4
       },
       {
@@ -823,7 +823,7 @@
      "exercises": [
       {
        "name": "Hack squat or belt squat",
-       "prescription": "4 × 6",
+       "prescription": "2 WU + 4 × 6",
        "sets": 4
       },
       {
@@ -865,7 +865,7 @@
    "short": "Up B",
    "focus": "Thursday",
    "notes": [
-    "ea = each side. Stop 1–3 reps short of failure. Add weight when every set hits the target. Deload weeks: 2 sets per lift, same weight.",
+    "2 WU = two warm-up sets before the work sets: about 50% × 5, then 75% × 3. The first lift each day is the heaviest. ea = each side. Stop 1–3 reps short of failure. Add weight when every set hits the target. Deload weeks: 2 work sets per lift, same weight.",
     "Superset = one set of each, back to back, then rest."
    ],
    "versions": [
@@ -875,8 +875,8 @@
      "end": "2027-03-07",
      "exercises": [
       {
-       "name": "Pull-up, assisted if needed",
-       "prescription": "4 × 6–8",
+       "name": "Pull-up (assist if needed)",
+       "prescription": "2 WU + 4 × 6–8",
        "sets": 4
       },
       {
@@ -917,8 +917,8 @@
      "end": "2027-05-30",
      "exercises": [
       {
-       "name": "Pull-up, assisted if needed",
-       "prescription": "4 × 6",
+       "name": "Pull-up (assist if needed)",
+       "prescription": "2 WU + 4 × 6",
        "sets": 4
       },
       {
@@ -959,8 +959,8 @@
      "end": "2027-08-22",
      "exercises": [
       {
-       "name": "Pull-up, assisted if needed",
-       "prescription": "5 × 5, +load",
+       "name": "Pull-up (assist if needed)",
+       "prescription": "2 WU + 5 × 5, +load",
        "sets": 5
       },
       {
@@ -1001,8 +1001,8 @@
      "end": "2027-11-28",
      "exercises": [
       {
-       "name": "Pull-up, assisted if needed",
-       "prescription": "5 × 4, +load",
+       "name": "Pull-up (assist if needed)",
+       "prescription": "2 WU + 5 × 4, +load",
        "sets": 5
       },
       {
@@ -1044,7 +1044,7 @@
    "short": "Athl",
    "focus": "Friday · 25 min",
    "notes": [
-    "ea = each side. Stop 1–3 reps short of failure. Add weight when every set hits the target. Deload weeks: 2 sets per lift, same weight."
+    "2 WU = two warm-up sets before the work sets: about 50% × 5, then 75% × 3. The first lift each day is the heaviest. ea = each side. Stop 1–3 reps short of failure. Add weight when every set hits the target. Deload weeks: 2 work sets per lift, same weight."
    ],
    "versions": [
     {
@@ -1053,14 +1053,14 @@
      "end": "2027-03-07",
      "exercises": [
       {
+       "name": "Kettlebell swing, heavy",
+       "prescription": "2 WU + 4 × 10",
+       "sets": 4
+      },
+      {
        "name": "Med-ball scoop toss",
        "prescription": "3 × 5 ea",
        "sets": 3
-      },
-      {
-       "name": "Kettlebell swing",
-       "prescription": "4 × 12",
-       "sets": 4
       },
       {
        "name": "Box jump, step down",
@@ -1090,14 +1090,14 @@
      "end": "2027-05-30",
      "exercises": [
       {
+       "name": "Kettlebell swing, heavy",
+       "prescription": "2 WU + 5 × 10",
+       "sets": 5
+      },
+      {
        "name": "Med-ball scoop toss",
        "prescription": "4 × 5 ea",
        "sets": 4
-      },
-      {
-       "name": "Kettlebell swing",
-       "prescription": "5 × 15",
-       "sets": 5
       },
       {
        "name": "Box jump, step down",
@@ -1127,14 +1127,14 @@
      "end": "2027-08-22",
      "exercises": [
       {
+       "name": "Kettlebell swing, heavy",
+       "prescription": "2 WU + 5 × 10",
+       "sets": 5
+      },
+      {
        "name": "Med-ball scoop toss",
        "prescription": "4 × 5 ea",
        "sets": 4
-      },
-      {
-       "name": "Kettlebell swing",
-       "prescription": "5 × 15",
-       "sets": 5
       },
       {
        "name": "Box jump, step down",
@@ -1164,14 +1164,14 @@
      "end": "2027-11-28",
      "exercises": [
       {
+       "name": "Kettlebell swing, heavy",
+       "prescription": "2 WU + 5 × 8",
+       "sets": 5
+      },
+      {
        "name": "Med-ball scoop toss",
        "prescription": "4 × 4 ea",
        "sets": 4
-      },
-      {
-       "name": "Kettlebell swing",
-       "prescription": "5 × 10, heavy",
-       "sets": 5
       },
       {
        "name": "Box jump, step down",
@@ -1202,7 +1202,7 @@
    "short": "Gym U",
    "focus": "Saturday · then walk outside",
    "notes": [
-    "ea = each side. Stop 1–3 reps short of failure. Add weight when every set hits the target. Deload weeks: 2 sets per lift, same weight."
+    "2 WU = two warm-up sets before the work sets: about 50% × 5, then 75% × 3. The first lift each day is the heaviest. ea = each side. Stop 1–3 reps short of failure. Add weight when every set hits the target. Deload weeks: 2 work sets per lift, same weight."
    ],
    "versions": [
     {
@@ -1212,7 +1212,7 @@
      "exercises": [
       {
        "name": "Machine chest press",
-       "prescription": "3 × 12",
+       "prescription": "2 WU + 3 × 12",
        "sets": 3
       },
       {
@@ -1254,7 +1254,7 @@
      "exercises": [
       {
        "name": "Machine chest press",
-       "prescription": "3 × 10",
+       "prescription": "2 WU + 3 × 10",
        "sets": 3
       },
       {
@@ -1296,7 +1296,7 @@
      "exercises": [
       {
        "name": "Machine chest press",
-       "prescription": "4 × 12",
+       "prescription": "2 WU + 4 × 12",
        "sets": 4
       },
       {
@@ -1338,7 +1338,7 @@
      "exercises": [
       {
        "name": "Machine chest press",
-       "prescription": "3 × 10",
+       "prescription": "2 WU + 3 × 10",
        "sets": 3
       },
       {
@@ -1380,7 +1380,7 @@
    "short": "Gym L",
    "focus": "Sunday · then walk outside",
    "notes": [
-    "ea = each side. Stop 1–3 reps short of failure. Add weight when every set hits the target. Deload weeks: 2 sets per lift, same weight."
+    "2 WU = two warm-up sets before the work sets: about 50% × 5, then 75% × 3. The first lift each day is the heaviest. ea = each side. Stop 1–3 reps short of failure. Add weight when every set hits the target. Deload weeks: 2 work sets per lift, same weight."
    ],
    "versions": [
     {
@@ -1390,7 +1390,7 @@
      "exercises": [
       {
        "name": "Leg press",
-       "prescription": "4 × 12",
+       "prescription": "2 WU + 4 × 12",
        "sets": 4
       },
       {
@@ -1432,7 +1432,7 @@
      "exercises": [
       {
        "name": "Leg press",
-       "prescription": "4 × 10",
+       "prescription": "2 WU + 4 × 10",
        "sets": 4
       },
       {
@@ -1474,7 +1474,7 @@
      "exercises": [
       {
        "name": "Leg press",
-       "prescription": "4 × 12",
+       "prescription": "2 WU + 4 × 12",
        "sets": 4
       },
       {
@@ -1516,7 +1516,7 @@
      "exercises": [
       {
        "name": "Leg press",
-       "prescription": "3 × 10",
+       "prescription": "2 WU + 3 × 10",
        "sets": 3
       },
       {
@@ -1556,34 +1556,20 @@
  },
  "routines": [
   {
-   "name": "Warm-up",
-   "minutes": 10,
-   "when": "Every AM session",
+   "name": "Warm-up + scoliosis",
+   "minutes": 25,
+   "when": "Every AM, 30 min on Wednesdays. Then go straight into the day’s first lift.",
    "start": "2026-12-14",
    "end": "2027-11-28",
    "steps": [
-    "Bike or row 4 min easy",
-    "Cat-camel 10",
-    "World’s greatest stretch 3 ea",
-    "Band pull-apart 15",
-    "Glute bridge 10",
-    "Leg swings 10 ea",
-    "2 ramp-up sets of the first lift"
-   ]
-  },
-  {
-   "name": "Scoliosis block",
-   "minutes": 15,
-   "when": "Every AM, after the main work",
-   "start": "2026-12-14",
-   "end": "2027-11-28",
-   "steps": [
+    "Bike or row, easy, 5 min",
     "Self-correction holds (PT’s) 4 × 30 s",
     "Rotational breathing, left ribs, 2 min",
     "Foam-roller thoracic extension 1 × 10",
     "Open book, full arc 1 × 8 ea",
     "Dead hang, self-corrected 2 × 30 s",
-    "Wednesdays add: prone Y, T, W 2 × 8 each · cable ER at 90° 2 × 12 ea · serratus wall slide 2 × 10"
+    "One round: cat-camel 10 · world’s greatest stretch 3 ea · band pull-apart 15 · glute bridge 10 · leg swings 10 ea",
+    "Wednesdays add (5 min): prone Y, T, W 2 × 8 each · cable ER at 90° 2 × 12 ea · serratus wall slide 2 × 10"
    ]
   }
  ],
@@ -1602,7 +1588,7 @@
   },
   {
    "term": "PM",
-   "meaning": "Optional second session. The day counts as done without it."
+   "meaning": "Optional second session, 60 min. The day counts as done without it."
   }
  ],
  "notes": [
@@ -1656,7 +1642,7 @@
    "start": "2027-01-01",
    "end": "2027-01-31",
    "bullets": [
-    "Jan 4–10 is a deload: 2 sets per lift, no PM sessions.",
+    "Jan 4–10 is a deload: 2 work sets per lift, no PM sessions.",
     "From Jan 11: run intervals 4 × 4 min, bike 3 × 10 × 30/15, Friday runs 50 min.",
     "Deload week starts Feb 1."
    ]
@@ -1764,9 +1750,16 @@
   {
    "title": "Every session",
    "bullets": [
-    "Every AM session: the 10-minute warm-up, the main work, then the 15-minute scoliosis block.",
-    "Weekends: walk outside after the gym, then mobility.",
-    "PM sessions are optional."
+    "Every AM starts with the 25-minute warm-up + scoliosis block (30 on Wednesdays), then straight into the first lift.",
+    "The first lift each day is the heaviest, with 2 warm-up sets (about 50% × 5, then 75% × 3).",
+    "Weekends: walk outside after the gym, then mobility."
+   ]
+  },
+  {
+   "title": "PM sessions · optional, 60 min",
+   "bullets": [
+    "Mon: Z2 bike 45 + stretch 15 · Tue: walk 60 · Wed: easy run 40–45 + mobility to 60 · Thu: Z2 bike 45 + arms or abs 15 · Fri: stretch 30 + walk 30.",
+    "None in deload weeks."
    ]
   },
   {
@@ -1782,7 +1775,7 @@
     "Two meals: recovery bowl after the AM session, big dinner. Protein 200 g every day.",
     "Cut: weekdays 3,100 · deload weekdays 2,900 · weekends 2,700 kcal.",
     "Recomp from May 17: weekdays 3,600 · deload weekdays 3,400 · weekends 3,100 kcal.",
-    "PM session days: +200 kcal (1 cup of rice)."
+    "PM session days: +200 kcal in the cut (1 cup of rice), +400 in the recomp (2 cups)."
    ]
   },
   {
@@ -1877,7 +1870,7 @@
    "title": "Prep once, eat all week",
    "bullets": [
     "Bake all the chicken at 425°F for 20 to 25 minutes, to 165°F inside; slice into three containers.",
-    "Cook about 6.5 cups of dry rice (about 20 cups cooked). Put 2.5 cups in each chicken container and portion the rest by day: 1.5 cups for each weekday, plus 1 cup for each PM session.",
+    "Cook about 6.5 cups of dry rice (about 20 cups cooked). Put 2.5 cups in each chicken container and portion the rest by day: 1.5 cups for each weekday, plus 1 cup for each PM session (2 cups in the recomp).",
     "Simmer 1¼ cups of dry lentils in 4 cups of water for 20 to 25 minutes: about 3 cups, one for each salmon night.",
     "Bake the sweet potatoes at 400°F for 45 to 60 minutes, or microwave one each salmon night for 8 to 10 minutes.",
     "Rinse the beans and wash the greens, so dinner’s greens take two minutes.",
@@ -1916,8 +1909,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -1949,8 +1942,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -1981,8 +1974,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 30,
+     "title": "PM: easy run 40 + mobility 20",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -2041,10 +2034,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "cut-wk",
@@ -2134,8 +2127,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -2166,8 +2159,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -2198,8 +2191,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 30,
+     "title": "PM: easy run 40 + mobility 20",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -2230,8 +2223,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -2263,10 +2256,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "cut-wk",
@@ -2356,8 +2349,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -2388,8 +2381,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -2420,8 +2413,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 30,
+     "title": "PM: easy run 40 + mobility 20",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -2452,8 +2445,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -2485,10 +2478,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "cut-wk",
@@ -2570,7 +2563,7 @@
      "type": "strength",
      "title": "Lower A · heavy",
      "workout": "LA",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "run",
@@ -2601,7 +2594,7 @@
      "type": "strength",
      "title": "Upper A · push",
      "workout": "UA",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "cut-dl",
@@ -2622,7 +2615,7 @@
      "type": "strength",
      "title": "Lower B · volume",
      "workout": "LB",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "bike",
@@ -2653,7 +2646,7 @@
      "type": "strength",
      "title": "Upper B · pull",
      "workout": "UB",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "cut-dl",
@@ -2680,7 +2673,7 @@
      "title": "Athletic + core",
      "workout": "Ath",
      "minutes": 25,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "cut-dl",
@@ -2702,7 +2695,7 @@
      "title": "Gym · upper + arms",
      "workout": "Sat",
      "minutes": 60,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "hike",
@@ -2733,7 +2726,7 @@
      "title": "Gym · legs + core",
      "workout": "Sun",
      "minutes": 60,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "hike",
@@ -2771,8 +2764,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -2803,8 +2796,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -2835,8 +2828,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 30,
+     "title": "PM: easy run 40 + mobility 20",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -2867,8 +2860,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -2900,10 +2893,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "cut-wk",
@@ -2993,8 +2986,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -3025,8 +3018,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -3057,8 +3050,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 30,
+     "title": "PM: easy run 40 + mobility 20",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -3089,8 +3082,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -3122,10 +3115,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "cut-wk",
@@ -3215,8 +3208,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -3247,8 +3240,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -3279,8 +3272,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 30,
+     "title": "PM: easy run 40 + mobility 20",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -3311,8 +3304,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -3344,10 +3337,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "cut-wk",
@@ -3429,7 +3422,7 @@
      "type": "strength",
      "title": "Lower A · heavy",
      "workout": "LA",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "run",
@@ -3460,7 +3453,7 @@
      "type": "strength",
      "title": "Upper A · push",
      "workout": "UA",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "cut-dl",
@@ -3481,7 +3474,7 @@
      "type": "strength",
      "title": "Lower B · volume",
      "workout": "LB",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "bike",
@@ -3512,7 +3505,7 @@
      "type": "strength",
      "title": "Upper B · pull",
      "workout": "UB",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "cut-dl",
@@ -3539,7 +3532,7 @@
      "title": "Athletic + core",
      "workout": "Ath",
      "minutes": 25,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "cut-dl",
@@ -3561,7 +3554,7 @@
      "title": "Gym · upper + arms",
      "workout": "Sat",
      "minutes": 60,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "hike",
@@ -3592,7 +3585,7 @@
      "title": "Gym · legs + core",
      "workout": "Sun",
      "minutes": 60,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "hike",
@@ -3630,8 +3623,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -3662,8 +3655,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -3694,8 +3687,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 30,
+     "title": "PM: easy run 40 + mobility 20",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -3726,8 +3719,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -3759,10 +3752,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "cut-wk",
@@ -3852,8 +3845,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -3884,8 +3877,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -3916,8 +3909,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 30,
+     "title": "PM: easy run 40 + mobility 20",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -3948,8 +3941,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -3981,10 +3974,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "cut-wk",
@@ -4074,8 +4067,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -4106,8 +4099,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -4138,8 +4131,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 30,
+     "title": "PM: easy run 40 + mobility 20",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -4170,8 +4163,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -4203,10 +4196,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "cut-wk",
@@ -4288,7 +4281,7 @@
      "type": "strength",
      "title": "Lower A · heavy",
      "workout": "LA",
-     "detail": "Test: trap-bar 5RM · deload: 2 sets per lift"
+     "detail": "Test: trap-bar 5RM · deload: 2 work sets per lift"
     },
     {
      "type": "run",
@@ -4320,7 +4313,7 @@
      "type": "strength",
      "title": "Upper A · push",
      "workout": "UA",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "cut-dl",
@@ -4341,7 +4334,7 @@
      "type": "strength",
      "title": "Lower B · volume",
      "workout": "LB",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "bike",
@@ -4373,7 +4366,7 @@
      "type": "strength",
      "title": "Upper B · pull",
      "workout": "UB",
-     "detail": "Test: pull-ups, incl. 8RM · deload: 2 sets per lift"
+     "detail": "Test: pull-ups, incl. 8RM · deload: 2 work sets per lift"
     }
    ],
    "target": "cut-dl",
@@ -4400,7 +4393,7 @@
      "title": "Athletic + core",
      "workout": "Ath",
      "minutes": 25,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "cut-dl",
@@ -4422,7 +4415,7 @@
      "title": "Gym · upper + arms",
      "workout": "Sat",
      "minutes": 60,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "hike",
@@ -4453,7 +4446,7 @@
      "title": "Gym · legs + core",
      "workout": "Sun",
      "minutes": 60,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "hike",
@@ -4491,8 +4484,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -4523,8 +4516,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -4555,8 +4548,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 35,
+     "title": "PM: easy run 45 + mobility 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -4587,8 +4580,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -4620,10 +4613,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "cut-wk",
@@ -4713,8 +4706,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -4745,8 +4738,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -4777,8 +4770,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 35,
+     "title": "PM: easy run 45 + mobility 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -4809,8 +4802,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -4842,10 +4835,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "cut-wk",
@@ -4935,8 +4928,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -4967,8 +4960,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -4999,8 +4992,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 35,
+     "title": "PM: easy run 45 + mobility 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -5031,8 +5024,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -5064,10 +5057,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "cut-wk",
@@ -5149,7 +5142,7 @@
      "type": "strength",
      "title": "Lower A · heavy",
      "workout": "LA",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "run",
@@ -5180,7 +5173,7 @@
      "type": "strength",
      "title": "Upper A · push",
      "workout": "UA",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "cut-dl",
@@ -5201,7 +5194,7 @@
      "type": "strength",
      "title": "Lower B · volume",
      "workout": "LB",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "bike",
@@ -5232,7 +5225,7 @@
      "type": "strength",
      "title": "Upper B · pull",
      "workout": "UB",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "cut-dl",
@@ -5259,7 +5252,7 @@
      "title": "Athletic + core",
      "workout": "Ath",
      "minutes": 25,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "cut-dl",
@@ -5281,7 +5274,7 @@
      "title": "Gym · upper + arms",
      "workout": "Sat",
      "minutes": 60,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "hike",
@@ -5312,7 +5305,7 @@
      "title": "Gym · legs + core",
      "workout": "Sun",
      "minutes": 60,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "hike",
@@ -5350,8 +5343,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -5382,8 +5375,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -5414,8 +5407,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 35,
+     "title": "PM: easy run 45 + mobility 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -5446,8 +5439,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -5479,10 +5472,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "cut-wk",
@@ -5572,8 +5565,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -5604,8 +5597,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -5636,8 +5629,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 35,
+     "title": "PM: easy run 45 + mobility 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -5668,8 +5661,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -5701,10 +5694,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "cut-wk",
@@ -5794,8 +5787,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -5826,8 +5819,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -5858,8 +5851,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 35,
+     "title": "PM: easy run 45 + mobility 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -5890,8 +5883,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -5923,10 +5916,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "cut-wk",
@@ -6008,7 +6001,7 @@
      "type": "strength",
      "title": "Lower A · heavy",
      "workout": "LA",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "run",
@@ -6039,7 +6032,7 @@
      "type": "strength",
      "title": "Upper A · push",
      "workout": "UA",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "cut-dl",
@@ -6060,7 +6053,7 @@
      "type": "strength",
      "title": "Lower B · volume",
      "workout": "LB",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "bike",
@@ -6091,7 +6084,7 @@
      "type": "strength",
      "title": "Upper B · pull",
      "workout": "UB",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "cut-dl",
@@ -6118,7 +6111,7 @@
      "title": "Athletic + core",
      "workout": "Ath",
      "minutes": 25,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "cut-dl",
@@ -6140,7 +6133,7 @@
      "title": "Gym · upper + arms",
      "workout": "Sat",
      "minutes": 60,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "hike",
@@ -6171,7 +6164,7 @@
      "title": "Gym · legs + core",
      "workout": "Sun",
      "minutes": 60,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "hike",
@@ -6209,8 +6202,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -6241,8 +6234,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -6273,8 +6266,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 35,
+     "title": "PM: easy run 45 + mobility 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -6305,8 +6298,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -6338,10 +6331,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "cut-wk",
@@ -6431,8 +6424,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -6463,8 +6456,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -6495,8 +6488,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 35,
+     "title": "PM: easy run 45 + mobility 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -6527,8 +6520,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -6560,10 +6553,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "cut-wk",
@@ -6653,8 +6646,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -6670,7 +6663,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -6689,8 +6682,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -6706,7 +6699,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -6725,8 +6718,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 35,
+     "title": "PM: easy run 45 + mobility 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -6742,7 +6735,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -6761,8 +6754,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -6778,7 +6771,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -6798,10 +6791,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "rc-wk",
@@ -6816,7 +6809,7 @@
     },
     {
      "name": "Dinner: steak and potatoes",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -6891,7 +6884,7 @@
      "type": "strength",
      "title": "Lower A · heavy",
      "workout": "LA",
-     "detail": "Test: trap-bar 5RM · deload: 2 sets per lift"
+     "detail": "Test: trap-bar 5RM · deload: 2 work sets per lift"
     },
     {
      "type": "run",
@@ -6924,7 +6917,7 @@
      "type": "strength",
      "title": "Upper A · push",
      "workout": "UA",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "rc-dl",
@@ -6946,7 +6939,7 @@
      "type": "strength",
      "title": "Lower B · volume",
      "workout": "LB",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "bike",
@@ -6979,7 +6972,7 @@
      "type": "strength",
      "title": "Upper B · pull",
      "workout": "UB",
-     "detail": "Test: pull-ups, incl. 8RM · deload: 2 sets per lift"
+     "detail": "Test: pull-ups, incl. 8RM · deload: 2 work sets per lift"
     }
    ],
    "target": "rc-dl",
@@ -7007,7 +7000,7 @@
      "title": "Athletic + core",
      "workout": "Ath",
      "minutes": 25,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "rc-dl",
@@ -7030,7 +7023,7 @@
      "title": "Gym · upper + arms",
      "workout": "Sat",
      "minutes": 60,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "hike",
@@ -7063,7 +7056,7 @@
      "title": "Gym · legs + core",
      "workout": "Sun",
      "minutes": 60,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "hike",
@@ -7103,8 +7096,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -7120,7 +7113,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -7139,8 +7132,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -7156,7 +7149,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -7175,8 +7168,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 40,
+     "title": "PM: easy run 45 + mobility 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -7192,7 +7185,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -7211,8 +7204,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -7228,7 +7221,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -7248,10 +7241,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "rc-wk",
@@ -7266,7 +7259,7 @@
     },
     {
      "name": "Dinner: steak and potatoes",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -7349,8 +7342,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -7366,7 +7359,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -7385,8 +7378,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -7402,7 +7395,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -7421,8 +7414,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 40,
+     "title": "PM: easy run 45 + mobility 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -7438,7 +7431,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -7457,8 +7450,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -7474,7 +7467,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -7494,10 +7487,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "rc-wk",
@@ -7512,7 +7505,7 @@
     },
     {
      "name": "Dinner: steak and potatoes",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -7595,8 +7588,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -7612,7 +7605,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -7631,8 +7624,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -7648,7 +7641,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -7667,8 +7660,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 40,
+     "title": "PM: easy run 45 + mobility 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -7684,7 +7677,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -7703,8 +7696,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -7720,7 +7713,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -7740,10 +7733,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "rc-wk",
@@ -7758,7 +7751,7 @@
     },
     {
      "name": "Dinner: steak and potatoes",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -7833,7 +7826,7 @@
      "type": "strength",
      "title": "Lower A · heavy",
      "workout": "LA",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "run",
@@ -7865,7 +7858,7 @@
      "type": "strength",
      "title": "Upper A · push",
      "workout": "UA",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "rc-dl",
@@ -7887,7 +7880,7 @@
      "type": "strength",
      "title": "Lower B · volume",
      "workout": "LB",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "bike",
@@ -7919,7 +7912,7 @@
      "type": "strength",
      "title": "Upper B · pull",
      "workout": "UB",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "rc-dl",
@@ -7947,7 +7940,7 @@
      "title": "Athletic + core",
      "workout": "Ath",
      "minutes": 25,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "rc-dl",
@@ -7970,7 +7963,7 @@
      "title": "Gym · upper + arms",
      "workout": "Sat",
      "minutes": 60,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "hike",
@@ -8003,7 +7996,7 @@
      "title": "Gym · legs + core",
      "workout": "Sun",
      "minutes": 60,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "hike",
@@ -8043,8 +8036,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -8060,7 +8053,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -8079,8 +8072,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -8096,7 +8089,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -8115,8 +8108,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 40,
+     "title": "PM: easy run 45 + mobility 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -8132,7 +8125,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -8151,8 +8144,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -8168,7 +8161,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -8188,10 +8181,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "rc-wk",
@@ -8206,7 +8199,7 @@
     },
     {
      "name": "Dinner: steak and potatoes",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -8289,8 +8282,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -8306,7 +8299,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -8325,8 +8318,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -8342,7 +8335,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -8361,8 +8354,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 40,
+     "title": "PM: easy run 45 + mobility 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -8378,7 +8371,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -8397,8 +8390,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -8414,7 +8407,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -8434,10 +8427,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "rc-wk",
@@ -8452,7 +8445,7 @@
     },
     {
      "name": "Dinner: steak and potatoes",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -8535,8 +8528,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -8552,7 +8545,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -8571,8 +8564,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -8588,7 +8581,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -8607,8 +8600,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 40,
+     "title": "PM: easy run 45 + mobility 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -8624,7 +8617,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -8643,8 +8636,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -8660,7 +8653,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -8680,10 +8673,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "rc-wk",
@@ -8698,7 +8691,7 @@
     },
     {
      "name": "Dinner: steak and potatoes",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -8773,7 +8766,7 @@
      "type": "strength",
      "title": "Lower A · heavy",
      "workout": "LA",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "run",
@@ -8805,7 +8798,7 @@
      "type": "strength",
      "title": "Upper A · push",
      "workout": "UA",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "rc-dl",
@@ -8827,7 +8820,7 @@
      "type": "strength",
      "title": "Lower B · volume",
      "workout": "LB",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "bike",
@@ -8859,7 +8852,7 @@
      "type": "strength",
      "title": "Upper B · pull",
      "workout": "UB",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "rc-dl",
@@ -8887,7 +8880,7 @@
      "title": "Athletic + core",
      "workout": "Ath",
      "minutes": 25,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "rc-dl",
@@ -8910,7 +8903,7 @@
      "title": "Gym · upper + arms",
      "workout": "Sat",
      "minutes": 60,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "hike",
@@ -8943,7 +8936,7 @@
      "title": "Gym · legs + core",
      "workout": "Sun",
      "minutes": 60,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "hike",
@@ -8983,8 +8976,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -9000,7 +8993,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -9019,8 +9012,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -9036,7 +9029,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -9055,8 +9048,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 40,
+     "title": "PM: easy run 45 + mobility 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -9072,7 +9065,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -9091,8 +9084,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -9108,7 +9101,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -9128,10 +9121,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "rc-wk",
@@ -9146,7 +9139,7 @@
     },
     {
      "name": "Dinner: steak and potatoes",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -9229,8 +9222,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -9246,7 +9239,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -9265,8 +9258,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -9282,7 +9275,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -9301,8 +9294,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 40,
+     "title": "PM: easy run 45 + mobility 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -9318,7 +9311,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -9337,8 +9330,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -9354,7 +9347,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -9374,10 +9367,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "rc-wk",
@@ -9392,7 +9385,7 @@
     },
     {
      "name": "Dinner: steak and potatoes",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -9475,8 +9468,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -9492,7 +9485,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -9511,8 +9504,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -9528,7 +9521,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -9547,8 +9540,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 40,
+     "title": "PM: easy run 45 + mobility 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -9564,7 +9557,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -9583,8 +9576,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -9600,7 +9593,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -9620,10 +9613,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "rc-wk",
@@ -9638,7 +9631,7 @@
     },
     {
      "name": "Dinner: steak and potatoes",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -9713,7 +9706,7 @@
      "type": "strength",
      "title": "Lower A · heavy",
      "workout": "LA",
-     "detail": "Test: trap-bar 5RM · deload: 2 sets per lift"
+     "detail": "Test: trap-bar 5RM · deload: 2 work sets per lift"
     },
     {
      "type": "run",
@@ -9746,7 +9739,7 @@
      "type": "strength",
      "title": "Upper A · push",
      "workout": "UA",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "rc-dl",
@@ -9768,7 +9761,7 @@
      "type": "strength",
      "title": "Lower B · volume",
      "workout": "LB",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "bike",
@@ -9801,7 +9794,7 @@
      "type": "strength",
      "title": "Upper B · pull",
      "workout": "UB",
-     "detail": "Test: pull-ups, incl. 8RM · deload: 2 sets per lift"
+     "detail": "Test: pull-ups, incl. 8RM · deload: 2 work sets per lift"
     }
    ],
    "target": "rc-dl",
@@ -9829,7 +9822,7 @@
      "title": "Athletic + core",
      "workout": "Ath",
      "minutes": 25,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "rc-dl",
@@ -9852,7 +9845,7 @@
      "title": "Gym · upper + arms",
      "workout": "Sat",
      "minutes": 60,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "hike",
@@ -9885,7 +9878,7 @@
      "title": "Gym · legs + core",
      "workout": "Sun",
      "minutes": 60,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "hike",
@@ -9925,8 +9918,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -9942,7 +9935,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -9961,8 +9954,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -9978,7 +9971,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -9997,8 +9990,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 35,
+     "title": "PM: easy run 45 + mobility 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -10014,7 +10007,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -10033,8 +10026,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -10050,7 +10043,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -10070,10 +10063,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "rc-wk",
@@ -10088,7 +10081,7 @@
     },
     {
      "name": "Dinner: steak and potatoes",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -10171,8 +10164,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -10188,7 +10181,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -10207,8 +10200,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -10224,7 +10217,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -10243,8 +10236,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 35,
+     "title": "PM: easy run 45 + mobility 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -10260,7 +10253,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -10279,8 +10272,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -10296,7 +10289,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -10316,10 +10309,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "rc-wk",
@@ -10334,7 +10327,7 @@
     },
     {
      "name": "Dinner: steak and potatoes",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -10417,8 +10410,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -10434,7 +10427,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -10453,8 +10446,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -10470,7 +10463,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -10489,8 +10482,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 35,
+     "title": "PM: easy run 45 + mobility 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -10506,7 +10499,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -10525,8 +10518,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -10542,7 +10535,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -10562,10 +10555,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "rc-wk",
@@ -10580,7 +10573,7 @@
     },
     {
      "name": "Dinner: steak and potatoes",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -10655,7 +10648,7 @@
      "type": "strength",
      "title": "Lower A · heavy",
      "workout": "LA",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "run",
@@ -10687,7 +10680,7 @@
      "type": "strength",
      "title": "Upper A · push",
      "workout": "UA",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "rc-dl",
@@ -10709,7 +10702,7 @@
      "type": "strength",
      "title": "Lower B · volume",
      "workout": "LB",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "bike",
@@ -10741,7 +10734,7 @@
      "type": "strength",
      "title": "Upper B · pull",
      "workout": "UB",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "rc-dl",
@@ -10769,7 +10762,7 @@
      "title": "Athletic + core",
      "workout": "Ath",
      "minutes": 25,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "rc-dl",
@@ -10792,7 +10785,7 @@
      "title": "Gym · upper + arms",
      "workout": "Sat",
      "minutes": 60,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "hike",
@@ -10825,7 +10818,7 @@
      "title": "Gym · legs + core",
      "workout": "Sun",
      "minutes": 60,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "hike",
@@ -10865,8 +10858,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -10882,7 +10875,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -10901,8 +10894,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -10918,7 +10911,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -10937,8 +10930,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 35,
+     "title": "PM: easy run 45 + mobility 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -10954,7 +10947,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -10973,8 +10966,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -10990,7 +10983,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -11010,10 +11003,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "rc-wk",
@@ -11028,7 +11021,7 @@
     },
     {
      "name": "Dinner: steak and potatoes",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -11111,8 +11104,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -11128,7 +11121,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -11147,8 +11140,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -11164,7 +11157,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -11183,8 +11176,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 35,
+     "title": "PM: easy run 45 + mobility 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -11200,7 +11193,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -11219,8 +11212,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -11236,7 +11229,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -11256,10 +11249,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "rc-wk",
@@ -11274,7 +11267,7 @@
     },
     {
      "name": "Dinner: steak and potatoes",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -11357,8 +11350,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -11374,7 +11367,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -11393,8 +11386,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -11410,7 +11403,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -11429,8 +11422,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 35,
+     "title": "PM: easy run 45 + mobility 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -11446,7 +11439,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -11465,8 +11458,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -11482,7 +11475,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -11502,10 +11495,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "rc-wk",
@@ -11520,7 +11513,7 @@
     },
     {
      "name": "Dinner: steak and potatoes",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -11595,7 +11588,7 @@
      "type": "strength",
      "title": "Lower A · heavy",
      "workout": "LA",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "run",
@@ -11627,7 +11620,7 @@
      "type": "strength",
      "title": "Upper A · push",
      "workout": "UA",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "rc-dl",
@@ -11649,7 +11642,7 @@
      "type": "strength",
      "title": "Lower B · volume",
      "workout": "LB",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "bike",
@@ -11681,7 +11674,7 @@
      "type": "strength",
      "title": "Upper B · pull",
      "workout": "UB",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "rc-dl",
@@ -11709,7 +11702,7 @@
      "title": "Athletic + core",
      "workout": "Ath",
      "minutes": 25,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "rc-dl",
@@ -11732,7 +11725,7 @@
      "title": "Gym · upper + arms",
      "workout": "Sat",
      "minutes": 60,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "hike",
@@ -11765,7 +11758,7 @@
      "title": "Gym · legs + core",
      "workout": "Sun",
      "minutes": 60,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "hike",
@@ -11805,8 +11798,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -11822,7 +11815,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -11841,8 +11834,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -11858,7 +11851,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -11877,8 +11870,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 35,
+     "title": "PM: easy run 45 + mobility 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -11894,7 +11887,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -11913,8 +11906,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -11930,7 +11923,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -11950,10 +11943,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "rc-wk",
@@ -11968,7 +11961,7 @@
     },
     {
      "name": "Dinner: steak and potatoes",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -12051,8 +12044,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -12068,7 +12061,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -12087,8 +12080,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -12104,7 +12097,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -12123,8 +12116,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 35,
+     "title": "PM: easy run 45 + mobility 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -12140,7 +12133,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -12159,8 +12152,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -12176,7 +12169,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -12196,10 +12189,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "rc-wk",
@@ -12214,7 +12207,7 @@
     },
     {
      "name": "Dinner: steak and potatoes",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -12297,8 +12290,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -12314,7 +12307,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -12333,8 +12326,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -12350,7 +12343,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -12369,8 +12362,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 35,
+     "title": "PM: easy run 45 + mobility 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -12386,7 +12379,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -12405,8 +12398,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -12422,7 +12415,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -12442,10 +12435,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "rc-wk",
@@ -12460,7 +12453,7 @@
     },
     {
      "name": "Dinner: steak and potatoes",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -12535,7 +12528,7 @@
      "type": "strength",
      "title": "Lower A · heavy",
      "workout": "LA",
-     "detail": "Test: trap-bar 5RM · deload: 2 sets per lift"
+     "detail": "Test: trap-bar 5RM · deload: 2 work sets per lift"
     },
     {
      "type": "run",
@@ -12568,7 +12561,7 @@
      "type": "strength",
      "title": "Upper A · push",
      "workout": "UA",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "rc-dl",
@@ -12590,7 +12583,7 @@
      "type": "strength",
      "title": "Lower B · volume",
      "workout": "LB",
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "bike",
@@ -12623,7 +12616,7 @@
      "type": "strength",
      "title": "Upper B · pull",
      "workout": "UB",
-     "detail": "Test: pull-ups, incl. 8RM · deload: 2 sets per lift"
+     "detail": "Test: pull-ups, incl. 8RM · deload: 2 work sets per lift"
     }
    ],
    "target": "rc-dl",
@@ -12651,7 +12644,7 @@
      "title": "Athletic + core",
      "workout": "Ath",
      "minutes": 25,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     }
    ],
    "target": "rc-dl",
@@ -12674,7 +12667,7 @@
      "title": "Gym · upper + arms",
      "workout": "Sat",
      "minutes": 60,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "hike",
@@ -12707,7 +12700,7 @@
      "title": "Gym · legs + core",
      "workout": "Sun",
      "minutes": 60,
-     "detail": "2 sets per lift, same weight"
+     "detail": "2 work sets per lift, same weight"
     },
     {
      "type": "hike",
@@ -12747,8 +12740,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -12764,7 +12757,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -12783,8 +12776,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -12800,7 +12793,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -12819,8 +12812,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 35,
+     "title": "PM: easy run 45 + mobility 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -12836,7 +12829,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -12855,8 +12848,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -12872,7 +12865,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -12892,10 +12885,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "rc-wk",
@@ -12910,7 +12903,7 @@
     },
     {
      "name": "Dinner: steak and potatoes",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -12993,8 +12986,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + stretch",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + stretch 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -13010,7 +13003,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -13029,8 +13022,8 @@
     },
     {
      "type": "hike",
-     "title": "PM walk",
-     "minutes": 40,
+     "title": "PM: walk",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -13046,7 +13039,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -13065,8 +13058,8 @@
     },
     {
      "type": "run",
-     "title": "PM easy run",
-     "minutes": 35,
+     "title": "PM: easy run 45 + mobility 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -13082,7 +13075,7 @@
     },
     {
      "name": "Dinner: salmon",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -13101,8 +13094,8 @@
     },
     {
      "type": "bike",
-     "title": "PM bike + arms",
-     "minutes": 40,
+     "title": "PM: Z2 bike 45 + arms or abs 15",
+     "minutes": 60,
      "optional": true
     }
    ],
@@ -13118,7 +13111,7 @@
     },
     {
      "name": "Dinner: chicken burrito bowl",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
@@ -13138,10 +13131,10 @@
     },
     {
      "type": "mobility",
-     "title": "PM stretch",
-     "minutes": 30,
+     "title": "PM: stretch 30 + walk 30",
+     "minutes": 60,
      "optional": true,
-     "detail": "2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
+     "detail": "stretch 2 rounds of 90 s each: 90/90 hip switches, couch stretch, hamstring stretch, lat stretch on a bench, doorway pec stretch, side-lying thoracic rotation, child’s pose side reach"
     }
    ],
    "target": "rc-wk",
@@ -13156,7 +13149,7 @@
     },
     {
      "name": "Dinner: steak and potatoes",
-     "add": "2.5 cups rice (+1 cup with the PM session)"
+     "add": "2.5 cups rice (+2 cups with the PM session)"
     }
    ]
   },
