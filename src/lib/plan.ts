@@ -202,7 +202,10 @@ export function checkPlan(raw: unknown): { plan: Plan } | { errors: string[] } {
       if (!Array.isArray(v.exercises) || !v.exercises.length) return err(`${vat}.exercises`, 'needs at least one exercise')
       v.exercises.forEach((e, j) => {
         if (!isObj(e) || !isStr(e.name) || !isStr(e.prescription)) err(`${vat}.exercises[${j}]`, 'needs a name and a prescription')
-        else if (!Number.isInteger(e.sets) || (e.sets as number) < 1 || (e.sets as number) > 20) err(`${vat}.exercises[${j}].sets`, 'must be a whole number from 1 to 20')
+        else {
+          if (!Number.isInteger(e.sets) || (e.sets as number) < 1 || (e.sets as number) > 20) err(`${vat}.exercises[${j}].sets`, 'must be a whole number from 1 to 20')
+          if (e.note != null && typeof e.note !== 'string') err(`${vat}.exercises[${j}].note`, 'must be text')
+        }
       })
     })
   }
@@ -235,6 +238,7 @@ export function checkPlan(raw: unknown): { plan: Plan } | { errors: string[] } {
     if (!Array.isArray(p.routines)) err('routines', 'must be a list')
     else p.routines.forEach((r, i) => checkRoutine(r, `routines[${i}]`))
   }
+  const routineCount = Array.isArray(p.routines) ? p.routines.length : p.routine != null ? 1 : 0
   if (p.effort != null && (!Array.isArray(p.effort) || !p.effort.every((e) => isObj(e) && isStr(e.term) && isStr(e.meaning)))) err('effort', 'must be a list of { term, meaning }')
   if (!Array.isArray(p.days) || !p.days.length) err('days', 'needs at least one day')
   else {
@@ -247,6 +251,9 @@ export function checkPlan(raw: unknown): { plan: Plan } | { errors: string[] } {
       seen.add(d.date)
       if (d.target != null && !(isStr(d.target) && d.target in targets)) err(`${dat}.target`, `"${String(d.target)}" isn't in targets`)
       if (d.meals != null && !isMeals(d.meals)) err(`${dat}.meals`, 'must be a list of { name, food, add }')
+      if (d.routines != null && !(Array.isArray(d.routines) && d.routines.every((idx) => Number.isInteger(idx) && (idx as number) >= 0 && (idx as number) < routineCount))) {
+        err(`${dat}.routines`, 'must be a list of routine indices')
+      }
       if (!Array.isArray(d.items)) return err(`${dat}.items`, 'must be a list (empty for a rest day)')
       d.items.forEach((it, j) => {
         const iat = `${dat}.items[${j}]`
@@ -256,6 +263,7 @@ export function checkPlan(raw: unknown): { plan: Plan } | { errors: string[] } {
         for (const f of ['miles', 'minutes'] as const) if (it[f] != null && !isNum(it[f])) err(`${iat}.${f}`, 'must be a number')
         if (it.workout != null && !(isStr(it.workout) && it.workout in workouts)) err(`${iat}.workout`, `"${String(it.workout)}" isn't in workouts`)
         if (it.optional != null && typeof it.optional !== 'boolean') err(`${iat}.optional`, 'must be true or false')
+        if (it.note != null && typeof it.note !== 'string') err(`${iat}.note`, 'must be text')
       })
     })
   }
@@ -289,13 +297,20 @@ export function addDaysIso(date: string, n: number): string {
 /** The plan's routines (an older plan's single `routine` is the first). */
 export const routinesOf = (plan: Plan): Routine[] => plan.routines ?? (plan.routine ? [plan.routine] : [])
 /**
- * The routines for a day, with their index (what the log keeps): daily ones on every plan day, the others on days with
- * a session; each only within its dates.
+ * The routines for a day, with their index (what the log keeps): when a day specifies `routines`, only those show;
+ * otherwise daily ones show on every plan day and the rest on days with a session; each only within its dates.
  */
 export function routinesOn(plan: Plan, day: PlanDay | undefined): { routine: Routine; index: number }[] {
   if (!day) return []
+  const list = routinesOf(plan)
+  if (day.routines != null) {
+    return day.routines
+      .filter((index) => index >= 0 && index < list.length)
+      .map((index) => ({ routine: list[index], index }))
+      .filter(({ routine: r }) => inRange(day.date, r.start, r.end))
+  }
   const session = day.items.some((i) => i.type !== 'race')
-  return routinesOf(plan).map((routine, index) => ({ routine, index }))
+  return list.map((routine, index) => ({ routine, index }))
     .filter(({ routine: r }) => (r.daily || session) && inRange(day.date, r.start, r.end))
 }
 
