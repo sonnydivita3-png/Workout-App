@@ -1,6 +1,6 @@
 import { create } from 'zustand'
 import { createJSONStorage, persist } from 'zustand/middleware'
-import bundled from '../plans/asc-prep.json'
+import bundled from '../plans/recomp-vo2max.json'
 import { checkPlan, type Plan } from './plan'
 
 export type Status = 'done' | 'skipped'
@@ -25,7 +25,7 @@ export interface DayLog {
 export type Theme = 'dark' | 'light' | 'auto'
 
 export interface State {
-  /** The plan being followed (null: the bundled plan, src/plans/asc-prep.json). */
+  /** The plan being followed (null: the bundled plan, src/plans/recomp-vo2max.json). */
   plan: Plan | null
   /** Keyed by `${plan id}|${date}`, so a new plan starts with a clean log and an old one keeps its own. */
   logs: Record<string, DayLog>
@@ -128,10 +128,10 @@ export function updateItem(planId: string, date: string, index: number, fn: (l: 
  * Workout done (`as` 'done'): whatever wasn't ticked or skipped counts as done, and the day folds into a summary.
  * Missed workout (`as` 'skipped'): whatever wasn't ticked counts as skipped (anything already done stays done).
  */
-export function finishDay(planId: string, date: string, count: number, as: Status = 'done') {
+export function finishDay(planId: string, date: string, count: number, as: Status = 'done', skip: (index: number) => boolean = () => false) {
   useStore.getState().updateDay(planId, date, (d) => {
     const items = { ...d.items }
-    for (let i = 0; i < count; i++) if (!items[i]?.status) items[i] = { ...items[i], status: as }
+    for (let i = 0; i < count; i++) if (!items[i]?.status && !skip(i)) items[i] = { ...items[i], status: as }
     return { ...d, items, finished: true }
   })
 }

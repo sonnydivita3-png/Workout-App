@@ -6,11 +6,14 @@ export type DayState = 'rest' | 'done' | 'partial' | 'skipped' | 'missed' | 'ope
 /** How a day went: every item done, some, all skipped, nothing logged (missed once it's past), or a rest day. */
 export function dayState(day: PlanDay | undefined, log: DayLog | undefined, today: string): DayState {
   if (!day || day.items.length === 0) return 'rest'
-  const st = day.items.map((_, i) => log?.items?.[i]?.status)
+  // Optional items (PM sessions) don't count, unless the day has nothing else.
+  const all = day.items.map((it, i) => ({ it, s: log?.items?.[i]?.status }))
+  const req = all.some(({ it }) => !it.optional) ? all.filter(({ it }) => !it.optional) : all
+  const st = req.map(({ s }) => s)
   if (st.every((s) => s === 'done')) return 'done'
   if (st.every((s) => s === 'skipped')) return 'skipped'
-  if (st.some((s) => s === 'done')) return 'partial'
-  if (st.some((s) => s)) return day.date < today ? 'partial' : 'open'
+  if (all.some(({ s }) => s === 'done')) return 'partial'
+  if (all.some(({ s }) => s)) return day.date < today ? 'partial' : 'open'
   return day.date < today ? 'missed' : 'open'
 }
 

@@ -59,7 +59,7 @@ export function CalendarView({ today, onOpen }: { today: string; onOpen: (date: 
                       className={`relative flex min-h-16 flex-col items-start rounded-xl p-1 text-left ring-1 ${race ? 'bg-neutral-900 text-surface ring-neutral-900' : CELL[st]} ${date === today ? 'outline-2 outline-accent-ink' : ''}`}>
                       <span className="text-[11px] font-semibold">{dayNum(date)}</span>
                       {st === 'done' && <CheckIcon className="absolute right-1 top-1 h-3 w-3 text-accent-ink" />}
-                      {day?.items.map((it, j) => (
+                      {day?.items.map((it, j) => !it.optional && (
                         <span key={j} className={`text-[10px] leading-tight ${race ? '' : typeColor(it.type)} ${it.title === 'Long run' ? 'font-bold' : ''}`}>{race && j === 0 ? 'Race' : shortLabel(it, plan)}</span>
                       ))}
                     </button>

@@ -1,30 +1,39 @@
 import { describe, expect, it } from 'vitest'
-import raw from '../plans/asc-prep.json'
+import raw from '../plans/recomp-vo2max.json'
 import { makeBackup, readBackup } from './backup'
 import { checkPlan, dayOf, type Plan } from './plan'
 import { migrateSaved, type DayLog } from './store'
 import { dayState, formatDuration, pace, parseDuration, weekAverage, weekMiles } from './progress'
 
 const plan = (checkPlan(raw) as { plan: Plan }).plan
-const tue = dayOf(plan, '2026-12-08')!
+const tue = dayOf(plan, '2026-12-15')! // Cooper test, Upper A, then an optional PM walk
 
 describe('how a day went', () => {
   it('is done, partly done, skipped, missed or still to do', () => {
-    expect(dayState(tue, { items: { 0: { status: 'done' }, 1: { status: 'done' } } }, '2026-12-08')).toBe('done')
-    expect(dayState(tue, { items: { 0: { status: 'done' } } }, '2026-12-08')).toBe('partial')
-    expect(dayState(tue, { items: { 0: { status: 'skipped' }, 1: { status: 'skipped' } } }, '2026-12-10')).toBe('skipped')
-    expect(dayState(tue, undefined, '2026-12-09')).toBe('missed')
-    expect(dayState(tue, undefined, '2026-12-08')).toBe('open')
-    expect(dayState(dayOf(plan, '2026-12-11'), undefined, '2026-12-14')).toBe('rest')
+    expect(dayState(tue, { items: { 0: { status: 'done' }, 1: { status: 'done' } } }, '2026-12-15')).toBe('done')
+    expect(dayState(tue, { items: { 0: { status: 'done' } } }, '2026-12-15')).toBe('partial')
+    expect(dayState(tue, { items: { 0: { status: 'skipped' }, 1: { status: 'skipped' } } }, '2026-12-17')).toBe('skipped')
+    expect(dayState(tue, undefined, '2026-12-16')).toBe('missed')
+    expect(dayState(tue, undefined, '2026-12-15')).toBe('open')
+    expect(dayState({ date: '2026-12-15', items: [] }, undefined, '2026-12-16')).toBe('rest')
+  })
+
+  it('doesn’t need the optional PM session, unless it’s all the day has', () => {
+    expect(tue.items[2]).toMatchObject({ title: 'PM walk', optional: true })
+    expect(dayState(tue, { items: { 0: { status: 'done' }, 1: { status: 'done' }, 2: { status: 'skipped' } } }, '2026-12-15')).toBe('done')
+    expect(dayState(tue, { items: { 2: { status: 'done' } } }, '2026-12-15')).toBe('partial')
+    const pmOnly = { date: '2026-12-15', items: [tue.items[2]] }
+    expect(dayState(pmOnly, { items: { 0: { status: 'done' } } }, '2026-12-15')).toBe('done')
+    expect(dayState(pmOnly, undefined, '2026-12-15')).toBe('open')
   })
 })
 
 describe('a week’s miles', () => {
   it('counts logged miles (this plan sets runs by time, so there are no planned miles)', () => {
     const logs: Record<string, DayLog> = {
-      [`${plan.id}|2026-12-08`]: { items: { 1: { status: 'done' } } }, // Z2 run, no numbers
-      [`${plan.id}|2026-12-07`]: { items: { 0: { status: 'done', miles: 4.3 } } },
-      [`${plan.id}|2026-12-12`]: { items: { 0: { status: 'done', miles: 6.1 } } },
+      [`${plan.id}|2026-12-16`]: { items: { 2: { status: 'done' } } }, // PM easy run, no numbers
+      [`${plan.id}|2026-12-14`]: { items: { 1: { status: 'done', miles: 4.3 } } },
+      [`${plan.id}|2026-12-18`]: { items: { 0: { status: 'done', miles: 6.1 } } },
     }
     expect(weekMiles(plan, plan.weeks[0], logs)).toEqual({ planned: 0, done: 10.4 })
   })

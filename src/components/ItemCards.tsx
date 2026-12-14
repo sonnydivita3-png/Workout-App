@@ -30,6 +30,7 @@ function StatusRow({ plan, date, index, item, log, extra }: Props & { extra?: Re
         <p className={`flex items-center gap-2 font-semibold ${typeColor(item.type)} ${skipped ? 'line-through' : ''}`}>
           <span aria-hidden className={`h-2 w-2 shrink-0 rounded-full ${typeDot(item.type)}`} />
           {itemLabel(item)}
+          {item.optional && <span className="shrink-0 rounded-full bg-neutral-100 px-2 py-0.5 text-[11px] font-medium text-neutral-600">Optional</span>}
         </p>
         {item.fuel && <p className="text-sm text-neutral-500">Fuel {item.fuel}</p>}
         {extra}

@@ -107,7 +107,7 @@ export function TodayView({ date, setDate, today }: { date: string; setDate: (d:
               className="w-full rounded-2xl bg-surface px-4 py-3 text-base outline-none ring-1 ring-neutral-200/60 placeholder:text-neutral-400" />
           </section>
           {day.items.length > 0 && (
-            <button onClick={() => { finishDay(plan.id, date, day.items.length); window.scrollTo({ top: 0, behavior: 'smooth' }) }}
+            <button onClick={() => { finishDay(plan.id, date, day.items.length, 'done', (i) => !!day.items[i].optional); window.scrollTo({ top: 0, behavior: 'smooth' }) }}
               className="w-full min-h-12 rounded-2xl bg-accent px-4 py-3 text-base font-semibold text-on-accent">
               Workout done
             </button>
