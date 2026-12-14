@@ -1,23 +1,32 @@
 import { useState } from 'react'
 import { shortDate } from '../lib/dates'
 import { notesOn, phaseOf, routinesOf, workoutOn } from '../lib/plan'
-import { usePlan } from '../lib/store'
+import { useActiveBlueprint, usePlan } from '../lib/store'
 import { card, sectionTitle } from './ui'
 
 /** The plan's reference pages: strength workouts by phase, the routine, the effort guide and the notes for now. */
-export function PlanView({ today }: { today: string }) {
+export function PlanView({ today, onSwitchPlan }: { today: string; onSwitchPlan?: () => void }) {
   const plan = usePlan()
+  const blueprint = useActiveBlueprint()
   const date = today < plan.start ? plan.start : today > plan.end ? plan.end : today
   const phase = phaseOf(plan, date)
   const notes = notesOn(plan, date)
   return (
     <div className="space-y-4">
-      <header>
-        <h1 className="text-2xl">Plan</h1>
-        {phase && <p className="text-sm text-neutral-500">Now: {phase.name}{phase.summary ? `. ${phase.summary}` : ''}</p>}
+      <header className="flex items-start justify-between gap-3">
+        <div className="min-w-0">
+          <h1 className="text-2xl">Plan</h1>
+          <p className="num text-sm font-medium text-neutral-600">{plan.name} · v{blueprint.version}</p>
+          {phase && <p className="text-sm text-neutral-500">Now: {phase.name}{phase.summary ? `. ${phase.summary}` : ''}</p>}
+        </div>
+        {onSwitchPlan && (
+          <button onClick={onSwitchPlan} className="hit shrink-0 rounded-full bg-neutral-100 px-3 py-1.5 text-xs font-medium text-neutral-700">
+            Switch plan
+          </button>
+        )}
       </header>
 
-      {Object.keys(plan.workouts).map((key) => <WorkoutTables key={key} id={key} date={date} />)}
+      {Object.keys(plan.workouts).map((key) => <WorkoutTables key={`${plan.id}-${key}`} id={key} date={date} />)}
 
       {routinesOf(plan).map((r) => (
         <section key={r.name} className={card}>
