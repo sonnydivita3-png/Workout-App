@@ -1,0 +1,3 @@
+{
+  "install": "npm ci --no-audit --no-fund && if CHROME=\"$(command -v google-chrome || command -v chromium || command -v chromium-browser)\"; then sed -i '/case \\$- in/,/esac/d' ~/.bashrc 2>/dev/null || true; LINE=\"[ -x \\\"$CHROME\\\" ] && export PW_CHROMIUM=\\\"\\${PW_CHROMIUM:-$CHROME}\\\"\"; grep -qxF \"$LINE\" ~/.bashrc || echo \"$LINE\" >> ~/.bashrc; else npx playwright install chromium; fi"
+}
