@@ -18,6 +18,8 @@ export interface PlanItem {
   workout?: string
   /** Optional work (a PM session): the day counts as done without it. */
   optional?: boolean
+  /** Extra coaching or structure detail shown under the title. */
+  note?: string
 }
 
 export interface PlanDay {
@@ -28,6 +30,8 @@ export interface PlanDay {
   items: PlanItem[]
   /** This day's meals, when they change day to day (replaces the target's and the plan's). */
   meals?: Meal[]
+  /** Indices into `routines` that apply on this specific day (overrides default daily/session matching). */
+  routines?: number[]
 }
 
 export interface Target {
@@ -56,6 +60,18 @@ export interface Exercise {
   prescription: string
   /** How many sets to log. */
   sets: number
+  /** Canonical exercise key linking history & PRs across plans (e.g. "trap_bar_deadlift"). */
+  exercise_key?: string
+  /** Optional superset grouping badge (e.g. "SS-1"). */
+  superset_group?: string | null
+  /** Target RIR string (e.g. "2", "1-2"). */
+  target_rir?: string
+  /** Rest between sets in seconds. */
+  rest_sec?: number
+  /** Deload work sets when the week is a deload week. */
+  deload_sets?: number
+  /** Optional coaching, station, rest, or progression note shown when logging sets. */
+  note?: string
 }
 
 export interface WorkoutVersion {
