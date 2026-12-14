@@ -10,7 +10,8 @@ export const STATE_LABEL: Record<DayState, string> = { done: 'done', partial: 'p
 /** A few characters for a calendar cell: "5 mi", "Str A", "Hike", "50K". */
 export function shortLabel(it: PlanItem, plan?: Plan): string {
   if (it.type === 'race') return it.miles ? `${it.miles} mi` : 'Race'
-  if (it.type === 'strength') return (it.workout && plan?.workouts[it.workout]?.short) || (it.workout ? `Str ${it.workout}` : 'Str')
+  if (it.workout) return plan?.workouts[it.workout]?.short || (it.type === 'strength' ? `Str ${it.workout}` : it.title.split(' ')[0])
+  if (it.type === 'strength') return 'Str'
   if (it.type === 'run') return it.miles != null ? `${it.miles} mi` : it.minutes != null ? `Run ${it.minutes}′` : it.title.split(' ')[0]
   if (it.type === 'bike') return it.minutes != null && !it.detail ? `Bike ${it.minutes}′` : 'Bike'
   if (it.type === 'hike') return it.title === 'Walk' ? 'Walk' : 'Hike'
