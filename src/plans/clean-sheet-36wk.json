@@ -3,10 +3,16 @@
  "version": 1,
  "id": "clean-sheet-36wk-2027",
  "name": "36-Week Clean-Sheet",
- "description": "36 weeks, Mon, Dec 21, 2026 to Sun, Aug 29, 2027, at Life Time Brookfield. Three blocks: engine & cut base, VO2max intensification, final shred & peak.",
- "start": "2026-12-21",
+ "description": "Launch week from Tue, Dec 15, 2026, then 36 weeks, Mon, Dec 21 to Sun, Aug 29, 2027, at Life Time Brookfield. Three blocks: engine & cut base, VO2max intensification, final shred & peak.",
+ "start": "2026-12-14",
  "end": "2027-08-29",
  "phases": [
+  {
+   "name": "Launch week",
+   "start": "2026-12-14",
+   "end": "2026-12-20",
+   "summary": "Starts Tue, Dec 15: upper-only push/pull after Monday’s heavy leg day, then spaced baseline tests Thu–Sat."
+  },
   {
    "name": "Block 1 · Engine & cut base",
    "start": "2026-12-21",
@@ -30,8 +36,7 @@
   {
    "number": 1,
    "start": "2026-12-21",
-   "goalLb": 220.0,
-   "test": true
+   "goalLb": 219.2
   },
   {
    "number": 2,
@@ -618,7 +623,7 @@
    "versions": [
     {
      "label": "Block 1",
-     "start": "2026-12-21",
+     "start": "2026-12-14",
      "end": "2027-03-14",
      "exercises": [
       {
@@ -841,7 +846,7 @@
    "versions": [
     {
      "label": "Block 1",
-     "start": "2026-12-21",
+     "start": "2026-12-14",
      "end": "2027-03-14",
      "exercises": [
       {
@@ -1064,7 +1069,7 @@
    "versions": [
     {
      "label": "Block 1",
-     "start": "2026-12-21",
+     "start": "2026-12-14",
      "end": "2027-03-14",
      "exercises": [
       {
@@ -1287,7 +1292,7 @@
    "versions": [
     {
      "label": "Block 1",
-     "start": "2026-12-21",
+     "start": "2026-12-14",
      "end": "2027-03-14",
      "exercises": [
       {
@@ -1426,7 +1431,7 @@
    "versions": [
     {
      "label": "Block 1",
-     "start": "2026-12-21",
+     "start": "2026-12-14",
      "end": "2027-03-14",
      "exercises": [
       {
@@ -1580,7 +1585,7 @@
    "versions": [
     {
      "label": "Block 1",
-     "start": "2026-12-21",
+     "start": "2026-12-14",
      "end": "2027-03-14",
      "exercises": [
       {
@@ -1735,7 +1740,7 @@
  "notes": [
   {
    "title": "When to change the plan",
-   "start": "2026-12-21",
+   "start": "2026-12-14",
    "end": "2027-08-29",
    "bullets": [
     "Cut pace: under 0.7 lb a week (14-day average) → cut 150 kcal on high days or add 2k steps. Over 1.6 lb a week → add 150–200 kcal of carbs.",
@@ -1754,21 +1759,22 @@
   },
   {
    "title": "Set up this week",
-   "start": "2026-12-21",
-   "end": "2026-12-27",
+   "start": "2026-12-14",
+   "end": "2026-12-20",
    "bullets": [
     "Book a 3D Schroth or SEAS PT evaluation (50° R-thoracic + flat back)",
-    "Schedule a baseline InBody scan at Life Time Brookfield (Sat, Dec 26)",
+    "Schedule a baseline InBody scan at Life Time Brookfield (Sat, Dec 19)",
     "HR strap or watch for intervals; log daily weight and lifts in Durata"
    ]
   },
   {
    "title": "This month",
-   "start": "2026-12-21",
+   "start": "2026-12-14",
    "end": "2027-01-03",
    "bullets": [
-    "Dec 21–27 (week 1, test): spaced baseline tests Mon, Tue, Wed, Fri and Sat. Lift at 2–3 RIR while finding loads.",
-    "Dec 28 (week 2): full Block 1 starts. Holiday weeks stay normal: shift a day if needed, don’t drop it."
+    "Tue, Dec 15 (start): upper-only push/pull + spine lab A + 20 min easy Zone 2 flush, to respect Mon, Dec 14’s heavy leg day.",
+    "Dec 16–19: 48 h leg recovery Wednesday, then spaced baseline tests Thu–Sat. Leg press 6RM is logged fresh on Mon, Dec 21.",
+    "Dec 21 (week 1): full Block 1 rhythm begins. Holiday weeks stay normal: shift a day if needed, don’t drop it."
    ]
   },
   {
@@ -1859,20 +1865,20 @@
    ]
   },
   {
-   "title": "Test week numbers · week 1",
-   "start": "2026-12-21",
-   "end": "2026-12-27",
+   "title": "Baseline test numbers · launch week",
+   "start": "2026-12-14",
+   "end": "2026-12-21",
    "bullets": [
     "Weight average: lb",
     "Waist: in",
     "Resting HR: bpm",
-    "Leg press 6RM: lb",
-    "Iso chest 8RM: lb",
-    "Hip thrust 6RM: lb",
-    "Iso row 8RM: lb",
-    "Max chin-ups",
-    "2k row: time",
-    "1.5 mi: time / VO2 estimate"
+    "Iso chest 8RM (Tue): lb",
+    "Hip thrust 6RM (Thu): lb",
+    "Iso row 8RM (Thu): lb",
+    "2k row (Thu): time",
+    "Max chin-ups (Fri)",
+    "1.5 mi / VO2 (Sat): time",
+    "Leg press 6RM (Mon, Dec 21): lb"
    ]
   },
   {
@@ -1930,67 +1936,41 @@
  ],
  "days": [
   {
-   "date": "2026-12-21",
+   "date": "2026-12-14",
+   "items": [],
+   "label": "Heavy leg day, done before the plan"
+  },
+  {
+   "date": "2026-12-15",
    "items": [
     {
      "type": "strength",
-     "title": "Strength A",
-     "workout": "A",
-     "detail": "Test: leg press 6RM, iso chest 8RM"
-    },
-    {
-     "type": "other",
-     "title": "Z2 finisher",
-     "minutes": 20,
-     "note": "Post-lift Zone 2, low impact: incline, bike or row."
-    }
-   ],
-   "target": "b1-hi"
-  },
-  {
-   "date": "2026-12-22",
-   "items": [
-    {
-     "type": "other",
-     "title": "RowErg 2,000 m test",
-     "detail": "time trial",
-     "note": "Log the time."
+     "title": "Upper push/pull (no legs)",
+     "detail": "Test: iso chest 8RM"
     },
     {
      "type": "mobility",
      "title": "Spine lab A",
      "minutes": 35,
      "workout": "LabA"
-    }
-   ],
-   "target": "b1-hi"
-  },
-  {
-   "date": "2026-12-23",
-   "items": [
-    {
-     "type": "strength",
-     "title": "Strength B",
-     "workout": "B",
-     "detail": "Test: hip thrust 6RM, iso row 8RM"
     },
     {
      "type": "other",
-     "title": "Z2 finisher",
+     "title": "Z2 flush",
      "minutes": 20,
-     "note": "Post-lift Zone 2, low impact: incline, bike or row."
+     "note": "Easy, to respect Monday’s heavy leg day."
     }
    ],
    "target": "b1-hi"
   },
   {
-   "date": "2026-12-24",
+   "date": "2026-12-16",
    "items": [
     {
      "type": "other",
      "title": "Z2 base",
-     "minutes": 40,
-     "note": "Incline, bike, row/bike or swim @ 65–75% HR."
+     "minutes": 45,
+     "note": "Low impact. 48 h leg recovery buffer."
     },
     {
      "type": "mobility",
@@ -2002,7 +1982,25 @@
    "target": "b1-lo"
   },
   {
-   "date": "2026-12-25",
+   "date": "2026-12-17",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B",
+     "detail": "Test: hip thrust 6RM, iso row 8RM"
+    },
+    {
+     "type": "other",
+     "title": "RowErg 2,000 m test",
+     "detail": "time trial",
+     "note": "Log the time."
+    }
+   ],
+   "target": "b1-hi"
+  },
+  {
+   "date": "2026-12-18",
    "items": [
     {
      "type": "strength",
@@ -2020,7 +2018,7 @@
    "target": "b1-hi"
   },
   {
-   "date": "2026-12-26",
+   "date": "2026-12-19",
    "items": [
     {
      "type": "run",
@@ -2034,6 +2032,159 @@
      "minutes": 30,
      "workout": "Flex",
      "detail": "+ InBody scan"
+    }
+   ],
+   "target": "b1-hi"
+  },
+  {
+   "date": "2026-12-20",
+   "items": [
+    {
+     "type": "hike",
+     "title": "Walk",
+     "detail": "easy, 40–60 min"
+    }
+   ],
+   "target": "b1-lo",
+   "label": "Mandatory full rest"
+  },
+  {
+   "date": "2026-12-21",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength A",
+     "workout": "A",
+     "detail": "Test: leg press 6RM"
+    },
+    {
+     "type": "other",
+     "title": "Z2 finisher",
+     "minutes": 30,
+     "note": "Post-lift Zone 2, low impact: incline, bike or row."
+    },
+    {
+     "type": "hike",
+     "title": "PM: walk 45–60 min",
+     "optional": true
+    }
+   ],
+   "target": "b1-hi"
+  },
+  {
+   "date": "2026-12-22",
+   "items": [
+    {
+     "type": "other",
+     "title": "Threshold",
+     "detail": "3 × 8 min",
+     "note": "RowErg, bike or incline @ 85–88% HR, 3 min easy between."
+    },
+    {
+     "type": "mobility",
+     "title": "Spine lab A",
+     "minutes": 35,
+     "workout": "LabA"
+    },
+    {
+     "type": "other",
+     "title": "PM: swim + sauna",
+     "optional": true,
+     "minutes": 35
+    }
+   ],
+   "target": "b1-hi"
+  },
+  {
+   "date": "2026-12-23",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength B",
+     "workout": "B"
+    },
+    {
+     "type": "other",
+     "title": "Z2 finisher",
+     "minutes": 30,
+     "note": "Post-lift Zone 2, low impact: incline, bike or row."
+    },
+    {
+     "type": "hike",
+     "title": "PM: walk + breathing",
+     "optional": true,
+     "minutes": 45
+    }
+   ],
+   "target": "b1-hi"
+  },
+  {
+   "date": "2026-12-24",
+   "items": [
+    {
+     "type": "other",
+     "title": "Z2 base",
+     "minutes": 60,
+     "note": "Incline, bike, row/bike or swim @ 65–75% HR."
+    },
+    {
+     "type": "mobility",
+     "title": "Spine lab B",
+     "minutes": 35,
+     "workout": "LabB"
+    },
+    {
+     "type": "other",
+     "title": "PM: spin + stretch",
+     "optional": true,
+     "minutes": 30
+    }
+   ],
+   "target": "b1-lo"
+  },
+  {
+   "date": "2026-12-25",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Strength C",
+     "workout": "C"
+    },
+    {
+     "type": "other",
+     "title": "Z2 finisher",
+     "minutes": 30,
+     "note": "Post-lift Zone 2, low impact: incline, bike or row."
+    },
+    {
+     "type": "hike",
+     "title": "PM: walk or sauna",
+     "optional": true,
+     "minutes": 45
+    }
+   ],
+   "target": "b1-hi"
+  },
+  {
+   "date": "2026-12-26",
+   "items": [
+    {
+     "type": "run",
+     "title": "Incline VO2",
+     "detail": "5 × 3 min",
+     "note": "4–8% grade @ 90–93% HR, 3 min walk between."
+    },
+    {
+     "type": "mobility",
+     "title": "Full flex",
+     "minutes": 30,
+     "workout": "Flex"
+    },
+    {
+     "type": "hike",
+     "title": "PM: easy walk",
+     "optional": true,
+     "minutes": 45
     }
    ],
    "target": "b1-hi"

@@ -18,7 +18,7 @@ const saved = async (page: Page) => JSON.parse((await page.evaluate(() => localS
 test('default 36-week program: <=2-tap set logging (weight/reps/RIR), check-in, and persistence', async ({ page }) => {
   const errors = await open(page)
   await expect(page.getByRole('heading', { name: 'Today' })).toBeVisible()
-  await expect(page.getByText('Week 1 of 36 · Test week')).toBeVisible()
+  await expect(page.getByText('Week 1 of 36')).toBeVisible()
   await expect(page.getByRole('region', { name: 'Food' }).getByText(/2,550 kcal · 205 g protein/)).toBeVisible()
 
   // The post-lift Zone 2 finisher.
@@ -64,21 +64,28 @@ test('default 36-week program: <=2-tap set logging (weight/reps/RIR), check-in, 
   expect(errors).toEqual([])
 })
 
-test('week structure: Tuesday spine lab, Saturday run test + full flex, Sunday mandatory rest, deload diet break & reverse diet', async ({ page }) => {
-  await open(page)
+test('launch week and week structure: upper-only start, spaced baseline tests, Sunday rest, deload diet break & reverse diet', async ({ page }) => {
+  await open(page, '2026-12-15T08:00:00')
 
-  // Tuesday: the 2,000 m row test and spine lab A.
-  await page.getByRole('navigation', { name: 'This week' }).getByRole('button', { name: /Tue, Dec 22/ }).click()
-  await expect(page.getByRole('region', { name: 'RowErg 2,000 m test' })).toBeVisible()
+  // Tue, Dec 15 (start): upper-only push/pull, spine lab A and a Zone 2 flush.
+  await expect(page.getByText('Launch week')).toBeVisible()
+  await expect(page.getByRole('region', { name: 'Upper push/pull (no legs)' })).toBeVisible()
   await expect(page.getByRole('region', { name: 'Spine lab A' }).getByText('0 of 6 exercises')).toBeVisible()
+  await expect(page.getByRole('region', { name: 'Z2 flush' })).toBeVisible()
+  await expect(page.getByRole('region', { name: /^PM:/ })).toHaveCount(0)
+
+  // Thursday: Strength B with the hip thrust and row tests, and the 2,000 m row test.
+  await page.getByRole('navigation', { name: 'This week' }).getByRole('button', { name: /Thu, Dec 17/ }).click()
+  await expect(page.getByRole('region', { name: 'RowErg 2,000 m test' })).toBeVisible()
+  await expect(page.getByText(/Test: hip thrust 6RM, iso row 8RM/)).toBeVisible()
 
   // Saturday: 1.5-mile run test + full flex with the InBody scan.
-  await page.getByRole('navigation', { name: 'This week' }).getByRole('button', { name: /Sat, Dec 26/ }).click()
+  await page.getByRole('navigation', { name: 'This week' }).getByRole('button', { name: /Sat, Dec 19/ }).click()
   await expect(page.getByRole('region', { name: '1.5-mile run test' })).toBeVisible()
   await expect(page.getByRole('region', { name: 'Full flex' })).toBeVisible()
 
   // Sunday: mandatory full rest, low day.
-  await page.getByRole('navigation', { name: 'This week' }).getByRole('button', { name: /Sun, Dec 27/ }).click()
+  await page.getByRole('navigation', { name: 'This week' }).getByRole('button', { name: /Sun, Dec 20/ }).click()
   await expect(page.getByText('Mandatory full rest')).toBeVisible()
   await expect(page.getByRole('region', { name: 'Food' }).getByText(/2,200 kcal/)).toBeVisible()
 
@@ -158,7 +165,7 @@ test('weight & benchmarks: weigh-ins against weekly goal + Cooper 12-min auto VO
   await tab(page, 'Weight').click()
   await page.getByLabel('Weight in lb').fill('221.4')
   await page.getByRole('button', { name: 'Save' }).click()
-  await expect(page.getByText('Week 1: average 221.4 lb · goal 220 lb (1.4 lb over)')).toBeVisible()
+  await expect(page.getByText('Week 1: average 221.4 lb · goal 219.2 lb (2.2 lb over)')).toBeVisible()
 
   // Log a Cooper 12-min run benchmark and verify estimated VO2max renders.
   const bm = page.getByRole('region', { name: 'Benchmark logs' })
@@ -197,7 +204,7 @@ test('cross-program history: import a new plan, switch back, and keep PRs intact
   await page.getByRole('button', { name: 'Settings' }).click()
   await sheet.getByRole('radio', { name: /36-Week Clean-Sheet/ }).click()
   await sheet.getByRole('button', { name: 'Close' }).click()
-  await expect(page.getByText('Week 1 of 36 · Test week')).toBeVisible()
+  await expect(page.getByText('Week 1 of 36')).toBeVisible()
   await expect(page.getByRole('region', { name: 'Strength A' }).getByText('PR e1RM 291.7 lb')).toBeVisible()
   expect(errors).toEqual([])
 })
@@ -283,8 +290,8 @@ test('export coaching snapshot and full v2 backup / restore cleanly across Setti
 
 test('before the plan starts, Today says when it does', async ({ page }) => {
   await open(page, '2026-12-12T08:00:00')
-  await expect(page.getByText('36-Week Clean-Sheet starts Mon, Dec 21')).toBeVisible()
-  await expect(page.getByText('In 9 days. Week 1 is on the Calendar tab.')).toBeVisible()
+  await expect(page.getByText('36-Week Clean-Sheet starts Mon, Dec 14')).toBeVisible()
+  await expect(page.getByText('In 2 days. Week 1 is on the Calendar tab.')).toBeVisible()
 })
 
 test('progression & auto-regulation: Ready to Progress badge, Progress Snapshot, and 1-tap Apply Modified Volume (-1/3 sets)', async ({ page }) => {

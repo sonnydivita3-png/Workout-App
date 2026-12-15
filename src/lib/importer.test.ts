@@ -128,7 +128,7 @@ describe('JSON Program Importer & seed loader', () => {
   it('seeds only the 36-week Clean-Sheet program, active; the retired programs are gone', () => {
     const programs = seededPrograms()
     expect(Object.keys(programs)).toEqual([DEFAULT_PROGRAM_ID])
-    expect(programs[DEFAULT_PROGRAM_ID]).toMatchObject({ status: 'active', name: '36-Week Clean-Sheet', start_date: '2026-12-21', end_date: '2027-08-29' })
+    expect(programs[DEFAULT_PROGRAM_ID]).toMatchObject({ status: 'active', name: '36-Week Clean-Sheet', start_date: '2026-12-14', end_date: '2027-08-29' })
     expect(RETIRED_PROGRAM_IDS).toEqual([FIXTURE_48WK_ID, FIXTURE_RECOMP_ID])
   })
 })

@@ -178,6 +178,8 @@ export interface ProgramBlueprint {
   status: ProgramStatus
   imported_at: string
   source_kind: 'normalized-v1' | 'durata-plan-v1'
+  /** For the bundled program: a fingerprint of its plan file, so an updated file replaces the saved copy. */
+  seed_rev?: string
   name: string
   description?: string
   goal?: string

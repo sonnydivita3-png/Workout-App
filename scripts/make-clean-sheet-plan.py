@@ -1,6 +1,6 @@
 """
-Writes src/plans/clean-sheet-36wk.json from the printed 36-Week Clean-Sheet calendar (Mon, Dec 21, 2026 to
-Sun, Aug 29, 2027), transcribed below week by week.
+Writes src/plans/clean-sheet-36wk.json from the printed 36-Week Clean-Sheet calendar (launch week Tue, Dec 15, 2026,
+then weeks 1–36 from Mon, Dec 21 to Sun, Aug 29, 2027), transcribed below week by week.
 Run: python3 -I scripts/make-clean-sheet-plan.py src/plans/clean-sheet-36wk.json
 """
 import json, datetime as dt, sys
@@ -13,7 +13,7 @@ B2_FROM, B3_FROM = D('2027-03-15'), D('2027-06-07')
 # ---- weeks: (number, kind, goal lb) ----
 # kind: '' normal, 'T' test, 'D' deload (+ diet break), 'R' reverse diet.
 W = [
- (1, 'T', 220.0), (2, '', 218.7), (3, '', 217.3), (4, '', 216.0), (5, '', 214.6), (6, 'D', 214.6),
+ (1, '', 219.2), (2, '', 218.7), (3, '', 217.3), (4, '', 216.0), (5, '', 214.6), (6, 'D', 214.6),
  (7, '', 213.3), (8, '', 211.9), (9, '', 210.6), (10, '', 209.2), (11, 'D', 209.2), (12, 'T', 207.9),
  (13, '', 206.7), (14, '', 205.5), (15, '', 204.3), (16, '', 203.1), (17, '', 201.9), (18, 'D', 201.9),
  (19, '', 200.7), (20, '', 199.5), (21, '', 198.3), (22, '', 197.1), (23, 'D', 197.1), (24, 'T', 195.9),
@@ -102,11 +102,26 @@ Z2_MIN = {1: 30, 2: 35, 3: 30}
 
 days = []
 def add(date, items, target, label=None):
-    d = dict(date=iso(date), items=items, target=target)
+    d = dict(date=iso(date), items=items)
+    if target: d['target'] = target
     if label: d['label'] = label
     days.append(d)
 
 REST = 'Mandatory full rest'
+# Launch week: Mon, Dec 14's heavy leg day was done before the plan; spaced baseline tests Tue to Sat, no PM sessions.
+LAUNCH = D('2026-12-14')
+add(LAUNCH, [], None, 'Heavy leg day, done before the plan')
+for i, (items, tgt) in enumerate([
+    ([dict(type='strength', title='Upper push/pull (no legs)', detail='Test: iso chest 8RM'), lab('LabA', 'Spine lab A'),
+      z2('Z2 flush', 20, 'Easy, to respect Monday’s heavy leg day.')], 'b1-hi'),
+    ([z2('Z2 base', 45, 'Low impact. 48 h leg recovery buffer.'), lab('LabB', 'Spine lab B')], 'b1-lo'),
+    ([lift('B', 'Strength B', 'Test: hip thrust 6RM, iso row 8RM'), cond('other', 'RowErg 2,000 m test', 'time trial', 'Log the time.')], 'b1-hi'),
+    ([lift('C', 'Strength C', 'Test: max chin-ups'), finisher(20)], 'b1-hi'),
+    ([cond('run', '1.5-mile run test', 'time trial', 'Log the time and VO2 estimate.'), flex('+ InBody scan')], 'b1-hi'),
+    ([walk()], 'b1-lo'),
+], start=1):
+    add(LAUNCH + dt.timedelta(days=i), items, tgt, REST if i == 6 else None)
+
 for n, kind, goal in W:
     mon = wk_start(n)
     b = block(mon)
@@ -144,13 +159,14 @@ for n, kind, goal in W:
             [sat_cond(n, b), flex()],
             [walk()],
         ]
+        if n == 1: week[0][0]['detail'] = 'Test: leg press 6RM'  # logged fresh after the launch week
         week = [items + ([PMS[i]] if PMS[i] else []) for i, items in enumerate(week)]
         labels = [None] * 6 + [REST]
     for i, items in enumerate(week):
         add(mon + dt.timedelta(days=i), items, lo if i in (3, 6) else hi, labels[i])
 
 # ---- workouts (from the backs), one version per block ----
-BL = [('Block 1', '2026-12-21', '2027-03-14', '2'), ('Block 2', '2027-03-15', '2027-06-06', '1-2'), ('Block 3', '2027-06-07', '2027-08-29', '1-2')]
+BL = [('Block 1', '2026-12-14', '2027-03-14', '2'), ('Block 2', '2027-03-15', '2027-06-06', '1-2'), ('Block 3', '2027-06-07', '2027-08-29', '1-2')]
 WU = '2 WU + '
 def ex(key, name, rx, ss=None, rir=None):
     first = rx.removeprefix(WU).split(' ')[0]
@@ -252,6 +268,8 @@ for n, kind, goal in W:
     weeks.append(w)
 
 phases = [
+ dict(name='Launch week', start='2026-12-14', end='2026-12-20',
+      summary='Starts Tue, Dec 15: upper-only push/pull after Monday’s heavy leg day, then spaced baseline tests Thu–Sat.'),
  dict(name='Block 1 · Engine & cut base', start='2026-12-21', end='2027-03-14',
       summary='Baseline tests, iso-lateral full-body lifting (8–12 reps, 2 RIR), threshold and incline VO2. Steady ~1.3 lb a week.'),
  dict(name='Block 2 · VO2max intensification', start='2027-03-15', end='2027-06-06',
@@ -277,14 +295,15 @@ TESTS = ['Weight average: lb', 'Waist: in', 'Resting HR: bpm', 'Leg press 6RM: l
 
 def month(start, end, bullets): return dict(title='This month', start=start, end=end, bullets=bullets)
 notes = [
- dict(title='When to change the plan', start='2026-12-21', end='2027-08-29', bullets=CHANGE),
+ dict(title='When to change the plan', start='2026-12-14', end='2027-08-29', bullets=CHANGE),
  dict(title='Every day', bullets=['AM (90–120 min): 15–20 min spine primer, the main work, then Zone 2 or the spine lab.',
    'PM (45–60 min): optional fat-loss or recovery session.', 'Sunday: mandatory full rest; an easy walk is fine.']),
- dict(title='Set up this week', start='2026-12-21', end='2026-12-27', bullets=[
-   'Book a 3D Schroth or SEAS PT evaluation (50° R-thoracic + flat back)', 'Schedule a baseline InBody scan at Life Time Brookfield (Sat, Dec 26)',
+ dict(title='Set up this week', start='2026-12-14', end='2026-12-20', bullets=[
+   'Book a 3D Schroth or SEAS PT evaluation (50° R-thoracic + flat back)', 'Schedule a baseline InBody scan at Life Time Brookfield (Sat, Dec 19)',
    'HR strap or watch for intervals; log daily weight and lifts in Durata']),
- month('2026-12-21', '2027-01-03', ['Dec 21–27 (week 1, test): spaced baseline tests Mon, Tue, Wed, Fri and Sat. Lift at 2–3 RIR while finding loads.',
-   'Dec 28 (week 2): full Block 1 starts. Holiday weeks stay normal: shift a day if needed, don’t drop it.']),
+ month('2026-12-14', '2027-01-03', ['Tue, Dec 15 (start): upper-only push/pull + spine lab A + 20 min easy Zone 2 flush, to respect Mon, Dec 14’s heavy leg day.',
+   'Dec 16–19: 48 h leg recovery Wednesday, then spaced baseline tests Thu–Sat. Leg press 6RM is logged fresh on Mon, Dec 21.',
+   'Dec 21 (week 1): full Block 1 rhythm begins. Holiday weeks stay normal: shift a day if needed, don’t drop it.']),
  month('2027-01-04', '2027-01-31', ['Weeks 2–5: build consistency on 3 × 8 min threshold and 5 × 3 min incline VO2. Add weight when all sets hit the top of the range at 2 RIR.',
    'Jan 25–31 (week 6): true deload + maintenance diet break. Expect the scale to hold flat around 214.6 lb.']),
  month('2027-02-01', '2027-02-28', ['Feb 1: threshold expands to 3 × 10 min; Saturday VO2 to 4 × 4 min.',
@@ -304,6 +323,9 @@ notes = [
    'Then a recovery bowl, an afternoon anchor meal and a big dinner.', 'Creatine 5 g, vitamin D3, omega-3 and electrolytes daily.',
    'PM sessions: +200 kcal of carbs, only if the PM session burns more than 350 kcal.']),
 ]
+notes.append(dict(title='Baseline test numbers · launch week', start='2026-12-14', end='2026-12-21', bullets=[
+    'Weight average: lb', 'Waist: in', 'Resting HR: bpm', 'Iso chest 8RM (Tue): lb', 'Hip thrust 6RM (Thu): lb', 'Iso row 8RM (Thu): lb',
+    '2k row (Thu): time', 'Max chin-ups (Fri)', '1.5 mi / VO2 (Sat): time', 'Leg press 6RM (Mon, Dec 21): lb']))
 for n, kind, _ in W:
     if kind == 'T':
         s = wk_start(n)
@@ -318,8 +340,8 @@ for k, t in T.items(): t['meals'] = MEALS_HI if k.endswith('-hi') else MEALS_LO
 
 plan = {
  'format': 'durata-plan', 'version': 1, 'id': 'clean-sheet-36wk-2027', 'name': '36-Week Clean-Sheet',
- 'description': '36 weeks, Mon, Dec 21, 2026 to Sun, Aug 29, 2027, at Life Time Brookfield. Three blocks: engine & cut base, VO2max intensification, final shred & peak.',
- 'start': '2026-12-21', 'end': '2027-08-29',
+ 'description': 'Launch week from Tue, Dec 15, 2026, then 36 weeks, Mon, Dec 21 to Sun, Aug 29, 2027, at Life Time Brookfield. Three blocks: engine & cut base, VO2max intensification, final shred & peak.',
+ 'start': '2026-12-14', 'end': '2027-08-29',
  'phases': phases, 'weeks': weeks, 'targets': T, 'workouts': workouts,
  'effort': effort, 'notes': notes, 'days': days,
 }

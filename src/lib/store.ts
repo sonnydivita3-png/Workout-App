@@ -56,12 +56,37 @@ function seedInitialData(): {
 } {
   const seed = importProgramJson(cleanSheetRaw, { status: 'active' })
   if ('errors' in seed) throw new Error(`Bundled program is invalid: ${seed.errors.join('; ')}`)
+  const blueprint: ProgramBlueprint = { ...seed.blueprint, seed_rev: fingerprint(JSON.stringify(cleanSheetRaw)) }
   return {
     exercises: seed.exercises,
-    programs: { [seed.blueprint.id]: seed.blueprint },
+    programs: { [blueprint.id]: blueprint },
     activeProgramId: seed.blueprint.id,
     defaultPlan: seed.plan,
   }
+}
+
+/** A short, stable fingerprint of a string (FNV-1a, 32-bit). */
+export function fingerprint(text: string): string {
+  let h = 0x811c9dc5
+  for (let i = 0; i < text.length; i++) {
+    h ^= text.charCodeAt(i)
+    h = Math.imul(h, 0x01000193)
+  }
+  return (h >>> 0).toString(16)
+}
+
+/**
+ * Saved programs with the bundled program's latest plan: a saved copy from an older plan file is replaced, keeping its
+ * status, adaptations (swaps, day shifts, volume changes) and bumping its version. Logs never live here, so none change.
+ */
+export function withLatestSeed(programs: Record<string, ProgramBlueprint>): Record<string, ProgramBlueprint> {
+  let out = programs
+  for (const [id, seed] of Object.entries(SEED.programs)) {
+    const saved = programs[id]
+    if (!saved || saved.seed_rev === seed.seed_rev) continue
+    out = { ...out, [id]: { ...seed, status: saved.status, adaptations: saved.adaptations, version: saved.version + 1 } }
+  }
+  return out
 }
 
 /** Drop retired bundled programs; the rest keep their status, except that only `activeId` is active. */
@@ -779,7 +804,7 @@ export const useStore = create<State>()(
           if (!restored[id]) restored[id] = { ...bp, status: 'archived' }
         }
         const activeProgramId = restored[data.activeProgramId] && !RETIRED_PROGRAM_IDS.includes(data.activeProgramId) ? data.activeProgramId : SEED.activeProgramId
-        const programs = withoutRetired(restored, activeProgramId)
+        const programs = withLatestSeed(withoutRetired(restored, activeProgramId))
         set({
           exercises: { ...SEED.exercises, ...data.exercises },
           programs,
@@ -811,6 +836,11 @@ export const useStore = create<State>()(
       version: 5,
       migrate: (saved, from) => migrateSaved((saved ?? {}) as Record<string, unknown>, from) as State,
       storage: createJSONStorage(() => localStorage),
+      // On every load, an updated bundled plan file replaces the saved copy of it.
+      merge: (persisted, current) => {
+        const merged = { ...current, ...(persisted as Partial<State>) }
+        return { ...merged, programs: withLatestSeed(merged.programs) }
+      },
       partialize: (s) => ({
         exercises: s.exercises,
         programs: s.programs,
