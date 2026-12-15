@@ -2,11 +2,13 @@ import { beforeEach, describe, expect, it } from 'vitest'
 import { makeBackupV2, readBackup } from './backup'
 import { normalizeExerciseKey } from './exercises'
 import { estimate1RM, estimateCooperVo2max, getExerciseHistory, getExercisePR, getLastSetsBefore } from './history'
-import { DEFAULT_PROGRAM_ID, RECOMP_PROGRAM_ID, migrateSaved, useStore } from './store'
+import { FIXTURE_48WK_ID as DEFAULT_PROGRAM_ID, FIXTURE_RECOMP_ID as RECOMP_PROGRAM_ID, fixture48wk, fixtureRecomp, legacyRecomp } from './fixtures/programs'
+import { migrateSaved, useStore } from './store'
 
 describe('canonical exercise_key history, PRs, e1RM, and cross-program persistence', () => {
   beforeEach(() => {
     useStore.setState({
+      programs: { [DEFAULT_PROGRAM_ID]: fixture48wk(), [RECOMP_PROGRAM_ID]: fixtureRecomp() },
       activeProgramId: DEFAULT_PROGRAM_ID,
       workout_logs: {},
       set_logs: [],
@@ -104,8 +106,9 @@ describe('canonical exercise_key history, PRs, e1RM, and cross-program persisten
   })
 
   it('migrates legacy v3 durata-v2 state into the 4-layer v4 store without losing any logs or weights', () => {
+    // A v3 save following the Recomp plan as an imported plan file (its logs resolve against that plan).
     const v3 = {
-      plan: null,
+      plan: legacyRecomp,
       weights: { '2026-12-14': 220.4 },
       logs: {
         [`${RECOMP_PROGRAM_ID}|2026-12-14`]: {
@@ -165,5 +168,31 @@ describe('canonical exercise_key history, PRs, e1RM, and cross-program persisten
     expect(parsed.backup.set_logs).toHaveLength(1)
     expect(parsed.backup.daily_checkins['2026-12-14']).toMatchObject({ weight_lb: 219.8, back_pain: 1, shoulder_pain: 2, optional_pm_completed: true })
     expect(parsed.backup.benchmark_logs[0]).toMatchObject({ type: 'cooper_12min', value: 1.55 })
+  })
+})
+
+describe('v4 -> v5: the 36-week Clean-Sheet program replaces the retired bundled programs', () => {
+  it('drops the retired programs, activates the new one, and keeps every log, set and weigh-in', () => {
+    const custom = { ...fixtureRecomp(), id: 'my-imported-plan', status: 'archived' as const }
+    const v4 = {
+      programs: { [DEFAULT_PROGRAM_ID]: fixture48wk(), [RECOMP_PROGRAM_ID]: fixtureRecomp(), 'my-imported-plan': custom },
+      activeProgramId: DEFAULT_PROGRAM_ID,
+      workout_logs: { '2026-12-14': { id: '2026-12-14', date: '2026-12-14', program_id: DEFAULT_PROGRAM_ID, status: 'completed', completed_routines: {}, items: {}, ad_hoc_swaps: {}, updated_at: '' } },
+      set_logs: [{ id: 'x', workout_log_id: '2026-12-14', date: '2026-12-14', exercise_key: 'trap_bar_deadlift', exercise_name: 'Trap-bar deadlift', set_number: 1, weight_lb: 245, reps: 5, completed: true, logged_at: '' }],
+      daily_checkins: { '2026-12-14': { date: '2026-12-14', weight_lb: 219.8, updated_at: '' } },
+      benchmark_logs: [],
+      theme: 'dark',
+    }
+    const m = migrateSaved(v4, 4)
+    expect(Object.keys(m.programs!).sort()).toEqual(['clean-sheet-36wk-2027', 'my-imported-plan'])
+    expect(m.activeProgramId).toBe('clean-sheet-36wk-2027')
+    expect(m.programs!['clean-sheet-36wk-2027'].status).toBe('active')
+    expect(m.programs!['my-imported-plan'].status).toBe('archived')
+    expect(m.workout_logs).toEqual(v4.workout_logs)
+    expect(m.set_logs).toEqual(v4.set_logs)
+    expect(m.weights).toEqual({ '2026-12-14': 219.8 })
+    // Once on v5, a program the owner picks stays picked.
+    const again = migrateSaved({ ...v4, programs: m.programs, activeProgramId: 'my-imported-plan' }, 5)
+    expect(again.activeProgramId).toBe('my-imported-plan')
   })
 })

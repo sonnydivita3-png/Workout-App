@@ -13,9 +13,10 @@ import {
   parseTargetRir,
 } from './progression'
 import type { BenchmarkLog, DailyCheckin, SetLogEntry, WorkoutLog } from './schema'
-import { DEFAULT_PROGRAM_ID, seededPrograms, useStore } from './store'
+import { FIXTURE_48WK_ID as DEFAULT_PROGRAM_ID, fixture48wk } from './fixtures/programs'
+import { useStore } from './store'
 
-const blueprint = seededPrograms()[DEFAULT_PROGRAM_ID]
+const blueprint = fixture48wk()
 const plan = blueprintToPlan(blueprint)
 
 function mkSet(
@@ -198,7 +199,7 @@ describe('body composition & VO2max / cardio trends', () => {
 
 describe('auto-regulation alerts & 1-tap modified volume (-1/3 sets)', () => {
   beforeEach(() => {
-    const fresh = seededPrograms()
+    const fresh = { [DEFAULT_PROGRAM_ID]: fixture48wk() }
     useStore.setState({
       programs: {
         [DEFAULT_PROGRAM_ID]: { ...fresh[DEFAULT_PROGRAM_ID], adaptations: { exercise_swaps: [], day_shifts: [], volume_modifiers: [] } },

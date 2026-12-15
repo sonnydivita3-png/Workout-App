@@ -53,7 +53,7 @@ const RULE_LABELS: Record<string, string> = {
   scoliosis_monitoring: 'Scoliosis monitoring',
 }
 
-/** Detect normalized v1.1 program JSON (`data/durata-cut-vo2max-spine-48wk.json` format). */
+/** Detect normalized v1.1 program JSON (e.g. `src/lib/fixtures/normalized-48wk.json`). */
 export function isNormalizedProgramFile(raw: unknown): raw is NormalizedProgramFile {
   return isObj(raw) && typeof raw.schema_version === 'string' && isObj(raw.program)
 }

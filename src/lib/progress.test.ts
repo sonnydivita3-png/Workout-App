@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import raw from '../plans/recomp-vo2max.json'
+import raw from './fixtures/legacy-recomp.json'
 import { makeBackup, readBackup } from './backup'
 import { checkPlan, dayOf, type Plan } from './plan'
 import { migrateSaved, type DayLog } from './store'
