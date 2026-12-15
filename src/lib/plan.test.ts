@@ -148,8 +148,10 @@ describe('the 36-Week Clean-Sheet plan file', () => {
 
   it('gives each lifting and lab day its block’s doses', () => {
     const rx = (k: string, d: string, i: number) => workoutOn(plan, k, d)!.version.exercises[i]
-    expect(rx('A', '2026-12-21', 0)).toMatchObject({ name: 'Pendulum squat or 45° leg press', prescription: '2 WU + 3 × 8–10', sets: 3, deload_sets: 2 })
-    expect(rx('A', '2027-03-15', 0)).toMatchObject({ prescription: '2 WU + 4 × 6–8', sets: 4 })
+    expect(rx('A', '2026-12-21', 0)).toMatchObject({ name: 'Pendulum squat or 45° leg press', prescription: '2 WU + 4 × 8–10', sets: 4, deload_sets: 2 })
+    expect(rx('A', '2027-03-15', 0)).toMatchObject({ prescription: '2 WU + 5 × 6–8', sets: 5 })
+    // One extra set on the squat and lunge in Blocks 1–2 for strength; Block 3 as printed.
+    expect(['2026-12-25', '2027-03-19', '2027-06-11'].map((d) => rx('C', d, 0).prescription)).toEqual(['2 WU + 4 × 8–10 ea', '2 WU + 5 × 8–10 ea', '2 WU + 4 × 6–8 ea'])
     // No reps-in-reserve targets anywhere in the plan.
     expect(JSON.stringify(plan)).not.toMatch(/RIR|target_rir|in reserve/i)
     expect(rx('A', '2027-06-07', 0)).toMatchObject({ prescription: '2 WU + 4 × 4–6', sets: 4 })

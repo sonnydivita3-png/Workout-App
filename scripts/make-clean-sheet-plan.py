@@ -189,7 +189,7 @@ def table(rows):
     return out
 
 A = [
- ('pendulum_squat', 'Pendulum squat or 45° leg press', None, ['3 × 8–10', '4 × 6–8', '4 × 4–6']),
+ ('pendulum_squat', 'Pendulum squat or 45° leg press', None, ['4 × 8–10', '5 × 6–8', '4 × 4–6']),  # +1 set in Blocks 1–2 (printed 3, 4): more quad volume for strength
  ('iso_lateral_chest_press', 'Iso-lateral chest press', None, ['3 × 8–10', '4 × 6–8', '4 × 5–7']),
  ('one_arm_lat_pulldown', '1-arm kneeling lat pulldown', 'SS-1', ['3 × 10–12 ea', '3 × 8–10', '3 × 8–10']),
  ('straight_arm_rope_pulldown', 'Straight-arm rope pulldown', 'SS-1', ['3 × 12–15', '3 × 10–12', '3 × 10–12']),
@@ -209,7 +209,7 @@ B = [
  ('kneeling_rope_cable_crunch', 'Kneeling rope cable crunch', 'SS-3', ['3 × 12–15', '3 × 12–15', '3 × 10–12']),
 ]
 C = [
- ('front_foot_elevated_reverse_lunge', 'Front-foot elevated DB reverse lunge', None, ['3 × 8–10 ea', '4 × 8–10 ea', '4 × 6–8 ea']),
+ ('front_foot_elevated_reverse_lunge', 'Front-foot elevated DB reverse lunge', None, ['4 × 8–10 ea', '5 × 8–10 ea', '4 × 6–8 ea']),  # +1 set in Blocks 1–2 (printed 3, 4)
  ('neutral_grip_chin_up', 'Neutral-grip chin-up', None, ['3 × 6–8', '4 × 6–8', '4 × 5–7']),
  ('one_arm_split_stance_cable_press', '1-arm split-stance cable press', 'SS-1', ['3 × 10–12 ea', '3 × 8–10', '3 × 8–10']),
  ('one_arm_cable_rear_delt_fly', '1-arm cable rear-delt fly', 'SS-1', ['3 × 12–15 ea', '3 × 12–15', '4 × 12–15']),

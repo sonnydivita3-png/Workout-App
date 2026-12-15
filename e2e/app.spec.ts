@@ -311,14 +311,14 @@ test('progression & auto-regulation: Ready to Progress badge, Progress Snapshot,
   await ci.getByLabel('Check-in weight').fill('219.2')
   await ci.getByLabel('Back pain score').fill('3')
 
-  // Seed baseline pain=0 on Dec 21, elevated back_pain=3 on Dec 22, and 3 × 10 on the Dec 21 first lift (top of 8–10).
+  // Seed baseline pain=0 on Dec 21, elevated back_pain=3 on Dec 22, and 4 × 10 on the Dec 21 first lift (top of 8–10).
   await page.evaluate(() => {
     const raw = JSON.parse(localStorage.getItem('durata-v2')!)
     raw.state.daily_checkins['2026-12-21'] = { date: '2026-12-21', weight_lb: 220, back_pain: 0, updated_at: '2026-12-21T07:00:00Z' }
     raw.state.daily_checkins['2026-12-22'] = { date: '2026-12-22', weight_lb: 219.5, back_pain: 3, updated_at: '2026-12-22T07:00:00Z' }
     raw.state.weights['2026-12-21'] = 220
     raw.state.weights['2026-12-22'] = 219.5
-    raw.state.set_logs = [1, 2, 3].map((n) => ({
+    raw.state.set_logs = [1, 2, 3, 4].map((n) => ({
       id: `2026-12-21|pendulum_squat|${n}`,
       workout_log_id: '2026-12-21',
       date: '2026-12-21',
