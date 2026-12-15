@@ -3,7 +3,7 @@ import { makeBackupV2, readBackup } from './backup'
 import { normalizeExerciseKey } from './exercises'
 import { estimate1RM, estimateCooperVo2max, getExerciseHistory, getExercisePR, getLastSetsBefore } from './history'
 import { FIXTURE_48WK_ID as DEFAULT_PROGRAM_ID, FIXTURE_RECOMP_ID as RECOMP_PROGRAM_ID, fixture48wk, fixtureRecomp, legacyRecomp } from './fixtures/programs'
-import { migrateSaved, useStore } from './store'
+import { migrateSaved, seededPrograms, useStore, withLatestSeed } from './store'
 
 describe('canonical exercise_key history, PRs, e1RM, and cross-program persistence', () => {
   beforeEach(() => {
@@ -194,5 +194,19 @@ describe('v4 -> v5: the 36-week Clean-Sheet program replaces the retired bundled
     // Once on v5, a program the owner picks stays picked.
     const again = migrateSaved({ ...v4, programs: m.programs, activeProgramId: 'my-imported-plan' }, 5)
     expect(again.activeProgramId).toBe('my-imported-plan')
+  })
+})
+
+describe('an updated bundled plan file replaces the saved copy', () => {
+  it('swaps in the new plan, keeping status, adaptations and logs, and leaves an unchanged copy alone', () => {
+    const seed = seededPrograms()['clean-sheet-36wk-2027']
+    const swaps = [{ id: 's1', scope: 'future' as const, from_date: '2027-01-04', from_exercise_key: 'pendulum_squat', to_exercise_key: 'hack_squat', to_exercise_name: 'Hack squat', created_at: '' }]
+    const old = { ...seed, seed_rev: 'older', version: 1, status: 'active' as const, adaptations: { exercise_swaps: swaps, day_shifts: [] }, start_date: '2026-12-21' }
+    const out = withLatestSeed({ 'clean-sheet-36wk-2027': old, other: fixtureRecomp() })
+    expect(out['clean-sheet-36wk-2027']).toMatchObject({ seed_rev: seed.seed_rev, start_date: '2026-12-14', version: 2, status: 'active' })
+    expect(out['clean-sheet-36wk-2027'].adaptations.exercise_swaps).toEqual(swaps)
+    expect(out.other.id).toBe(RECOMP_PROGRAM_ID)
+    const same = { 'clean-sheet-36wk-2027': out['clean-sheet-36wk-2027'] }
+    expect(withLatestSeed(same)).toBe(same)
   })
 })
