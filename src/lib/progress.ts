@@ -25,7 +25,7 @@ export function weekMiles(plan: Plan, week: Week, logs: Record<string, DayLog>):
     const date = addDaysIso(week.start, i)
     const day = plan.days.find((d) => d.date === date)
     if (!day) continue
-    const log = logs[logKey(plan.id, date)]
+    const log = logs[logKey(plan.id, date)] ?? logs[date]
     day.items.forEach((it, j) => {
       if (it.type !== 'run' && it.type !== 'race') return
       planned += it.miles ?? 0

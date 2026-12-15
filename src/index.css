@@ -87,6 +87,7 @@ body {
 
 h1, h2 { letter-spacing: -0.02em; }
 h1 { font-weight: 800; }
+.num, input[inputmode="decimal"], input[inputmode="numeric"], table { font-variant-numeric: tabular-nums; }
 
 /* Tactile press on everything tappable. */
 button { transition: transform 0.12s ease, filter 0.12s ease, background-color 0.15s ease, color 0.15s ease; }

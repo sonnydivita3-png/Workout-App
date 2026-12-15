@@ -60,6 +60,16 @@ export interface Exercise {
   prescription: string
   /** How many sets to log. */
   sets: number
+  /** Canonical exercise key linking history & PRs across plans (e.g. "trap_bar_deadlift"). */
+  exercise_key?: string
+  /** Optional superset grouping badge (e.g. "SS-1"). */
+  superset_group?: string | null
+  /** Target RIR string (e.g. "2", "1-2"). */
+  target_rir?: string
+  /** Rest between sets in seconds. */
+  rest_sec?: number
+  /** Deload work sets when the week is a deload week. */
+  deload_sets?: number
   /** Optional coaching, station, rest, or progression note shown when logging sets. */
   note?: string
 }
