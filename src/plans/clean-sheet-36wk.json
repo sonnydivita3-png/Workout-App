@@ -17,13 +17,13 @@
    "name": "Block 1 · Engine & cut base",
    "start": "2026-12-21",
    "end": "2027-03-14",
-   "summary": "Baseline tests, iso-lateral full-body lifting (8–12 reps, 2 RIR), threshold and incline VO2. Steady ~1.3 lb a week."
+   "summary": "Baseline tests, iso-lateral full-body lifting (8–12 reps), threshold and incline VO2. Steady ~1.3 lb a week."
   },
   {
    "name": "Block 2 · VO2max intensification",
    "start": "2027-03-15",
    "end": "2027-06-06",
-   "summary": "Heavy full-body (4 × 6–8, 1–2 RIR), erg 40/20s and run VO2max, 70-min Thursday Zone 2. Break 200 lb."
+   "summary": "Heavy full-body (4 × 6–8), erg 40/20s and run VO2max, 70-min Thursday Zone 2. Break 200 lb."
   },
   {
    "name": "Block 3 · Final shred & maintain strength",
@@ -640,16 +640,14 @@
        "prescription": "2 WU + 3 × 8–10",
        "sets": 3,
        "exercise_key": "pendulum_squat",
-       "deload_sets": 2,
-       "target_rir": "2"
+       "deload_sets": 2
       },
       {
        "name": "Iso-lateral chest press",
        "prescription": "2 WU + 3 × 8–10",
        "sets": 3,
        "exercise_key": "iso_lateral_chest_press",
-       "deload_sets": 2,
-       "target_rir": "2"
+       "deload_sets": 2
       },
       {
        "name": "SS-1 · 1-arm kneeling lat pulldown",
@@ -711,16 +709,14 @@
        "prescription": "2 WU + 4 × 6–8",
        "sets": 4,
        "exercise_key": "pendulum_squat",
-       "deload_sets": 2,
-       "target_rir": "1-2"
+       "deload_sets": 2
       },
       {
        "name": "Iso-lateral chest press",
        "prescription": "2 WU + 4 × 6–8",
        "sets": 4,
        "exercise_key": "iso_lateral_chest_press",
-       "deload_sets": 2,
-       "target_rir": "1-2"
+       "deload_sets": 2
       },
       {
        "name": "SS-1 · 1-arm kneeling lat pulldown",
@@ -782,16 +778,14 @@
        "prescription": "2 WU + 4 × 4–6",
        "sets": 4,
        "exercise_key": "pendulum_squat",
-       "deload_sets": 2,
-       "target_rir": "1-2"
+       "deload_sets": 2
       },
       {
        "name": "Iso-lateral chest press",
        "prescription": "2 WU + 4 × 5–7",
        "sets": 4,
        "exercise_key": "iso_lateral_chest_press",
-       "deload_sets": 2,
-       "target_rir": "1-2"
+       "deload_sets": 2
       },
       {
        "name": "SS-1 · 1-arm kneeling lat pulldown",
@@ -863,16 +857,14 @@
        "prescription": "2 WU + 3 × 8–10",
        "sets": 3,
        "exercise_key": "glute_drive_hip_thrust",
-       "deload_sets": 2,
-       "target_rir": "2"
+       "deload_sets": 2
       },
       {
        "name": "Iso-lateral chest-supported row",
        "prescription": "2 WU + 3 × 8–10",
        "sets": 3,
        "exercise_key": "iso_lateral_chest_supported_row",
-       "deload_sets": 2,
-       "target_rir": "2"
+       "deload_sets": 2
       },
       {
        "name": "SS-1 · 45° incline neutral DB press",
@@ -934,16 +926,14 @@
        "prescription": "2 WU + 4 × 6–8",
        "sets": 4,
        "exercise_key": "glute_drive_hip_thrust",
-       "deload_sets": 2,
-       "target_rir": "1-2"
+       "deload_sets": 2
       },
       {
        "name": "Iso-lateral chest-supported row",
        "prescription": "2 WU + 4 × 6–8",
        "sets": 4,
        "exercise_key": "iso_lateral_chest_supported_row",
-       "deload_sets": 2,
-       "target_rir": "1-2"
+       "deload_sets": 2
       },
       {
        "name": "SS-1 · 45° incline neutral DB press",
@@ -1005,16 +995,14 @@
        "prescription": "2 WU + 4 × 5–7",
        "sets": 4,
        "exercise_key": "glute_drive_hip_thrust",
-       "deload_sets": 2,
-       "target_rir": "1-2"
+       "deload_sets": 2
       },
       {
        "name": "Iso-lateral chest-supported row",
        "prescription": "2 WU + 4 × 5–7",
        "sets": 4,
        "exercise_key": "iso_lateral_chest_supported_row",
-       "deload_sets": 2,
-       "target_rir": "1-2"
+       "deload_sets": 2
       },
       {
        "name": "SS-1 · 45° incline neutral DB press",
@@ -1086,16 +1074,14 @@
        "prescription": "2 WU + 3 × 8–10 ea",
        "sets": 3,
        "exercise_key": "front_foot_elevated_reverse_lunge",
-       "deload_sets": 2,
-       "target_rir": "2"
+       "deload_sets": 2
       },
       {
        "name": "Neutral-grip chin-up",
        "prescription": "2 WU + 3 × 6–8",
        "sets": 3,
        "exercise_key": "neutral_grip_chin_up",
-       "deload_sets": 2,
-       "target_rir": "2"
+       "deload_sets": 2
       },
       {
        "name": "SS-1 · 1-arm split-stance cable press",
@@ -1157,16 +1143,14 @@
        "prescription": "2 WU + 4 × 8–10 ea",
        "sets": 4,
        "exercise_key": "front_foot_elevated_reverse_lunge",
-       "deload_sets": 2,
-       "target_rir": "1-2"
+       "deload_sets": 2
       },
       {
        "name": "Neutral-grip chin-up",
        "prescription": "2 WU + 4 × 6–8",
        "sets": 4,
        "exercise_key": "neutral_grip_chin_up",
-       "deload_sets": 2,
-       "target_rir": "1-2"
+       "deload_sets": 2
       },
       {
        "name": "SS-1 · 1-arm split-stance cable press",
@@ -1228,16 +1212,14 @@
        "prescription": "2 WU + 4 × 6–8 ea",
        "sets": 4,
        "exercise_key": "front_foot_elevated_reverse_lunge",
-       "deload_sets": 2,
-       "target_rir": "1-2"
+       "deload_sets": 2
       },
       {
        "name": "Neutral-grip chin-up",
        "prescription": "2 WU + 4 × 5–7",
        "sets": 4,
        "exercise_key": "neutral_grip_chin_up",
-       "deload_sets": 2,
-       "target_rir": "1-2"
+       "deload_sets": 2
       },
       {
        "name": "SS-1 · 1-arm split-stance cable press",
@@ -1573,7 +1555,7 @@
       },
       {
        "name": "SS-1 · Asymmetric side plank (3 R-down / 2 L-down)",
-       "prescription": "3 × 45 s",
+       "prescription": "3 × 40 s",
        "sets": 3,
        "exercise_key": "asym_side_plank"
       },
@@ -1590,7 +1572,7 @@
   "Flex": {
    "name": "Full flex",
    "short": "Flex",
-   "focus": "Saturday · 30 min",
+   "focus": "Saturday",
    "versions": [
     {
      "label": "Block 1",
@@ -1797,10 +1779,6 @@
    "meaning": "Use the session’s RPE, watt or pace target first: heart rate lags on short reps."
   },
   {
-   "term": "RIR",
-   "meaning": "Reps in reserve: stop that many reps short of failure."
-  },
-  {
    "term": "PM",
    "meaning": "Optional 45–60 min fat-loss or recovery session. The day counts as done without it."
   }
@@ -1850,7 +1828,7 @@
    "start": "2027-01-04",
    "end": "2027-01-31",
    "bullets": [
-    "Weeks 2–5: build consistency on 3 × 8 min threshold and 5 × 3 min incline VO2. Add weight when all sets hit the top of the range at 2 RIR.",
+    "Weeks 2–5: build consistency on 3 × 8 min threshold and 5 × 3 min incline VO2. Add weight when all sets hit the top of the range.",
     "Jan 25–31 (week 6): true deload + maintenance diet break. Expect the scale to hold flat around 214.6 lb."
    ]
   },

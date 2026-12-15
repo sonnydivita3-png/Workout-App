@@ -10,7 +10,6 @@ import {
   evaluateAutoRegulationAlerts,
   getLastTimePerformance,
   parseRepRange,
-  parseTargetRir,
 } from './progression'
 import type { BenchmarkLog, DailyCheckin, SetLogEntry, WorkoutLog } from './schema'
 import { FIXTURE_48WK_ID as DEFAULT_PROGRAM_ID, fixture48wk } from './fixtures/programs'
@@ -54,40 +53,37 @@ describe('strength progression: Epley e1RM, volume, Last Time, double progressio
 
     const report = analyzeExerciseProgression(logs, 'trap_bar_deadlift')
     expect(report.bestE1rm).toBe(282) // 235 * (1 + 6/30) = 282
-    expect(report.latestSession?.topSet).toMatchObject({ weight_lb: 235, reps: 6, rir: 2, e1rm: 282, volume: 1410 })
+    expect(report.latestSession?.topSet).toEqual({ weight_lb: 235, reps: 6, e1rm: 282, volume: 1410 })
     expect(report.latestSession?.sessionVolume).toBe(2820)
     expect(report.e1rmDelta).toBe(19.5) // 282 - 262.5
     expect(report.trend).toBe('up')
 
     const last = getLastTimePerformance(logs, 'trap_bar_deadlift', '2026-12-28')
-    expect(last).toMatchObject({ date: '2026-12-21', summary: '235 lb × 6 @ RIR 2' })
+    expect(last).toMatchObject({ date: '2026-12-21', summary: '235 lb × 6' })
     expect(last?.sets).toHaveLength(2)
 
     const beforeFirst = getLastTimePerformance(logs, 'trap_bar_deadlift', '2026-12-14')
     expect(beforeFirst).toBeNull()
   })
 
-  it('triggers Double Progression only when all prescribed sets hit top reps at/better than target RIR', () => {
+  it('triggers Double Progression only when all prescribed sets hit the top of the rep range (reps in reserve no longer counts)', () => {
     expect(parseRepRange('2 WU + 4 × 5–7')).toEqual({ min: 5, max: 7 })
     expect(parseRepRange('3 × 45 s ea')).toBeNull()
     expect(parseRepRange('3 × 40 yd')).toBeNull()
-    expect(parseTargetRir('1-2')).toBe(1)
-    expect(parseTargetRir('N/A')).toBeNull()
 
-    // All 4 sets hit 7 reps at RIR >= 2 -> Ready to Progress (+load)!
+    // All 4 sets hit 7 reps -> Ready to Progress (+load)!
     const readySets = [1, 2, 3, 4].map((n) => mkSet('2026-12-21', 'trap_bar_deadlift', n, 245, 7, 2))
     const ok = checkDoubleProgression(readySets, {
       exerciseKey: 'trap_bar_deadlift',
       prescribedSets: 4,
       prescription: '2 WU + 4 × 5–7',
-      targetRir: '2',
       asOfDate: '2026-12-21',
     })
     expect(ok.ready).toBe(true)
     expect(ok.signal).toBe('Ready to Progress (+load)')
     expect(ok.lastWeightLb).toBe(245)
 
-    // Overshot RIR (set 4 at RIR 0.5 < target 2) -> NOT ready yet.
+    // An old entry's reps-in-reserve value (0.5 on set 4) no longer holds it back.
     const tooHard = [
       mkSet('2026-12-21', 'trap_bar_deadlift', 1, 245, 7, 2),
       mkSet('2026-12-21', 'trap_bar_deadlift', 2, 245, 7, 2),
@@ -98,9 +94,8 @@ describe('strength progression: Epley e1RM, volume, Last Time, double progressio
       exerciseKey: 'trap_bar_deadlift',
       prescribedSets: 4,
       prescription: '2 WU + 4 × 5–7',
-      targetRir: '2',
       asOfDate: '2026-12-21',
-    }).ready).toBe(false)
+    }).ready).toBe(true)
 
     // Set 4 fell short at 6 reps (< 7) -> NOT ready yet.
     const shortReps = [
@@ -113,7 +108,6 @@ describe('strength progression: Epley e1RM, volume, Last Time, double progressio
       exerciseKey: 'trap_bar_deadlift',
       prescribedSets: 4,
       prescription: '2 WU + 4 × 5–7',
-      targetRir: '2',
       asOfDate: '2026-12-21',
     }).ready).toBe(false)
   })

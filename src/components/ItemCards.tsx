@@ -84,8 +84,8 @@ export function ActivityCard(props: Props) {
 /**
  * Structured strength or mobility workout card:
  * - Resolves exercises with non-destructive `today`/`future` swaps, deloads, and weekly volume modifiers.
- * - Shows canonical cross-program PR/e1RM, Last Time (weight, reps, RIR), Double Progression, and Plateau signals.
- * - Mobile-first <=2-tap set logging (weight, reps, RIR, 1-tap set completion) + superset tracking.
+ * - Shows canonical cross-program PR/e1RM, Last Time (weight, reps), Double Progression, and Plateau signals.
+ * - Mobile-first <=2-tap set logging (weight, reps, 1-tap set completion) + superset tracking.
  */
 export function StrengthCard(props: Props) {
   const { plan, date, index, item, log } = props
@@ -155,7 +155,6 @@ export function StrengthCard(props: Props) {
             exerciseKey: e.exercise_key,
             prescribedSets: e.sets,
             prescription: e.prescription,
-            targetRir: e.target_rir,
             asOfDate: date,
           })
           const plateau = primaryKeys.has(e.exercise_key)
@@ -212,7 +211,7 @@ export function StrengthCard(props: Props) {
                   )}
                   <div className="flex items-center justify-between gap-2">
                     <span className="num text-[11px] font-medium uppercase tracking-wider text-neutral-400">
-                      {e.sets} work {e.sets === 1 ? 'set' : 'sets'}{e.volumeModified ? ` (from ${e.volumeModified.originalSets})` : ''}{e.target_rir && e.target_rir !== 'N/A' ? ` · Target RIR ${e.target_rir}` : ''}
+                      {e.sets} work {e.sets === 1 ? 'set' : 'sets'}{e.volumeModified ? ` (from ${e.volumeModified.originalSets})` : ''}
                     </span>
                     <button onClick={() => setSwapTarget(e)} className="hit rounded-full bg-neutral-100 px-2.5 py-1 text-xs font-medium text-neutral-700">
                       Swap
@@ -232,7 +231,6 @@ export function StrengthCard(props: Props) {
                         setNumber: setNum,
                         weightLb: entry?.weight_lb ?? prev?.weight_lb,
                         reps: entry?.reps ?? prev?.reps,
-                        rir: entry?.rir ?? prev?.rir,
                         completed: nextDone,
                         supersetGroup: e.superset_group,
                         swappedFrom: e.swapped ? e.original_exercise_key : undefined,
@@ -273,22 +271,6 @@ export function StrengthCard(props: Props) {
                             swappedFrom: e.swapped ? e.original_exercise_key : undefined,
                           })}
                           className={`${input} min-h-11 w-16 py-1.5`}
-                        />
-                        <input
-                          inputMode="decimal"
-                          aria-label={`${e.name} set ${setNum} RIR`}
-                          placeholder={prev?.rir != null ? String(prev.rir) : 'RIR'}
-                          defaultValue={entry?.rir ?? ''}
-                          onChange={(ev) => logSet({
-                            date,
-                            exerciseKey: e.exercise_key,
-                            exerciseName: e.name,
-                            setNumber: setNum,
-                            rir: numOrUndef(ev.target.value),
-                            supersetGroup: e.superset_group,
-                            swappedFrom: e.swapped ? e.original_exercise_key : undefined,
-                          })}
-                          className={`${input} min-h-11 w-14 py-1.5`}
                         />
                         <CheckButton checked={!!entry?.completed} onClick={completeTap} label={`${e.name} set ${setNum} done`} size="h-9 w-9" />
                       </div>
