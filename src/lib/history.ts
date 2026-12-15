@@ -26,6 +26,28 @@ export function estimate1RM(weightLb?: number, reps?: number): number | null {
   return round1(weightLb * (1 + reps / 30))
 }
 
+/** "11:42" (or "11.7" minutes) -> seconds; null if it isn't a time. */
+export function parseMmSs(text: string): number | null {
+  const t = text.trim()
+  const m = /^(\d{1,2}):([0-5]\d)(?:\.\d+)?$/.exec(t)
+  if (m) return Number(m[1]) * 60 + Number(m[2])
+  const n = Number(t)
+  return t !== '' && Number.isFinite(n) && n > 0 ? Math.round(n * 60) : null
+}
+
+/** Seconds -> "11:42". */
+export function formatMmSs(seconds: number): string {
+  const s = Math.round(seconds)
+  return `${Math.floor(s / 60)}:${String(s % 60).padStart(2, '0')}`
+}
+
+/** 1.5-mile run VO2max estimate in ml/kg/min (Cooper: 3.5 + 483 / minutes), for times from 6 to 30 minutes. */
+export function estimate1_5MileVo2max(seconds: number): number | null {
+  const min = seconds / 60
+  if (!Number.isFinite(min) || min < 6 || min > 30) return null
+  return round1(3.5 + 483 / min)
+}
+
 /** Cooper 12-minute run VO2max estimate in ml/kg/min from distance in miles. */
 export function estimateCooperVo2max(miles: number): number | null {
   if (!Number.isFinite(miles) || miles <= 0.4) return null

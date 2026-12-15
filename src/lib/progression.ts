@@ -1,5 +1,5 @@
 import { normalizeExerciseKey } from './exercises'
-import { estimate1RM, estimateCooperVo2max, getExerciseHistory } from './history'
+import { estimate1_5MileVo2max, estimate1RM, estimateCooperVo2max, getExerciseHistory } from './history'
 import { addDaysIso, dayOf, weekOf, type Plan } from './plan'
 import type {
   BenchmarkLog,
@@ -379,7 +379,9 @@ export function analyzeWeightTrend(
 
 export interface CooperPoint {
   date: string
+  /** Cooper 12-min distance; for a 1.5-mile run test, its time in seconds is in `seconds`. */
   miles: number
+  seconds?: number
   estVo2max: number
 }
 
@@ -435,10 +437,15 @@ export function analyzeCardioTrends(
   const { plan, blueprint, asOfDate } = opts
   const fallbackWeight = blueprint?.athlete_snapshot?.starting_weight_lb
 
+  // VO2max estimates from either field test: the Cooper 12-min run or the 1.5-mile run.
   const cooperEntries: CooperPoint[] = benchmarkLogs
-    .filter((b) => b.type === 'cooper_12min' && b.date <= asOfDate)
+    .filter((b) => (b.type === 'cooper_12min' || b.type === 'run_1_5mi') && b.date <= asOfDate)
     .sort((a, b) => a.date.localeCompare(b.date))
     .map((b) => {
+      if (b.type === 'run_1_5mi') {
+        const vo2 = b.secondary?.est_vo2max ?? estimate1_5MileVo2max(b.value)
+        return vo2 != null ? { date: b.date, miles: 1.5, seconds: b.value, estVo2max: vo2 } : null
+      }
       const vo2 = b.secondary?.est_vo2max ?? estimateCooperVo2max(b.value)
       return vo2 != null ? { date: b.date, miles: b.value, estVo2max: vo2 } : null
     })

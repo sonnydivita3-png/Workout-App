@@ -117,10 +117,10 @@ add(LAUNCH, [], None, 'Heavy leg day, done before the plan')
 for i, (items, tgt, label) in enumerate([
     ([lift('Up', 'Upper push/pull (no legs)', 'Test: iso chest 8RM, iso row 8RM, max chin-ups'), lab('LabA', 'Spine lab A', 25),
       z2('Z2 flush', 20, 'Easy, to respect Monday’s heavy leg day.')], 'b1-hi', None),
-    ([cond('other', 'RowErg 2,000 m test', 'time trial', 'Fresh: log the time.'), lab('LabB', 'Spine lab B')], 'b1-hi', 'Fresh day (no lifting)'),
+    ([cond('other', 'RowErg 2,000 m test', 'time trial', 'Fresh: log the time.') | {'benchmark': 'row_2k'}, lab('LabB', 'Spine lab B')], 'b1-hi', 'Fresh day (no lifting)'),
     ([lift('B', 'Strength B', 'Test: hip thrust 6RM'), z2('Z2 easy', 20)], 'b1-hi', None),
     ([lift('C', 'Strength C', 'Light legs, fresh for Saturday'), finisher(20)], 'b1-hi', None),
-    ([cond('run', '1.5-mile run test', 'time trial', 'Log the time and VO2 estimate.'), flex('+ InBody scan')], 'b1-hi', None),
+    ([cond('run', '1.5-mile run test', 'time trial', 'Log the time and VO2 estimate.') | {'benchmark': 'run_1_5mi'}, flex('+ InBody scan')], 'b1-hi', None),
     ([walk()], 'b1-lo', REST),
 ], start=1):
     add(LAUNCH + dt.timedelta(days=i), items, tgt, label)
@@ -132,11 +132,11 @@ for n, kind, goal in W:
     if kind == 'T':
         week = [
             [lift('A', 'Strength A', 'Test: leg press 6RM, iso chest 8RM'), finisher(20)],
-            [cond('other', 'RowErg 2,000 m test', 'time trial', 'Log the time.'), lab('LabA', 'Spine lab A')],
+            [cond('other', 'RowErg 2,000 m test', 'time trial', 'Log the time.') | {'benchmark': 'row_2k'}, lab('LabA', 'Spine lab A')],
             [lift('B', 'Strength B', 'Test: hip thrust 6RM, iso row 8RM'), finisher(20)],
             [z2('Z2 base', 40, 'Incline, bike, row/bike or swim @ 65–75% HR.'), lab('LabB', 'Spine lab B')],
             [lift('C', 'Strength C', 'Test: max chin-ups'), finisher(20)],
-            [cond('run', '1.5-mile run test', 'time trial', 'Log the time and VO2 estimate.'), flex('+ InBody scan')],
+            [cond('run', '1.5-mile run test', 'time trial', 'Log the time and VO2 estimate.') | {'benchmark': 'run_1_5mi'}, flex('+ InBody scan')],
             [] if n == 36 else [walk()],
         ]
         labels = [None] * 6 + [REST + (' · Plan complete!' if n == 36 else '')]

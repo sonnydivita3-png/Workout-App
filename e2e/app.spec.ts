@@ -178,6 +178,7 @@ test('weight & benchmarks: weigh-ins against weekly goal + Cooper 12-min auto VO
 
   // Log a Cooper 12-min run benchmark and verify estimated VO2max renders.
   const bm = page.getByRole('region', { name: 'Benchmark logs' })
+  await bm.getByLabel('Benchmark type').selectOption('cooper_12min')
   await bm.getByLabel('Benchmark value').fill('1.55')
   await expect(bm.getByText('Estimated VO2max: 44.5 ml/kg/min')).toBeVisible()
   await bm.getByRole('button', { name: 'Log' }).click()
@@ -236,6 +237,7 @@ test('export coaching snapshot and full v2 backup / restore cleanly across Setti
 
   await tab(page, 'Weight').click()
   const bm = page.getByRole('region', { name: 'Benchmark logs' })
+  await bm.getByLabel('Benchmark type').selectOption('cooper_12min')
   await bm.getByLabel('Benchmark value').fill('1.55')
   await bm.getByRole('button', { name: 'Log' }).click()
 
@@ -293,6 +295,30 @@ test('export coaching snapshot and full v2 backup / restore cleanly across Setti
   await expect(page.getByRole('region', { name: 'Daily check-in' }).getByText(/219\.4 lb/)).toBeVisible()
   await tab(page, 'Weight').click()
   await expect(page.getByRole('region', { name: 'Benchmark logs' }).getByText(/1\.55 miles · VO2max 44\.5/)).toBeVisible()
+  expect(errors).toEqual([])
+})
+
+test('time trials: enter the time on Today, see the VO2max estimate, and find it in the benchmarks', async ({ page }) => {
+  const errors = await open(page, '2026-12-19T08:00:00')
+  const run = page.getByRole('region', { name: '1.5-mile run test' })
+  // The time box is there before the test is marked done.
+  await run.getByLabel('1.5-mile run test time').fill('11:30')
+  await expect(run.getByText('VO2max ≈ 45.5')).toBeVisible()
+  await expect(run.getByText('Saved to benchmarks')).toBeVisible()
+  await expect(run.getByRole('checkbox', { name: '1.5-mile run test done' })).toHaveAttribute('aria-checked', 'true')
+  // Fixing a typo replaces the entry instead of adding a second one.
+  await run.getByLabel('1.5-mile run test time').fill('11:45')
+  const s = await saved(page)
+  expect(s.benchmark_logs).toEqual([expect.objectContaining({ date: '2026-12-19', type: 'run_1_5mi', value: 705, unit: 's', secondary: { est_vo2max: 44.6 } })])
+  await tab(page, 'Weight').click()
+  await expect(page.getByRole('region', { name: 'Benchmark logs' }).getByText(/11:45 · VO2max 44\.6/)).toBeVisible()
+  await expect(page.getByRole('region', { name: 'Progress snapshot' }).getByText('44.6')).toBeVisible()
+  // The 2k row from the Weight tab, in m:ss.
+  const bm = page.getByRole('region', { name: 'Benchmark logs' })
+  await bm.getByLabel('Benchmark type').selectOption('row_2k')
+  await bm.getByLabel('Benchmark value').fill('7:52')
+  await bm.getByRole('button', { name: 'Log' }).click()
+  await expect(bm.getByText(/^Dec 19 · 7:52$/)).toBeVisible()
   expect(errors).toEqual([])
 })
 

@@ -18,6 +18,8 @@ export interface PlanItem {
   workout?: string
   /** Optional work (a PM session): the day counts as done without it. */
   optional?: boolean
+  /** A timed test: Today asks for the time and saves it as a benchmark. */
+  benchmark?: 'run_1_5mi' | 'row_2k'
   /** Extra coaching or structure detail shown under the title. */
   note?: string
 }
@@ -261,6 +263,7 @@ export function checkPlan(raw: unknown): { plan: Plan } | { errors: string[] } {
         for (const f of ['miles', 'minutes'] as const) if (it[f] != null && !isNum(it[f])) err(`${iat}.${f}`, 'must be a number')
         if (it.workout != null && !(isStr(it.workout) && it.workout in workouts)) err(`${iat}.workout`, `"${String(it.workout)}" isn't in workouts`)
         if (it.optional != null && typeof it.optional !== 'boolean') err(`${iat}.optional`, 'must be true or false')
+        if (it.benchmark != null && it.benchmark !== 'run_1_5mi' && it.benchmark !== 'row_2k') err(`${iat}.benchmark`, 'must be run_1_5mi or row_2k')
         if (it.note != null && typeof it.note !== 'string') err(`${iat}.note`, 'must be text')
       })
     })

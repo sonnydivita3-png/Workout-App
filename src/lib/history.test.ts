@@ -1,7 +1,8 @@
 import { beforeEach, describe, expect, it } from 'vitest'
 import { makeBackupV2, readBackup } from './backup'
 import { normalizeExerciseKey } from './exercises'
-import { estimate1RM, estimateCooperVo2max, getExerciseHistory, getExercisePR, getLastSetsBefore } from './history'
+import { estimate1_5MileVo2max, estimate1RM, estimateCooperVo2max, formatMmSs, getExerciseHistory, getExercisePR, getLastSetsBefore, parseMmSs } from './history'
+import { analyzeCardioTrends } from './progression'
 import { FIXTURE_48WK_ID as DEFAULT_PROGRAM_ID, FIXTURE_RECOMP_ID as RECOMP_PROGRAM_ID, fixture48wk, fixtureRecomp, legacyRecomp } from './fixtures/programs'
 import { migrateSaved, seededPrograms, useStore, withLatestSeed } from './store'
 
@@ -207,5 +208,33 @@ describe('an updated bundled plan file replaces the saved copy', () => {
     expect(out.other.id).toBe(RECOMP_PROGRAM_ID)
     const same = { 'clean-sheet-36wk-2027': out['clean-sheet-36wk-2027'] }
     expect(withLatestSeed(same)).toBe(same)
+  })
+})
+
+describe('timed tests: 1.5-mile run and 2,000 m row', () => {
+  it('reads and writes m:ss times and estimates VO2max from the 1.5-mile time', () => {
+    expect(parseMmSs('11:30')).toBe(690)
+    expect(parseMmSs('7:05')).toBe(425)
+    expect(parseMmSs('11.5')).toBe(690)
+    expect(parseMmSs('11:75')).toBeNull()
+    expect(parseMmSs('')).toBeNull()
+    expect(formatMmSs(425)).toBe('7:05')
+    expect(estimate1_5MileVo2max(690)).toBe(45.5) // 3.5 + 483 / 11.5
+    expect(estimate1_5MileVo2max(120)).toBeNull()
+  })
+
+  it('saves a time from Today: marks the item done and records one benchmark for that day, replaced on edit', () => {
+    useStore.setState({ workout_logs: {}, benchmark_logs: [] })
+    const item = { title: '1.5-mile run test', type: 'run' as const, benchmark: 'run_1_5mi' as const }
+    useStore.getState().recordTimeTrial('2026-12-19', 0, item, 690)
+    useStore.getState().recordTimeTrial('2026-12-19', 0, item, 705)
+    const s = useStore.getState()
+    expect(s.benchmark_logs).toEqual([{ id: 'bm-2026-12-19-run_1_5mi', date: '2026-12-19', type: 'run_1_5mi', metric: '1.5-mile run', value: 705, unit: 's', secondary: { est_vo2max: 44.6 } }])
+    expect(s.workout_logs['2026-12-19'].items[0]).toMatchObject({ status: 'done', minutes: 11.8 })
+    useStore.getState().recordTimeTrial('2026-12-16', 0, { title: 'RowErg 2,000 m test', type: 'other', benchmark: 'row_2k' }, 472)
+    expect(useStore.getState().benchmark_logs[1]).toEqual({ id: 'bm-2026-12-16-row_2k', date: '2026-12-16', type: 'row_2k', metric: '2,000 m row', value: 472, unit: 's' })
+    // The 1.5-mile test feeds the VO2max trend.
+    const trend = analyzeCardioTrends(useStore.getState().benchmark_logs, {}, {}, { asOfDate: '2026-12-20' })
+    expect(trend.cooper.latest).toEqual({ date: '2026-12-19', miles: 1.5, seconds: 705, estVo2max: 44.6 })
   })
 })
