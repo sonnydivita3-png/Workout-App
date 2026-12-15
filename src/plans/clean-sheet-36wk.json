@@ -232,21 +232,6 @@
    "fat": 75,
    "notes": [
     "Pre-AM fuel on high days: 30–40 g fast carbs + 25 g whey, counted in the day’s total."
-   ],
-   "meals": [
-    {
-     "name": "Pre-AM fuel",
-     "food": "30–40 g fast carbs + 25 g whey, 20–30 min before the AM session."
-    },
-    {
-     "name": "Recovery bowl"
-    },
-    {
-     "name": "Afternoon anchor"
-    },
-    {
-     "name": "Big dinner"
-    }
    ]
   },
   "b1-lo": {
@@ -255,18 +240,7 @@
    "protein": 205,
    "carbs": 170,
    "fat": 75,
-   "notes": [],
-   "meals": [
-    {
-     "name": "Recovery bowl"
-    },
-    {
-     "name": "Afternoon anchor"
-    },
-    {
-     "name": "Big dinner"
-    }
-   ]
+   "notes": []
   },
   "b1-dl-hi": {
    "label": "Deload high day (diet break)",
@@ -276,21 +250,6 @@
    "fat": 75,
    "notes": [
     "Pre-AM fuel on high days: 30–40 g fast carbs + 25 g whey, counted in the day’s total."
-   ],
-   "meals": [
-    {
-     "name": "Pre-AM fuel",
-     "food": "30–40 g fast carbs + 25 g whey, 20–30 min before the AM session."
-    },
-    {
-     "name": "Recovery bowl"
-    },
-    {
-     "name": "Afternoon anchor"
-    },
-    {
-     "name": "Big dinner"
-    }
    ]
   },
   "b1-dl-lo": {
@@ -299,18 +258,7 @@
    "protein": 205,
    "carbs": 280,
    "fat": 75,
-   "notes": [],
-   "meals": [
-    {
-     "name": "Recovery bowl"
-    },
-    {
-     "name": "Afternoon anchor"
-    },
-    {
-     "name": "Big dinner"
-    }
-   ]
+   "notes": []
   },
   "b2-hi": {
    "label": "Cut high day",
@@ -320,21 +268,6 @@
    "fat": 70,
    "notes": [
     "Pre-AM fuel on high days: 30–40 g fast carbs + 25 g whey, counted in the day’s total."
-   ],
-   "meals": [
-    {
-     "name": "Pre-AM fuel",
-     "food": "30–40 g fast carbs + 25 g whey, 20–30 min before the AM session."
-    },
-    {
-     "name": "Recovery bowl"
-    },
-    {
-     "name": "Afternoon anchor"
-    },
-    {
-     "name": "Big dinner"
-    }
    ]
   },
   "b2-lo": {
@@ -343,18 +276,7 @@
    "protein": 200,
    "carbs": 155,
    "fat": 70,
-   "notes": [],
-   "meals": [
-    {
-     "name": "Recovery bowl"
-    },
-    {
-     "name": "Afternoon anchor"
-    },
-    {
-     "name": "Big dinner"
-    }
-   ]
+   "notes": []
   },
   "b2-dl-hi": {
    "label": "Deload high day",
@@ -364,21 +286,6 @@
    "fat": 70,
    "notes": [
     "Pre-AM fuel on high days: 30–40 g fast carbs + 25 g whey, counted in the day’s total."
-   ],
-   "meals": [
-    {
-     "name": "Pre-AM fuel",
-     "food": "30–40 g fast carbs + 25 g whey, 20–30 min before the AM session."
-    },
-    {
-     "name": "Recovery bowl"
-    },
-    {
-     "name": "Afternoon anchor"
-    },
-    {
-     "name": "Big dinner"
-    }
    ]
   },
   "b2-dl-lo": {
@@ -387,18 +294,7 @@
    "protein": 200,
    "carbs": 260,
    "fat": 70,
-   "notes": [],
-   "meals": [
-    {
-     "name": "Recovery bowl"
-    },
-    {
-     "name": "Afternoon anchor"
-    },
-    {
-     "name": "Big dinner"
-    }
-   ]
+   "notes": []
   },
   "b3-hi": {
    "label": "Shred high day",
@@ -408,21 +304,6 @@
    "fat": 65,
    "notes": [
     "Pre-AM fuel on high days: 30–40 g fast carbs + 25 g whey, counted in the day’s total."
-   ],
-   "meals": [
-    {
-     "name": "Pre-AM fuel",
-     "food": "30–40 g fast carbs + 25 g whey, 20–30 min before the AM session."
-    },
-    {
-     "name": "Recovery bowl"
-    },
-    {
-     "name": "Afternoon anchor"
-    },
-    {
-     "name": "Big dinner"
-    }
    ]
   },
   "b3-lo": {
@@ -431,18 +312,7 @@
    "protein": 200,
    "carbs": 145,
    "fat": 65,
-   "notes": [],
-   "meals": [
-    {
-     "name": "Recovery bowl"
-    },
-    {
-     "name": "Afternoon anchor"
-    },
-    {
-     "name": "Big dinner"
-    }
-   ]
+   "notes": []
   },
   "b3-dl-hi": {
    "label": "Deload high day (diet break)",
@@ -452,21 +322,6 @@
    "fat": 65,
    "notes": [
     "Pre-AM fuel on high days: 30–40 g fast carbs + 25 g whey, counted in the day’s total."
-   ],
-   "meals": [
-    {
-     "name": "Pre-AM fuel",
-     "food": "30–40 g fast carbs + 25 g whey, 20–30 min before the AM session."
-    },
-    {
-     "name": "Recovery bowl"
-    },
-    {
-     "name": "Afternoon anchor"
-    },
-    {
-     "name": "Big dinner"
-    }
    ]
   },
   "b3-dl-lo": {
@@ -475,18 +330,7 @@
    "protein": 200,
    "carbs": 255,
    "fat": 65,
-   "notes": [],
-   "meals": [
-    {
-     "name": "Recovery bowl"
-    },
-    {
-     "name": "Afternoon anchor"
-    },
-    {
-     "name": "Big dinner"
-    }
-   ]
+   "notes": []
   },
   "rev-hi": {
    "label": "Reverse diet high day",
@@ -496,21 +340,6 @@
    "fat": 70,
    "notes": [
     "Pre-AM fuel on high days: 30–40 g fast carbs + 25 g whey, counted in the day’s total."
-   ],
-   "meals": [
-    {
-     "name": "Pre-AM fuel",
-     "food": "30–40 g fast carbs + 25 g whey, 20–30 min before the AM session."
-    },
-    {
-     "name": "Recovery bowl"
-    },
-    {
-     "name": "Afternoon anchor"
-    },
-    {
-     "name": "Big dinner"
-    }
    ]
   },
   "rev-lo": {
@@ -519,18 +348,7 @@
    "protein": 200,
    "carbs": 175,
    "fat": 70,
-   "notes": [],
-   "meals": [
-    {
-     "name": "Recovery bowl"
-    },
-    {
-     "name": "Afternoon anchor"
-    },
-    {
-     "name": "Big dinner"
-    }
-   ]
+   "notes": []
   },
   "dl35-hi": {
    "label": "Deload high day",
@@ -540,21 +358,6 @@
    "fat": 75,
    "notes": [
     "Pre-AM fuel on high days: 30–40 g fast carbs + 25 g whey, counted in the day’s total."
-   ],
-   "meals": [
-    {
-     "name": "Pre-AM fuel",
-     "food": "30–40 g fast carbs + 25 g whey, 20–30 min before the AM session."
-    },
-    {
-     "name": "Recovery bowl"
-    },
-    {
-     "name": "Afternoon anchor"
-    },
-    {
-     "name": "Big dinner"
-    }
    ]
   },
   "dl35-lo": {
@@ -563,18 +366,7 @@
    "protein": 200,
    "carbs": 225,
    "fat": 75,
-   "notes": [],
-   "meals": [
-    {
-     "name": "Recovery bowl"
-    },
-    {
-     "name": "Afternoon anchor"
-    },
-    {
-     "name": "Big dinner"
-    }
-   ]
+   "notes": []
   },
   "mt-hi": {
    "label": "Maintenance high day",
@@ -584,21 +376,6 @@
    "fat": 75,
    "notes": [
     "Pre-AM fuel on high days: 30–40 g fast carbs + 25 g whey, counted in the day’s total."
-   ],
-   "meals": [
-    {
-     "name": "Pre-AM fuel",
-     "food": "30–40 g fast carbs + 25 g whey, 20–30 min before the AM session."
-    },
-    {
-     "name": "Recovery bowl"
-    },
-    {
-     "name": "Afternoon anchor"
-    },
-    {
-     "name": "Big dinner"
-    }
    ]
   },
   "mt-lo": {
@@ -607,18 +384,7 @@
    "protein": 200,
    "carbs": 250,
    "fat": 75,
-   "notes": [],
-   "meals": [
-    {
-     "name": "Recovery bowl"
-    },
-    {
-     "name": "Afternoon anchor"
-    },
-    {
-     "name": "Big dinner"
-    }
-   ]
+   "notes": []
   }
  },
  "workouts": {
@@ -2012,6 +1778,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1½ cups rice · 2 tbsp olive oil"
+    }
    ]
   },
   {
@@ -2034,6 +1816,22 @@
    "label": "Fresh day (no lifting)",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -2054,6 +1852,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1½ cups rice · 2 tbsp olive oil"
+    }
    ]
   },
   {
@@ -2075,6 +1889,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 12 oz potatoes · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -2097,6 +1927,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -2110,7 +1956,20 @@
    ],
    "target": "b1-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "7 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 2 tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2026-12-21",
@@ -2136,6 +1995,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -2163,6 +2038,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1½ cups rice · 2 tbsp olive oil"
+    }
    ]
   },
   {
@@ -2189,6 +2080,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -2216,6 +2123,19 @@
    "target": "b1-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "7 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 2 tbsp olive oil"
+    }
    ]
   },
   {
@@ -2242,6 +2162,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 12 oz potatoes · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -2269,6 +2205,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -2282,7 +2234,20 @@
    ],
    "target": "b1-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "7 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 2 tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2026-12-28",
@@ -2307,6 +2272,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -2334,6 +2315,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1½ cups rice · 2 tbsp olive oil"
+    }
    ]
   },
   {
@@ -2360,6 +2357,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -2387,6 +2400,19 @@
    "target": "b1-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "7 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 2 tbsp olive oil"
+    }
    ]
   },
   {
@@ -2413,6 +2439,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 12 oz potatoes · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -2440,6 +2482,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -2453,7 +2511,20 @@
    ],
    "target": "b1-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "7 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 2 tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-01-04",
@@ -2478,6 +2549,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -2505,6 +2592,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1½ cups rice · 2 tbsp olive oil"
+    }
    ]
   },
   {
@@ -2531,6 +2634,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -2558,6 +2677,19 @@
    "target": "b1-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "7 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 2 tbsp olive oil"
+    }
    ]
   },
   {
@@ -2584,6 +2716,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 12 oz potatoes · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -2611,6 +2759,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -2624,7 +2788,20 @@
    ],
    "target": "b1-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "7 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 2 tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-01-11",
@@ -2649,6 +2826,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -2676,6 +2869,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1½ cups rice · 2 tbsp olive oil"
+    }
    ]
   },
   {
@@ -2702,6 +2911,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -2729,6 +2954,19 @@
    "target": "b1-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "7 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 2 tbsp olive oil"
+    }
    ]
   },
   {
@@ -2755,6 +2993,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 12 oz potatoes · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -2782,6 +3036,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -2795,7 +3065,20 @@
    ],
    "target": "b1-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "7 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 2 tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-01-18",
@@ -2820,6 +3103,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -2847,6 +3146,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1½ cups rice · 2 tbsp olive oil"
+    }
    ]
   },
   {
@@ -2873,6 +3188,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -2900,6 +3231,19 @@
    "target": "b1-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "7 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 2 tbsp olive oil"
+    }
    ]
   },
   {
@@ -2926,6 +3270,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 12 oz potatoes · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -2953,6 +3313,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -2966,7 +3342,20 @@
    ],
    "target": "b1-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "7 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 2 tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-01-25",
@@ -2986,6 +3375,23 @@
    "target": "b1-dl-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana + 1 tbsp honey"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 16 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -3007,6 +3413,23 @@
    "target": "b1-dl-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana + 1 tbsp honey"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 2 cups rice · 2 tbsp olive oil"
+    }
    ]
   },
   {
@@ -3027,6 +3450,23 @@
    "target": "b1-dl-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana + 1 tbsp honey"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 16 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -3047,6 +3487,19 @@
    "target": "b1-dl-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 2 cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 2 cups rice · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -3067,6 +3520,23 @@
    "target": "b1-dl-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana + 1 tbsp honey"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 16 oz potatoes · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -3088,6 +3558,23 @@
    "target": "b1-dl-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana + 1 tbsp honey"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 16 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -3101,7 +3588,20 @@
    ],
    "target": "b1-dl-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 2 cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 2 cups rice · 1½ tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-02-01",
@@ -3126,6 +3626,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -3153,6 +3669,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1½ cups rice · 2 tbsp olive oil"
+    }
    ]
   },
   {
@@ -3179,6 +3711,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -3206,6 +3754,19 @@
    "target": "b1-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "7 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 2 tbsp olive oil"
+    }
    ]
   },
   {
@@ -3232,6 +3793,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 12 oz potatoes · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -3259,6 +3836,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -3272,7 +3865,20 @@
    ],
    "target": "b1-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "7 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 2 tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-02-08",
@@ -3297,6 +3903,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -3324,6 +3946,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1½ cups rice · 2 tbsp olive oil"
+    }
    ]
   },
   {
@@ -3350,6 +3988,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -3377,6 +4031,19 @@
    "target": "b1-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "7 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 2 tbsp olive oil"
+    }
    ]
   },
   {
@@ -3403,6 +4070,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 12 oz potatoes · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -3430,6 +4113,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -3443,7 +4142,20 @@
    ],
    "target": "b1-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "7 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 2 tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-02-15",
@@ -3468,6 +4180,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -3495,6 +4223,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1½ cups rice · 2 tbsp olive oil"
+    }
    ]
   },
   {
@@ -3521,6 +4265,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -3548,6 +4308,19 @@
    "target": "b1-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "7 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 2 tbsp olive oil"
+    }
    ]
   },
   {
@@ -3574,6 +4347,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 12 oz potatoes · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -3601,6 +4390,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -3614,7 +4419,20 @@
    ],
    "target": "b1-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "7 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 2 tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-02-22",
@@ -3639,6 +4457,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -3666,6 +4500,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1½ cups rice · 2 tbsp olive oil"
+    }
    ]
   },
   {
@@ -3692,6 +4542,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -3719,6 +4585,19 @@
    "target": "b1-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "7 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 2 tbsp olive oil"
+    }
    ]
   },
   {
@@ -3745,6 +4624,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 12 oz potatoes · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -3772,6 +4667,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -3785,7 +4696,20 @@
    ],
    "target": "b1-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "7 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 2 tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-03-01",
@@ -3805,6 +4729,23 @@
    "target": "b1-dl-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana + 1 tbsp honey"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 16 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -3826,6 +4767,23 @@
    "target": "b1-dl-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana + 1 tbsp honey"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 2 cups rice · 2 tbsp olive oil"
+    }
    ]
   },
   {
@@ -3846,6 +4804,23 @@
    "target": "b1-dl-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana + 1 tbsp honey"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 16 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -3866,6 +4841,19 @@
    "target": "b1-dl-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 2 cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 2 cups rice · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -3886,6 +4874,23 @@
    "target": "b1-dl-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana + 1 tbsp honey"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 16 oz potatoes · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -3907,6 +4912,23 @@
    "target": "b1-dl-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana + 1 tbsp honey"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 16 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -3920,7 +4942,20 @@
    ],
    "target": "b1-dl-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 2 cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 2 cups rice · 1½ tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-03-08",
@@ -3941,6 +4976,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -3962,6 +5013,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1½ cups rice · 2 tbsp olive oil"
+    }
    ]
   },
   {
@@ -3983,6 +5050,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -4004,6 +5087,19 @@
    "target": "b1-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "7 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 2 tbsp olive oil"
+    }
    ]
   },
   {
@@ -4025,6 +5121,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 12 oz potatoes · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -4047,6 +5159,22 @@
    "target": "b1-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -4060,7 +5188,20 @@
    ],
    "target": "b1-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "7 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 2 tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-03-15",
@@ -4085,6 +5226,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -4112,6 +5269,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -4138,6 +5311,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -4165,6 +5354,19 @@
    "target": "b2-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -4191,6 +5393,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 8 oz potatoes · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -4218,6 +5436,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -4231,7 +5465,20 @@
    ],
    "target": "b2-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-03-22",
@@ -4256,6 +5503,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -4283,6 +5546,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -4309,6 +5588,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -4336,6 +5631,19 @@
    "target": "b2-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -4362,6 +5670,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 8 oz potatoes · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -4389,6 +5713,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -4402,7 +5742,20 @@
    ],
    "target": "b2-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-03-29",
@@ -4427,6 +5780,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -4454,6 +5823,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -4480,6 +5865,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -4507,6 +5908,19 @@
    "target": "b2-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -4533,6 +5947,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 8 oz potatoes · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -4560,6 +5990,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -4573,7 +6019,20 @@
    ],
    "target": "b2-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-04-05",
@@ -4598,6 +6057,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -4625,6 +6100,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -4651,6 +6142,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -4678,6 +6185,19 @@
    "target": "b2-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -4704,6 +6224,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 8 oz potatoes · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -4731,6 +6267,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -4744,7 +6296,20 @@
    ],
    "target": "b2-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-04-12",
@@ -4769,6 +6334,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -4796,6 +6377,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -4822,6 +6419,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -4849,6 +6462,19 @@
    "target": "b2-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -4875,6 +6501,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 8 oz potatoes · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -4902,6 +6544,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -4915,7 +6573,20 @@
    ],
    "target": "b2-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-04-19",
@@ -4935,6 +6606,23 @@
    "target": "b2-dl-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana + 1 tbsp honey"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2 cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 16 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -4956,6 +6644,23 @@
    "target": "b2-dl-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana + 1 tbsp honey"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2 cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 2 cups rice · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -4976,6 +6681,23 @@
    "target": "b2-dl-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana + 1 tbsp honey"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2 cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 16 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -4996,6 +6718,19 @@
    "target": "b2-dl-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 2 cups rice · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -5016,6 +6751,23 @@
    "target": "b2-dl-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana + 1 tbsp honey"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2 cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 16 oz potatoes · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -5037,6 +6789,23 @@
    "target": "b2-dl-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana + 1 tbsp honey"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2 cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 16 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -5050,7 +6819,20 @@
    ],
    "target": "b2-dl-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 2 cups rice · 1½ tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-04-26",
@@ -5075,6 +6857,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -5102,6 +6900,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -5128,6 +6942,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -5155,6 +6985,19 @@
    "target": "b2-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -5181,6 +7024,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 8 oz potatoes · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -5208,6 +7067,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -5221,7 +7096,20 @@
    ],
    "target": "b2-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-05-03",
@@ -5246,6 +7134,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -5273,6 +7177,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -5299,6 +7219,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -5326,6 +7262,19 @@
    "target": "b2-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -5352,6 +7301,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 8 oz potatoes · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -5379,6 +7344,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -5392,7 +7373,20 @@
    ],
    "target": "b2-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-05-10",
@@ -5417,6 +7411,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -5444,6 +7454,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -5470,6 +7496,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -5497,6 +7539,19 @@
    "target": "b2-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -5523,6 +7578,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 8 oz potatoes · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -5550,6 +7621,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -5563,7 +7650,20 @@
    ],
    "target": "b2-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-05-17",
@@ -5588,6 +7688,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -5615,6 +7731,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -5641,6 +7773,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -5668,6 +7816,19 @@
    "target": "b2-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -5694,6 +7855,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 8 oz potatoes · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -5721,6 +7898,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -5734,7 +7927,20 @@
    ],
    "target": "b2-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-05-24",
@@ -5754,6 +7960,23 @@
    "target": "b2-dl-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana + 1 tbsp honey"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2 cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 16 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -5775,6 +7998,23 @@
    "target": "b2-dl-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana + 1 tbsp honey"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2 cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 2 cups rice · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -5795,6 +8035,23 @@
    "target": "b2-dl-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana + 1 tbsp honey"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2 cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 16 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -5815,6 +8072,19 @@
    "target": "b2-dl-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 2 cups rice · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -5835,6 +8105,23 @@
    "target": "b2-dl-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana + 1 tbsp honey"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2 cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 16 oz potatoes · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -5856,6 +8143,23 @@
    "target": "b2-dl-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana + 1 tbsp honey"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2 cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 16 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -5869,7 +8173,20 @@
    ],
    "target": "b2-dl-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 2 cups rice · 1½ tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-05-31",
@@ -5890,6 +8207,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -5911,6 +8244,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -5932,6 +8281,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -5953,6 +8318,19 @@
    "target": "b2-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -5974,6 +8352,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 8 oz potatoes · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -5996,6 +8390,22 @@
    "target": "b2-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6009,7 +8419,20 @@
    ],
    "target": "b2-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-06-07",
@@ -6034,6 +8457,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6061,6 +8500,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1 cup rice · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6087,6 +8542,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6114,6 +8585,19 @@
    "target": "b3-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · ½ cup rice · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6140,6 +8624,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 8 oz potatoes · ½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -6167,6 +8667,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6180,7 +8696,20 @@
    ],
    "target": "b3-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · ½ cup rice · 1 tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-06-14",
@@ -6205,6 +8734,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6232,6 +8777,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1 cup rice · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6258,6 +8819,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6285,6 +8862,19 @@
    "target": "b3-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · ½ cup rice · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6311,6 +8901,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 8 oz potatoes · ½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -6338,6 +8944,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6351,7 +8973,20 @@
    ],
    "target": "b3-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · ½ cup rice · 1 tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-06-21",
@@ -6376,6 +9011,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6403,6 +9054,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1 cup rice · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6429,6 +9096,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6456,6 +9139,19 @@
    "target": "b3-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · ½ cup rice · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6482,6 +9178,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 8 oz potatoes · ½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -6509,6 +9221,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6522,7 +9250,20 @@
    ],
    "target": "b3-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · ½ cup rice · 1 tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-06-28",
@@ -6547,6 +9288,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6574,6 +9331,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1 cup rice · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6600,6 +9373,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6627,6 +9416,19 @@
    "target": "b3-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · ½ cup rice · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6653,6 +9455,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 8 oz potatoes · ½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -6680,6 +9498,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6693,7 +9527,20 @@
    ],
    "target": "b3-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · ½ cup rice · 1 tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-07-05",
@@ -6718,6 +9565,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6745,6 +9608,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1 cup rice · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6771,6 +9650,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6798,6 +9693,19 @@
    "target": "b3-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · ½ cup rice · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6824,6 +9732,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 8 oz potatoes · ½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -6851,6 +9775,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6864,7 +9804,20 @@
    ],
    "target": "b3-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · ½ cup rice · 1 tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-07-12",
@@ -6884,6 +9837,23 @@
    "target": "b3-dl-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana + 1 tbsp honey"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2 cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 16 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6905,6 +9875,23 @@
    "target": "b3-dl-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana + 1 tbsp honey"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2 cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 2 cups rice · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6925,6 +9912,23 @@
    "target": "b3-dl-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana + 1 tbsp honey"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2 cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 16 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6945,6 +9949,19 @@
    "target": "b3-dl-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 2 cups rice · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6965,6 +9982,23 @@
    "target": "b3-dl-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana + 1 tbsp honey"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2 cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 16 oz potatoes · ½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -6986,6 +10020,23 @@
    "target": "b3-dl-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana + 1 tbsp honey"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2 cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 16 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -6999,7 +10050,20 @@
    ],
    "target": "b3-dl-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 2 cups rice · 1 tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-07-19",
@@ -7024,6 +10088,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -7051,6 +10131,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1 cup rice · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -7077,6 +10173,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -7104,6 +10216,19 @@
    "target": "b3-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · ½ cup rice · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -7130,6 +10255,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 8 oz potatoes · ½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -7157,6 +10298,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -7170,7 +10327,20 @@
    ],
    "target": "b3-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · ½ cup rice · 1 tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-07-26",
@@ -7195,6 +10365,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -7222,6 +10408,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1 cup rice · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -7248,6 +10450,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -7275,6 +10493,19 @@
    "target": "b3-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · ½ cup rice · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -7301,6 +10532,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 8 oz potatoes · ½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -7328,6 +10575,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -7341,7 +10604,20 @@
    ],
    "target": "b3-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · ½ cup rice · 1 tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-08-02",
@@ -7366,6 +10642,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -7393,6 +10685,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1 cup rice · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -7419,6 +10727,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -7446,6 +10770,19 @@
    "target": "b3-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · ½ cup rice · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -7472,6 +10809,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 8 oz potatoes · ½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -7499,6 +10852,22 @@
    "target": "b3-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 8 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -7512,7 +10881,20 @@
    ],
    "target": "b3-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · ½ cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · ½ cup rice · 1 tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-08-09",
@@ -7537,6 +10919,22 @@
    "target": "rev-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -7564,6 +10962,22 @@
    "target": "rev-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 1½ cups rice · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -7590,6 +11004,22 @@
    "target": "rev-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -7617,6 +11047,19 @@
    "target": "rev-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -7643,6 +11086,22 @@
    "target": "rev-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 12 oz potatoes · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -7670,6 +11129,22 @@
    "target": "rev-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 12 oz sweet potato · 1 tbsp olive oil"
+    }
    ]
   },
   {
@@ -7683,7 +11158,20 @@
    ],
    "target": "rev-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "6 oz chicken · 1 cup rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1 cup rice · 1½ tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-08-16",
@@ -7703,6 +11191,22 @@
    "target": "dl35-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2 cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 16 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -7724,6 +11228,22 @@
    "target": "dl35-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2 cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 2 cups rice · 2 tbsp olive oil"
+    }
    ]
   },
   {
@@ -7744,6 +11264,22 @@
    "target": "dl35-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2 cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 16 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -7764,6 +11300,19 @@
    "target": "dl35-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1½ cups rice · 2 tbsp olive oil"
+    }
    ]
   },
   {
@@ -7784,6 +11333,22 @@
    "target": "dl35-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2 cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 16 oz potatoes · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -7805,6 +11370,22 @@
    "target": "dl35-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2 cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 16 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -7818,7 +11399,20 @@
    ],
    "target": "dl35-lo",
    "label": "Mandatory full rest",
-   "routines": []
+   "routines": [],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 1½ cups rice · 2 tbsp olive oil"
+    }
+   ]
   },
   {
    "date": "2027-08-23",
@@ -7839,6 +11433,23 @@
    "target": "mt-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana + 1 tbsp honey"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2 cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 16 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -7860,6 +11471,23 @@
    "target": "mt-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana + 1 tbsp honey"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2 cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "7 oz chicken · 2 cups rice · 2 tbsp olive oil"
+    }
    ]
   },
   {
@@ -7881,6 +11509,23 @@
    "target": "mt-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana + 1 tbsp honey"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2 cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 16 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -7902,6 +11547,19 @@
    "target": "mt-lo",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 2 cups rice · 2 tbsp olive oil"
+    }
    ]
   },
   {
@@ -7923,6 +11581,23 @@
    "target": "mt-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana + 1 tbsp honey"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2 cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: steak and potatoes",
+     "add": "7 oz steak · 16 oz potatoes · 1½ tbsp olive oil"
+    }
    ]
   },
   {
@@ -7945,13 +11620,59 @@
    "target": "mt-hi",
    "routines": [
     0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM fuel"
+    },
+    {
+     "name": "Recovery bowl",
+     "add": "1 banana + 1 tbsp honey"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "4 oz chicken · 2 cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: salmon",
+     "add": "7 oz salmon · 16 oz sweet potato · 1½ tbsp olive oil"
+    }
    ]
   },
   {
    "date": "2027-08-29",
    "items": [],
    "target": "mt-lo",
-   "label": "Mandatory full rest · Plan complete!"
+   "label": "Mandatory full rest · Plan complete!",
+   "meals": [
+    {
+     "name": "Recovery bowl"
+    },
+    {
+     "name": "Afternoon anchor",
+     "add": "5 oz chicken · 1½ cups rice · ½ tbsp olive oil"
+    },
+    {
+     "name": "Dinner: chicken burrito bowl",
+     "add": "8 oz chicken · 2 cups rice · 2 tbsp olive oil"
+    }
+   ]
   }
- ]
+ ],
+ "food": {
+  "recipes": {
+   "Pre-AM fuel": "1 scoop whey in water + 1 large banana, 20–30 min before the AM session: about 35 g fast carbs and 25 g protein, counted in the day’s total.",
+   "Recovery bowl": "Within an hour after the AM session: 1 cup plain nonfat Greek yogurt, 1 scoop whey, 1 cup frozen wild blueberries, ½ cup dry oats, 1 tbsp ground flaxseed, 1 oz walnuts.",
+   "Afternoon anchor": "Chicken breast (cooked weight) and rice, with 2 cups broccoli or peppers. The amounts change with the day.",
+   "Dinner: salmon": "Wild salmon (cooked weight) and baked sweet potato, with the greens: 3 cups spinach or arugula and 1 cup cherry tomatoes, olive oil and vinegar.",
+   "Dinner: chicken burrito bowl": "Chicken breast (cooked weight) and rice with salsa, with the greens: 3 cups spinach or arugula and 1 cup cherry tomatoes, olive oil and vinegar.",
+   "Dinner: steak and potatoes": "Top sirloin (cooked weight, trimmed) and baked potatoes, with the greens: 3 cups spinach or arugula and 1 cup cherry tomatoes, olive oil and vinegar."
+  },
+  "notes": [
+   "Four meals: pre-AM fuel (high days only), the recovery bowl after the AM session, an afternoon anchor and a big dinner. Each day’s portions hit that day’s calories and protein, carbs and fat.",
+   "Weigh meat and starch cooked. Swap freely: chicken, salmon, steak or 93% lean turkey ounce for ounce; 1 cup rice = 8 oz potato or sweet potato.",
+   "Keep salmon at least twice a week. Dinners rotate: salmon Mon, Wed, Sat · chicken burrito bowl Tue, Thu, Sun · steak Fri.",
+   "Finish dinner 2–3 hours before bed. Creatine 5 g, vitamin D3, omega-3 and electrolytes daily."
+  ]
+ }
 }

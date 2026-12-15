@@ -127,9 +127,23 @@ describe('the 36-Week Clean-Sheet plan file', () => {
     expect(plan.targets['b2-lo'].notes).toEqual([])
     expect(plan.notes!.find((n) => n.title === 'Food')!.bullets.join(' ')).toContain('the scheduled 35 min swim and 30 min spin don’t reach it')
     expect(Object.keys(plan.workouts)).toEqual(['A', 'B', 'C', 'LabA', 'LabB', 'Flex', 'Up'])
-    // Pre-AM fuel only on high days.
-    expect(foodOn(plan, day('2026-12-21')).meals.map((m) => m.name)).toEqual(['Pre-AM fuel', 'Recovery bowl', 'Afternoon anchor', 'Big dinner'])
-    expect(foodOn(plan, day('2026-12-24')).meals.map((m) => m.name)).toEqual(['Recovery bowl', 'Afternoon anchor', 'Big dinner'])
+    // Each day's meals, sized to its targets: pre-AM fuel on high days only, and the dinner rotation.
+    const meals = (d: string) => foodOn(plan, day(d)).meals.map((m) => (m.add ? `${m.name} + ${m.add}` : m.name))
+    expect(meals('2026-12-21')).toEqual(['Pre-AM fuel', 'Recovery bowl', 'Afternoon anchor + 5 oz chicken · 1½ cups rice · ½ tbsp olive oil',
+      'Dinner: salmon + 7 oz salmon · 12 oz sweet potato · 1½ tbsp olive oil'])
+    expect(meals('2026-12-24')).toEqual(['Recovery bowl', 'Afternoon anchor + 7 oz chicken · ½ cup rice · ½ tbsp olive oil',
+      'Dinner: chicken burrito bowl + 8 oz chicken · 1 cup rice · 2 tbsp olive oil'])
+    expect(meals('2026-12-25')[3]).toBe('Dinner: steak and potatoes + 7 oz steak · 12 oz potatoes · 1½ tbsp olive oil')
+    expect(meals('2027-01-25')[1]).toBe('Recovery bowl + 1 banana + 1 tbsp honey') // diet-break carbs
+    expect(meals('2027-06-10')).toEqual(['Recovery bowl', 'Afternoon anchor + 6 oz chicken · ½ cup rice · ½ tbsp olive oil',
+      'Dinner: chicken burrito bowl + 8 oz chicken · ½ cup rice · 1 tbsp olive oil'])
+    // Every planned day has meals, and every meal has its ingredients.
+    for (const d of plan.days) if (d.target) {
+      const f = foodOn(plan, d)
+      expect(f.meals.length, d.date).toBeGreaterThanOrEqual(3)
+      for (const m of f.meals) expect(m.food, `${d.date} ${m.name}`).toBeTruthy()
+    }
+    expect(foodOn(plan, day('2026-12-21')).meals[1].food).toMatch(/^Within an hour after the AM session: 1 cup plain nonfat Greek yogurt, 1 scoop whey/)
   })
 
   it('gives each lifting and lab day its block’s doses', () => {
