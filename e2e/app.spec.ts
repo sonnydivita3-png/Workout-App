@@ -232,3 +232,65 @@ test('before the plan starts, Today says when it does', async ({ page }) => {
   await expect(page.getByText('48-Week Fat Loss, VO2max, Strength & Thoracic Spine Recomp starts Mon, Dec 14')).toBeVisible()
   await expect(page.getByText('In 9 days. Week 1 is on the Calendar tab.')).toBeVisible()
 })
+
+test('progression & auto-regulation: Ready to Progress badge, Progress Snapshot, and 1-tap Apply Modified Volume (-1/3 sets)', async ({ page }) => {
+  const errors = await open(page, '2026-12-15T08:00:00')
+
+  // Log today's check-in through the UI first so Zustand persists the hydrated store to durata-v2.
+  const ci = page.getByRole('region', { name: 'Daily check-in' })
+  await ci.getByRole('button', { name: /Daily check-in/ }).click()
+  await ci.getByLabel('Check-in weight').fill('219.2')
+  await ci.getByLabel('Back pain score').fill('3')
+
+  // Seed baseline pain=0 on Dec 13, elevated back_pain=3 on Dec 14, and 4x7 @ RIR 2 on Trap-bar deadlift from Dec 14.
+  await page.evaluate(() => {
+    const raw = JSON.parse(localStorage.getItem('durata-v2')!)
+    raw.state.daily_checkins['2026-12-13'] = { date: '2026-12-13', weight_lb: 220, back_pain: 0, updated_at: '2026-12-13T07:00:00Z' }
+    raw.state.daily_checkins['2026-12-14'] = { date: '2026-12-14', weight_lb: 219.5, back_pain: 3, updated_at: '2026-12-14T07:00:00Z' }
+    raw.state.weights['2026-12-13'] = 220
+    raw.state.weights['2026-12-14'] = 219.5
+    raw.state.set_logs = [1, 2, 3, 4].map((n) => ({
+      id: `2026-12-14|trap_bar_deadlift|${n}`,
+      workout_log_id: '2026-12-14',
+      date: '2026-12-14',
+      exercise_key: 'trap_bar_deadlift',
+      exercise_name: 'Trap-bar deadlift (high handles)',
+      set_number: n,
+      weight_lb: 225,
+      reps: 7,
+      rir: 2,
+      completed: true,
+      logged_at: '2026-12-14T08:00:00Z',
+    }))
+    localStorage.setItem('durata-v2', JSON.stringify(raw))
+  })
+  await page.reload()
+
+  // Spine/pain guardrail alert fires on Dec 15 with 1-tap Apply Modified Volume (-1/3 sets).
+  const alerts = page.getByRole('region', { name: 'Auto-regulation alerts' })
+  await expect(alerts.getByText('Spine / pain guardrail triggered')).toBeVisible()
+  await alerts.getByRole('button', { name: 'Apply Modified Volume (-1/3 sets)' }).click()
+  await expect(alerts.getByText('Modified volume active (-1/3 sets)')).toBeVisible()
+
+  // Upper A now reflects Modified volume (-1/3 sets) and reduces Incline DB press from 4 to 3 sets.
+  const upperA = page.getByRole('region', { name: 'Upper A · push' })
+  await expect(upperA.getByText(/Modified volume \(-1\/3 sets\)/)).toBeVisible()
+  await upperA.getByRole('button', { name: /Incline dumbbell press/ }).click()
+  await expect(upperA.getByText(/3 work sets \(from 4\)/)).toBeVisible()
+
+  // Navigate to Mon, Dec 14: Trap-bar deadlift shows "Ready to Progress (+load)" signal!
+  await page.getByRole('navigation', { name: 'This week' }).getByRole('button', { name: /Mon, Dec 14/ }).click()
+  await expect(page.getByRole('region', { name: 'Lower A · heavy' }).getByText('Ready to Progress (+load)')).toBeVisible()
+
+  // Weight tab shows Progress snapshot with 7-day avg weight and 20-min bike power W/kg after logging watts.
+  await tab(page, 'Weight').click()
+  const snap = page.getByRole('region', { name: 'Progress snapshot' })
+  await expect(snap.getByText('219.6 lb')).toBeVisible()
+  const bm = page.getByRole('region', { name: 'Benchmark logs' })
+  await bm.getByLabel('Benchmark type').selectOption('bike_20min_watts')
+  await bm.getByLabel('Benchmark value').fill('230')
+  await bm.getByRole('button', { name: 'Log' }).click()
+  await expect(snap.getByText('230 W')).toBeVisible()
+  await expect(snap.getByText(/2\.31 W\/kg/)).toBeVisible()
+  expect(errors).toEqual([])
+})

@@ -37,6 +37,7 @@ export function DaySummary({ plan, date }: { plan: Plan; date: string }) {
                 workoutKey: it.workout,
                 futureSwaps: blueprint.adaptations?.exercise_swaps,
                 adHocSwaps: log?.ad_hoc_swaps,
+                volumeModifiers: blueprint.adaptations?.volume_modifiers,
                 isDeload: !!week?.down,
               })
             : undefined

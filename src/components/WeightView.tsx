@@ -1,10 +1,12 @@
-import { useState } from 'react'
+import { useMemo, useState } from 'react'
 import { longDate, shortDate } from '../lib/dates'
 import { estimateCooperVo2max } from '../lib/history'
 import { weekOf } from '../lib/plan'
+import { analyzeCardioTrends, analyzeWeightTrend, evaluateAutoRegulationAlerts } from '../lib/progression'
 import { weekAverage } from '../lib/progress'
 import type { BenchmarkType } from '../lib/schema'
-import { usePlan, useStore } from '../lib/store'
+import { useActiveBlueprint, usePlan, useStore } from '../lib/store'
+import { AlertsBanner } from './AlertsBanner'
 import { card, input, sectionTitle } from './ui'
 
 const BENCHMARK_PRESETS: { type: BenchmarkType; label: string; metric: string; unit: string; placeholder: string }[] = [
@@ -20,10 +22,14 @@ const optNum = (t: string) => {
   return t.trim() !== '' && Number.isFinite(n) && n >= 0 ? n : undefined
 }
 
-/** Morning weigh-ins, weekly goals, and benchmark test logs (Cooper, 20-min bike watts, InBody, lift RMs). */
+/** Morning weigh-ins, rolling trends, VO2max/W/kg/Zone 2 progress snapshot, and benchmark logs. */
 export function WeightView({ today }: { today: string }) {
   const plan = usePlan()
+  const blueprint = useActiveBlueprint()
   const weights = useStore((s) => s.weights)
+  const dailyCheckins = useStore((s) => s.daily_checkins)
+  const workoutLogs = useStore((s) => s.workout_logs)
+  const setLogs = useStore((s) => s.set_logs)
   const benchmarks = useStore((s) => s.benchmark_logs)
   const setWeight = useStore((s) => s.setWeight)
   const addBenchmark = useStore((s) => s.addBenchmark)
@@ -47,14 +53,67 @@ export function WeightView({ today }: { today: string }) {
   const bmNum = optNum(bmVal)
   const cooperEst = bmType === 'cooper_12min' && bmNum != null ? estimateCooperVo2max(bmNum) : null
 
+  const weightTrend = useMemo(() => analyzeWeightTrend(dailyCheckins, today), [dailyCheckins, today])
+  const cardioTrends = useMemo(
+    () => analyzeCardioTrends(benchmarks, workoutLogs, dailyCheckins, { plan, blueprint, asOfDate: today }),
+    [benchmarks, workoutLogs, dailyCheckins, plan, blueprint, today],
+  )
+  const alerts = useMemo(
+    () => evaluateAutoRegulationAlerts({ setLogs, dailyCheckins, blueprint, plan, asOfDate: today }),
+    [setLogs, dailyCheckins, blueprint, plan, today],
+  )
+
   const week = weekOf(plan, today)
   const avg = week ? weekAverage(weights, week.start) : null
   const weeks = plan.weeks.filter((w) => w.goalLb != null)
   const recent = Object.entries(weights).sort((a, b) => b[0].localeCompare(a[0])).slice(0, 14)
 
+  const rateText = weightTrend.rateLbPerWeek14d != null
+    ? `${weightTrend.rateLbPerWeek14d > 0 ? '+' : ''}${weightTrend.rateLbPerWeek14d} lb/wk`
+    : '–'
+
   return (
     <div className="space-y-4">
       <h1 className="text-2xl">Weight & Benchmarks</h1>
+
+      <AlertsBanner alerts={alerts} />
+
+      <section className={card} aria-label="Progress snapshot">
+        <p className={sectionTitle}>Progress snapshot</p>
+        <div className="num grid grid-cols-2 gap-2.5">
+          <div className="rounded-2xl bg-neutral-100/70 p-3">
+            <p className="text-xs text-neutral-500">7-day avg weight</p>
+            <p className="mt-0.5 text-lg font-bold">{weightTrend.rolling7dAvg != null ? `${weightTrend.rolling7dAvg} lb` : '–'}</p>
+            <p className="text-xs text-neutral-500">14-day rate: {rateText}</p>
+          </div>
+          <div className="rounded-2xl bg-neutral-100/70 p-3">
+            <p className="text-xs text-neutral-500">Zone 2 this week</p>
+            <p className="mt-0.5 text-lg font-bold">{cardioTrends.weeklyZone2Minutes} min</p>
+            <p className="text-xs text-neutral-500">Aerobic base volume</p>
+          </div>
+          <div className="rounded-2xl bg-neutral-100/70 p-3">
+            <p className="text-xs text-neutral-500">Cooper VO2max</p>
+            <p className="mt-0.5 text-lg font-bold">
+              {cardioTrends.cooper.latest ? `${cardioTrends.cooper.latest.estVo2max}` : '–'}
+              {cardioTrends.cooper.latest && <span className="ml-1 text-xs font-normal text-neutral-500">ml/kg/min</span>}
+            </p>
+            <p className="text-xs text-neutral-500">
+              {cardioTrends.cooper.vo2maxDelta != null
+                ? `${cardioTrends.cooper.vo2maxDelta > 0 ? '+' : ''}${cardioTrends.cooper.vo2maxDelta} vs baseline`
+                : cardioTrends.cooper.latest ? `${cardioTrends.cooper.latest.miles} mi` : 'No test yet'}
+            </p>
+          </div>
+          <div className="rounded-2xl bg-neutral-100/70 p-3">
+            <p className="text-xs text-neutral-500">20-min bike power</p>
+            <p className="mt-0.5 text-lg font-bold">
+              {cardioTrends.bikePower.latest ? `${cardioTrends.bikePower.latest.watts} W` : '–'}
+            </p>
+            <p className="text-xs text-neutral-500">
+              {cardioTrends.bikePower.latest?.wPerKg != null ? `${cardioTrends.bikePower.latest.wPerKg} W/kg` : 'No test yet'}
+            </p>
+          </div>
+        </div>
+      </section>
 
       <section className={card}>
         <p className={sectionTitle}>Weigh in</p>

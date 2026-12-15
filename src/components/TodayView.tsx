@@ -1,9 +1,11 @@
-import { useState } from 'react'
+import { useMemo, useState } from 'react'
 import { daysBetween, dayNum, longDate } from '../lib/dates'
 import { STATE_DOT, STATE_LABEL } from '../lib/dayStyle'
 import { addDaysIso, dayOf, foodOn, phaseOf, routinesOn, targetOf, weekOf } from '../lib/plan'
+import { evaluateAutoRegulationAlerts } from '../lib/progression'
 import { dayState } from '../lib/progress'
 import { routineDone, useActiveBlueprint, usePlan, useStore, workoutLogToDayLog } from '../lib/store'
+import { AlertsBanner } from './AlertsBanner'
 import { DaySummary } from './DaySummary'
 import { FoodCard } from './FoodCard'
 import { ActivityCard, StrengthCard } from './ItemCards'
@@ -16,18 +18,21 @@ const optNum = (t: string, max: number) => {
   return t.trim() !== '' && Number.isFinite(n) && n >= 0 && n <= max ? n : undefined
 }
 
-/** One day of the plan: what to do, check-in, non-destructive day shifting, and workout logging. */
+/** One day of the plan: what to do, check-in, auto-regulation alerts, non-destructive day shifting, and workout logging. */
 export function TodayView({ date, setDate, today }: { date: string; setDate: (d: string) => void; today: string }) {
   const plan = usePlan()
   const blueprint = useActiveBlueprint()
   const workoutLogs = useStore((s) => s.workout_logs)
-  const checkin = useStore((s) => s.daily_checkins[date])
+  const setLogs = useStore((s) => s.set_logs)
+  const dailyCheckins = useStore((s) => s.daily_checkins)
+  const checkin = dailyCheckins[date]
   const toggleRoutineLog = useStore((s) => s.toggleRoutineLog)
   const setDayNote = useStore((s) => s.setDayNote)
   const finishWorkoutDay = useStore((s) => s.finishWorkoutDay)
   const upsertCheckin = useStore((s) => s.upsertCheckin)
   const shiftDay = useStore((s) => s.shiftDay)
   const removeDayShift = useStore((s) => s.removeDayShift)
+  const removeVolumeModifier = useStore((s) => s.removeVolumeModifier)
 
   const [shiftOpen, setShiftOpen] = useState(false)
   const [shiftTarget, setShiftTarget] = useState(addDaysIso(date, 1))
@@ -42,6 +47,12 @@ export function TodayView({ date, setDate, today }: { date: string; setDate: (d:
   const weekStart = week?.start ?? addDaysIso(date, -((new Date(`${date}T12:00:00`).getDay() + 6) % 7))
   const toRace = plan.race ? daysBetween(today, plan.race.date) : null
   const activeShift = blueprint.adaptations?.day_shifts.find((s) => s.from_date === date || s.to_date === date)
+  const activeVolMod = (blueprint.adaptations?.volume_modifiers ?? []).find((m) => m.week_start <= date && date <= m.week_end)
+
+  const alerts = useMemo(
+    () => evaluateAutoRegulationAlerts({ setLogs, dailyCheckins, blueprint, plan, asOfDate: date }),
+    [setLogs, dailyCheckins, blueprint, plan, date],
+  )
 
   const checkinSummary = checkin
     ? [
@@ -97,6 +108,11 @@ export function TodayView({ date, setDate, today }: { date: string; setDate: (d:
             Undo shift ({activeShift.from_date.slice(5)} ↔ {activeShift.to_date.slice(5)})
           </button>
         )}
+        {activeVolMod && !alerts.some((a) => a.id === 'pain_guardrail') && (
+          <button onClick={() => removeVolumeModifier(activeVolMod.id)} className="hit rounded-full bg-accent/15 px-3 py-1.5 text-xs font-medium text-accent-ink">
+            Undo -1/3 sets
+          </button>
+        )}
       </div>
 
       {!day ? (
@@ -129,6 +145,8 @@ export function TodayView({ date, setDate, today }: { date: string; setDate: (d:
               {plan.race.detail && <p className="text-sm opacity-80">{plan.race.detail}</p>}
             </div>
           )}
+
+          <AlertsBanner alerts={alerts} />
 
           <FoodCard target={target} {...foodOn(plan, day)} />
 

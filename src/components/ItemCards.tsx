@@ -3,6 +3,7 @@ import { getExercisePR, getLastSetsBefore } from '../lib/history'
 import { resolveExercisesForDay, type ResolvedExercise } from '../lib/importer'
 import { itemLabel, typeColor, typeDot } from '../lib/labels'
 import { weekOf, workoutOn, type Plan, type PlanItem } from '../lib/plan'
+import { checkDoubleProgression, detectLiftPlateau, getLastTimePerformance, getPrimaryExerciseKeys } from '../lib/progression'
 import { formatDuration, pace, parseDuration } from '../lib/progress'
 import type { WorkoutItemStatus } from '../lib/schema'
 import { setLogId, useActiveBlueprint, useStore } from '../lib/store'
@@ -82,8 +83,8 @@ export function ActivityCard(props: Props) {
 
 /**
  * Structured strength or mobility workout card:
- * - Resolves exercises with non-destructive `today` and `future` swaps + deload set counts.
- * - Shows canonical cross-program PR/e1RM & last-session weights by `exercise_key`.
+ * - Resolves exercises with non-destructive `today`/`future` swaps, deloads, and weekly volume modifiers.
+ * - Shows canonical cross-program PR/e1RM, Last Time (weight, reps, RIR), Double Progression, and Plateau signals.
  * - Mobile-first <=2-tap set logging (weight, reps, RIR, 1-tap set completion) + superset tracking.
  */
 export function StrengthCard(props: Props) {
@@ -107,13 +108,15 @@ export function StrengthCard(props: Props) {
     workoutKey: item.workout,
     futureSwaps: blueprint.adaptations?.exercise_swaps,
     adHocSwaps: workoutLog?.ad_hoc_swaps,
+    volumeModifiers: blueprint.adaptations?.volume_modifiers,
     isDeload: !!week?.down,
   })
+  const hasVolumeMod = exs.some((e) => e.volumeModified)
+  const primaryKeys = new Set(getPrimaryExerciseKeys(blueprint, plan))
   const allKeys = exs.map((e) => e.exercise_key)
   const completedMap = log.completed_exercises ?? {}
   const doneCount = exs.filter((e) => completedMap[e.exercise_key]).length
 
-  // Unique superset groups in this workout (e.g. SS-1, SS-2).
   const supersets = [...new Set(exs.map((e) => e.superset_group).filter((g): g is string => !!g))]
 
   const setMap = new Map(setLogs.filter((s) => s.date === date).map((s) => [s.id, s]))
@@ -123,7 +126,7 @@ export function StrengthCard(props: Props) {
     <section className={card} aria-label={item.title}>
       <StatusRow {...props} extra={
         <p className="num text-sm text-neutral-500">
-          {[workout.focus, version.label, week?.down ? 'Deload' : '', `${doneCount} of ${exs.length} exercises`].filter(Boolean).join(' · ')}
+          {[workout.focus, version.label, week?.down ? 'Deload' : '', hasVolumeMod ? 'Modified volume (-1/3 sets)' : '', `${doneCount} of ${exs.length} exercises`].filter(Boolean).join(' · ')}
         </p>
       } />
 
@@ -147,6 +150,17 @@ export function StrengthCard(props: Props) {
           const expanded = open === i
           const pr = getExercisePR(setLogs, e.exercise_key)
           const prevSets = getLastSetsBefore(setLogs, e.exercise_key, date)
+          const lastTime = getLastTimePerformance(setLogs, e.exercise_key, date)
+          const dp = checkDoubleProgression(setLogs, {
+            exerciseKey: e.exercise_key,
+            prescribedSets: e.sets,
+            prescription: e.prescription,
+            targetRir: e.target_rir,
+            asOfDate: date,
+          })
+          const plateau = primaryKeys.has(e.exercise_key)
+            ? detectLiftPlateau(setLogs, e.exercise_key, { asOfDate: date, stallGuidance: blueprint.auto_regulation_rules?.stalled_lift })
+            : { stalled: false, exercise_key: e.exercise_key, weeksStalled: 0 }
           const todaySets = Array.from({ length: e.sets }, (_, s) => setMap.get(setLogId(date, e.exercise_key, s + 1)))
           const hasLogged = todaySets.some((s) => s?.completed || s?.weight_lb != null || s?.reps != null)
 
@@ -164,16 +178,24 @@ export function StrengthCard(props: Props) {
                     <span className={`block text-sm ${isDone ? 'text-neutral-500' : 'font-medium text-neutral-900'}`}>
                       {e.name}
                     </span>
-                    <span className="num flex flex-wrap items-center gap-x-2 text-xs text-neutral-500">
+                    <span className="num flex flex-wrap items-center gap-x-2 gap-y-0.5 text-xs text-neutral-500">
                       {e.swapped && <span className="text-accent-ink">Swapped ({e.swapped.scope})</span>}
-                      {pr.bestE1rm != null && <span>PR e1RM {pr.bestE1rm} lb</span>}
-                      {prevSets[0]?.weight_lb != null && prevSets[0]?.reps != null && (
-                        <span>Last {prevSets[0].weight_lb}×{prevSets[0].reps}</span>
+                      {dp.ready && (
+                        <span className="rounded-full bg-accent/20 px-2 py-0.5 text-[11px] font-semibold text-accent-ink">
+                          {dp.signal}
+                        </span>
                       )}
+                      {plateau.stalled && (
+                        <span className="rounded-full bg-amber-50 px-2 py-0.5 text-[11px] font-semibold text-amber-700">
+                          Stalled {plateau.weeksStalled} wks
+                        </span>
+                      )}
+                      {pr.bestE1rm != null && <span>PR e1RM {pr.bestE1rm} lb</span>}
+                      {lastTime?.summary && <span>Last {lastTime.summary}</span>}
                     </span>
                   </span>
                   <span className="num flex shrink-0 items-center gap-1 text-sm text-neutral-500">
-                    {e.prescription}
+                    {e.volumeModified ? `${e.sets} sets` : e.prescription}
                     {hasLogged && <span className="h-1.5 w-1.5 rounded-full bg-accent" aria-label="weights logged" />}
                     <Chevron dir={expanded ? 'up' : 'down'} className="h-3.5 w-3.5" />
                   </span>
@@ -183,9 +205,14 @@ export function StrengthCard(props: Props) {
               {expanded && (
                 <div className="mt-2.5 space-y-2 pl-10">
                   {e.note && <p className="whitespace-pre-line text-xs leading-relaxed text-neutral-500">{e.note}</p>}
+                  {plateau.stalled && plateau.guidance && (
+                    <p className="rounded-xl bg-amber-50 px-2.5 py-1.5 text-xs text-amber-700">
+                      Plateau ({plateau.weeksStalled} wks): {plateau.guidance}
+                    </p>
+                  )}
                   <div className="flex items-center justify-between gap-2">
                     <span className="num text-[11px] font-medium uppercase tracking-wider text-neutral-400">
-                      {e.sets} work {e.sets === 1 ? 'set' : 'sets'}{e.target_rir && e.target_rir !== 'N/A' ? ` · Target RIR ${e.target_rir}` : ''}
+                      {e.sets} work {e.sets === 1 ? 'set' : 'sets'}{e.volumeModified ? ` (from ${e.volumeModified.originalSets})` : ''}{e.target_rir && e.target_rir !== 'N/A' ? ` · Target RIR ${e.target_rir}` : ''}
                     </span>
                     <button onClick={() => setSwapTarget(e)} className="hit rounded-full bg-neutral-100 px-2.5 py-1 text-xs font-medium text-neutral-700">
                       Swap
