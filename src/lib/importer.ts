@@ -10,6 +10,7 @@ import type {
   NormalizedWorkoutTemplate,
   ProgramBlueprint,
   ProgramStatus,
+  VolumeModifierOverride,
 } from './schema'
 
 const DATE_RE = /^\d{4}-\d{2}-\d{2}$/
@@ -727,6 +728,7 @@ export interface ResolvedExercise extends Exercise {
   exercise_key: string
   original_exercise_key: string
   swapped?: { scope: 'today' | 'future'; from_name: string }
+  volumeModified?: { factor: number; reason: string; originalSets: number }
 }
 
 /**
@@ -734,6 +736,7 @@ export interface ResolvedExercise extends Exercise {
  * 1. Non-destructive `future` swaps (only on `date >= swap.from_date` — past dates never change).
  * 2. Non-destructive `today` ad-hoc swaps (only on that exact `date`).
  * 3. Deload set count reduction when `isDeload` is true.
+ * 4. Active weekly volume modifier override (e.g. -1/3 sets for spine/pain guardrail).
  */
 export function resolveExercisesForDay(
   exercises: Exercise[],
@@ -742,10 +745,15 @@ export function resolveExercisesForDay(
     workoutKey?: string
     futureSwaps?: ExerciseSwapOverride[]
     adHocSwaps?: Record<string, AdHocSwap>
+    volumeModifiers?: VolumeModifierOverride[]
     isDeload?: boolean
   },
 ): ResolvedExercise[] {
-  const { date, workoutKey, futureSwaps = [], adHocSwaps = {}, isDeload = false } = opts
+  const { date, workoutKey, futureSwaps = [], adHocSwaps = {}, volumeModifiers = [], isDeload = false } = opts
+  const activeModifier = [...volumeModifiers]
+    .reverse()
+    .find((m) => m.week_start <= date && date <= m.week_end)
+
   return exercises.map((ex) => {
     const baseKey = ex.exercise_key || normalizeExerciseKey(ex.name)
     const baseCleanName = stripSupersetPrefix(ex.name)
@@ -768,7 +776,11 @@ export function resolveExercisesForDay(
         ? { scope: 'future' as const, toKey: future.to_exercise_key, toName: future.to_exercise_name, prescription: future.prescription, sets: future.sets }
         : null
 
-    const effectiveSets = isDeload && ex.deload_sets != null ? ex.deload_sets : (active?.sets ?? ex.sets)
+    const baseSets = isDeload && ex.deload_sets != null ? ex.deload_sets : (active?.sets ?? ex.sets)
+    const effectiveSets = activeModifier ? Math.max(1, Math.round(baseSets * activeModifier.factor)) : baseSets
+    const volumeModified = activeModifier && effectiveSets < baseSets
+      ? { factor: activeModifier.factor, reason: activeModifier.reason, originalSets: baseSets }
+      : undefined
 
     if (!active) {
       return {
@@ -776,6 +788,7 @@ export function resolveExercisesForDay(
         sets: effectiveSets,
         exercise_key: baseKey,
         original_exercise_key: baseKey,
+        ...(volumeModified ? { volumeModified } : {}),
       }
     }
 
@@ -788,6 +801,7 @@ export function resolveExercisesForDay(
       exercise_key: active.toKey,
       original_exercise_key: baseKey,
       swapped: { scope: active.scope, from_name: baseCleanName },
+      ...(volumeModified ? { volumeModified } : {}),
     }
   })
 }

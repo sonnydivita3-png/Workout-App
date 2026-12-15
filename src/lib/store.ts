@@ -4,7 +4,7 @@ import cut48wkRaw from '../../data/durata-cut-vo2max-spine-48wk.json'
 import recompRaw from '../plans/recomp-vo2max.json'
 import { normalizeExerciseKey } from './exercises'
 import { blueprintToPlan, importProgramJson } from './importer'
-import { workoutOn, type Plan } from './plan'
+import { addDaysIso, workoutOn, type Plan } from './plan'
 import type {
   BenchmarkLog,
   CanonicalExercise,
@@ -15,6 +15,7 @@ import type {
   ProgramBlueprint,
   ProgramStatus,
   SetLogEntry,
+  VolumeModifierOverride,
   WorkoutItemStatus,
   WorkoutLog,
 } from './schema'
@@ -109,6 +110,8 @@ export interface State {
   }) => void
   shiftDay: (params: { fromDate: string; toDate: string; mode: 'swap' | 'move' }) => void
   removeDayShift: (shiftId: string) => void
+  applyModifiedVolume: (weekStart: string, reason?: string, factor?: number) => void
+  removeVolumeModifier: (modifierId: string) => void
 
   // Workout & set logging actions (decoupled from program)
   logSet: (params: {
@@ -541,6 +544,41 @@ export const useStore = create<State>()(
           adaptations: {
             ...prog.adaptations,
             day_shifts: prog.adaptations.day_shifts.filter((sh) => sh.id !== shiftId),
+          },
+        }
+        return { programs: { ...s.programs, [prog.id]: nextProg } }
+      }),
+
+      applyModifiedVolume: (weekStart, reason = 'Spine/pain guardrail (-1/3 sets)', factor = 2 / 3) => set((s) => {
+        const prog = s.programs[s.activeProgramId]
+        if (!prog) return s
+        const modifier: VolumeModifierOverride = {
+          id: `vol-${weekStart}-${Date.now()}`,
+          week_start: weekStart,
+          week_end: addDaysIso(weekStart, 6),
+          factor,
+          reason,
+          created_at: new Date().toISOString(),
+        }
+        const existing = (prog.adaptations.volume_modifiers ?? []).filter((m) => m.week_start !== weekStart)
+        const nextProg: ProgramBlueprint = {
+          ...prog,
+          adaptations: {
+            ...prog.adaptations,
+            volume_modifiers: [...existing, modifier],
+          },
+        }
+        return { programs: { ...s.programs, [prog.id]: nextProg } }
+      }),
+
+      removeVolumeModifier: (modifierId) => set((s) => {
+        const prog = s.programs[s.activeProgramId]
+        if (!prog) return s
+        const nextProg: ProgramBlueprint = {
+          ...prog,
+          adaptations: {
+            ...prog.adaptations,
+            volume_modifiers: (prog.adaptations.volume_modifiers ?? []).filter((m) => m.id !== modifierId),
           },
         }
         return { programs: { ...s.programs, [prog.id]: nextProg } }

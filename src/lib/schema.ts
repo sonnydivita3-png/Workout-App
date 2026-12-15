@@ -156,9 +156,20 @@ export interface DayShiftOverride {
   created_at: string
 }
 
+export interface VolumeModifierOverride {
+  id: string
+  week_start: string
+  week_end: string
+  /** Multiplier applied to working sets (e.g. 2/3 for -1/3 sets). */
+  factor: number
+  reason: string
+  created_at: string
+}
+
 export interface ProgramAdaptations {
   exercise_swaps: ExerciseSwapOverride[]
   day_shifts: DayShiftOverride[]
+  volume_modifiers?: VolumeModifierOverride[]
 }
 
 export interface ProgramBlueprint {
