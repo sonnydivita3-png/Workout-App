@@ -1,7 +1,6 @@
 import { create } from 'zustand'
 import { createJSONStorage, persist } from 'zustand/middleware'
-import cut48wkRaw from '../../data/durata-cut-vo2max-spine-48wk.json'
-import recompRaw from '../plans/recomp-vo2max.json'
+import cleanSheetRaw from '../plans/clean-sheet-36wk.json'
 import { normalizeExerciseKey } from './exercises'
 import { blueprintToPlan, importProgramJson } from './importer'
 import { addDaysIso, workoutOn, type Plan } from './plan'
@@ -41,8 +40,10 @@ export interface DayLog {
 }
 
 export const STORE_KEY = 'durata-v2'
-export const DEFAULT_PROGRAM_ID = 'durata-cut-vo2max-spine-48wk-2026'
-export const RECOMP_PROGRAM_ID = 'recomp-vo2max-2027'
+/** The bundled program (src/plans/clean-sheet-36wk.json, written by scripts/make-clean-sheet-plan.py). */
+export const DEFAULT_PROGRAM_ID = 'clean-sheet-36wk-2027'
+/** Programs bundled by earlier versions and since retired: removed from saved data and backups (logs are kept). */
+export const RETIRED_PROGRAM_IDS = ['durata-cut-vo2max-spine-48wk-2026', 'recomp-vo2max-2027']
 
 export const logKey = (planId: string, date: string) => `${planId}|${date}`
 export const setLogId = (date: string, exerciseKey: string, setNumber: number) => `${date}|${exerciseKey}|${setNumber}`
@@ -52,22 +53,25 @@ function seedInitialData(): {
   programs: Record<string, ProgramBlueprint>
   activeProgramId: string
   defaultPlan: Plan
-  recompPlan: Plan
 } {
-  const cut = importProgramJson(cut48wkRaw, { status: 'active' })
-  if ('errors' in cut) throw new Error(`Seeded 48-week program is invalid: ${cut.errors.join('; ')}`)
-  const recomp = importProgramJson(recompRaw, { status: 'archived', existingExercises: cut.exercises })
-  if ('errors' in recomp) throw new Error(`Seeded 50-week program is invalid: ${recomp.errors.join('; ')}`)
+  const seed = importProgramJson(cleanSheetRaw, { status: 'active' })
+  if ('errors' in seed) throw new Error(`Bundled program is invalid: ${seed.errors.join('; ')}`)
   return {
-    exercises: recomp.exercises,
-    programs: {
-      [cut.blueprint.id]: cut.blueprint,
-      [recomp.blueprint.id]: recomp.blueprint,
-    },
-    activeProgramId: cut.blueprint.id,
-    defaultPlan: cut.plan,
-    recompPlan: recomp.plan,
+    exercises: seed.exercises,
+    programs: { [seed.blueprint.id]: seed.blueprint },
+    activeProgramId: seed.blueprint.id,
+    defaultPlan: seed.plan,
   }
+}
+
+/** Drop retired bundled programs; the rest keep their status, except that only `activeId` is active. */
+function withoutRetired(programs: Record<string, ProgramBlueprint>, activeId: string): Record<string, ProgramBlueprint> {
+  const out: Record<string, ProgramBlueprint> = {}
+  for (const [id, bp] of Object.entries(programs)) {
+    if (RETIRED_PROGRAM_IDS.includes(id)) continue
+    out[id] = id === activeId ? { ...bp, status: 'active' } : bp.status === 'active' ? { ...bp, status: 'archived' } : bp
+  }
+  return out
 }
 
 const SEED = seedInitialData()
@@ -201,15 +205,19 @@ export function migrateSaved(saved: Record<string, unknown>, from: number): Part
   }
 
   // Already v4: ensure seeded programs & exercises are always present without overwriting user adaptations/status.
+  // v4 -> v5: the 36-week Clean-Sheet program replaces the retired bundled programs and becomes the active one.
   if (from >= 4 && saved.programs && typeof saved.programs === 'object') {
-    const programs = { ...(saved.programs as Record<string, ProgramBlueprint>) }
+    let programs = { ...(saved.programs as Record<string, ProgramBlueprint>) }
     for (const [id, bp] of Object.entries(SEED.programs)) {
       if (!programs[id]) programs[id] = { ...bp, status: 'archived' }
     }
     const exercises = { ...SEED.exercises, ...(saved.exercises as Record<string, CanonicalExercise> | undefined) }
-    const activeProgramId = typeof saved.activeProgramId === 'string' && programs[saved.activeProgramId]
-      ? saved.activeProgramId
-      : SEED.activeProgramId
+    const activeProgramId = from < 5
+      ? SEED.activeProgramId
+      : typeof saved.activeProgramId === 'string' && programs[saved.activeProgramId] && !RETIRED_PROGRAM_IDS.includes(saved.activeProgramId)
+        ? saved.activeProgramId
+        : SEED.activeProgramId
+    programs = withoutRetired(programs, activeProgramId)
     const daily_checkins = (saved.daily_checkins as Record<string, DailyCheckin> | undefined) ?? {}
     const weights: Record<string, number> = {}
     for (const [d, c] of Object.entries(daily_checkins)) {
@@ -765,12 +773,13 @@ export const useStore = create<State>()(
         for (const [date, c] of Object.entries(data.daily_checkins)) {
           if (c.weight_lb != null) weights[date] = c.weight_lb
         }
-        // Ensure seeded programs exist even if absent from backup.
-        const programs = { ...data.programs }
+        // Ensure seeded programs exist even if absent from backup; retired ones stay out.
+        const restored = { ...data.programs }
         for (const [id, bp] of Object.entries(SEED.programs)) {
-          if (!programs[id]) programs[id] = { ...bp, status: 'archived' }
+          if (!restored[id]) restored[id] = { ...bp, status: 'archived' }
         }
-        const activeProgramId = programs[data.activeProgramId] ? data.activeProgramId : SEED.activeProgramId
+        const activeProgramId = restored[data.activeProgramId] && !RETIRED_PROGRAM_IDS.includes(data.activeProgramId) ? data.activeProgramId : SEED.activeProgramId
+        const programs = withoutRetired(restored, activeProgramId)
         set({
           exercises: { ...SEED.exercises, ...data.exercises },
           programs,
@@ -799,7 +808,7 @@ export const useStore = create<State>()(
     }),
     {
       name: STORE_KEY,
-      version: 4,
+      version: 5,
       migrate: (saved, from) => migrateSaved((saved ?? {}) as Record<string, unknown>, from) as State,
       storage: createJSONStorage(() => localStorage),
       partialize: (s) => ({

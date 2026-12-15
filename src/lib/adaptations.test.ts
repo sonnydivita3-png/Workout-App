@@ -2,11 +2,12 @@ import { beforeEach, describe, expect, it } from 'vitest'
 import { getExerciseHistory } from './history'
 import { blueprintToPlan, resolveExercisesForDay } from './importer'
 import { dayOf, workoutOn } from './plan'
-import { DEFAULT_PROGRAM_ID, seededPrograms, useStore } from './store'
+import { FIXTURE_48WK_ID as DEFAULT_PROGRAM_ID, fixture48wk } from './fixtures/programs'
+import { useStore } from './store'
 
 describe('mid-plan adaptability: exercise swaps, day shifts, deload sets, check-ins & benchmarks', () => {
   beforeEach(() => {
-    const fresh = seededPrograms()
+    const fresh = { [DEFAULT_PROGRAM_ID]: fixture48wk() }
     useStore.setState({
       programs: {
         [DEFAULT_PROGRAM_ID]: { ...fresh[DEFAULT_PROGRAM_ID], adaptations: { exercise_swaps: [], day_shifts: [] } },

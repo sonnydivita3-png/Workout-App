@@ -1,19 +1,18 @@
 import { describe, expect, it } from 'vitest'
-import cut48wkRaw from '../../data/durata-cut-vo2max-spine-48wk.json'
-import recompRaw from '../plans/recomp-vo2max.json'
+import { FIXTURE_48WK_ID, FIXTURE_RECOMP_ID, legacyRecomp as recompRaw, normalized48wk as cut48wkRaw } from './fixtures/programs'
 import { blueprintToPlan, importProgramJson, validateNormalizedProgram } from './importer'
 import { addDaysIso, dayOf, foodOn, notesOn, phaseOf, routinesOn, workoutOn } from './plan'
 import { dayState } from './progress'
-import { DEFAULT_PROGRAM_ID, RECOMP_PROGRAM_ID, seededPrograms } from './store'
+import { DEFAULT_PROGRAM_ID, RETIRED_PROGRAM_IDS, seededPrograms } from './store'
 
-describe('JSON Program Importer & 48-week seed loader', () => {
-  it('validates and imports data/durata-cut-vo2max-spine-48wk.json with all 336 days and templates', () => {
+describe('JSON Program Importer & seed loader', () => {
+  it('validates and imports the normalized 48-week fixture with all 336 days and templates', () => {
     const res = importProgramJson(cut48wkRaw, { status: 'active' })
     expect('errors' in res).toBe(false)
     if ('errors' in res) return
 
     const { blueprint, exercises, plan } = res
-    expect(blueprint.id).toBe(DEFAULT_PROGRAM_ID)
+    expect(blueprint.id).toBe(FIXTURE_48WK_ID)
     expect(blueprint.version).toBe(1)
     expect(blueprint.status).toBe('active')
     expect(blueprint.duration_weeks).toBe(48)
@@ -118,7 +117,7 @@ describe('JSON Program Importer & 48-week seed loader', () => {
     const first = importProgramJson(recompRaw, { status: 'archived' })
     expect('blueprint' in first).toBe(true)
     if (!('blueprint' in first)) return
-    expect(first.blueprint.id).toBe(RECOMP_PROGRAM_ID)
+    expect(first.blueprint.id).toBe(FIXTURE_RECOMP_ID)
     expect(first.blueprint.version).toBe(1)
     expect(blueprintToPlan(first.blueprint).days).toHaveLength(350)
 
@@ -126,9 +125,10 @@ describe('JSON Program Importer & 48-week seed loader', () => {
     expect('blueprint' in second && second.blueprint.version).toBe(2)
   })
 
-  it('seeds the 48-week program as active and keeps the 50-week Recomp plan archived', () => {
+  it('seeds only the 36-week Clean-Sheet program, active; the retired programs are gone', () => {
     const programs = seededPrograms()
-    expect(programs[DEFAULT_PROGRAM_ID].status).toBe('active')
-    expect(programs[RECOMP_PROGRAM_ID].status).toBe('archived')
+    expect(Object.keys(programs)).toEqual([DEFAULT_PROGRAM_ID])
+    expect(programs[DEFAULT_PROGRAM_ID]).toMatchObject({ status: 'active', name: '36-Week Clean-Sheet', start_date: '2026-12-21', end_date: '2027-08-29' })
+    expect(RETIRED_PROGRAM_IDS).toEqual([FIXTURE_48WK_ID, FIXTURE_RECOMP_ID])
   })
 })

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import cut48wkRaw from '../../data/durata-cut-vo2max-spine-48wk.json'
+import cut48wkRaw from './fixtures/normalized-48wk.json'
 import { makeBackupV2, readBackup } from './backup'
 import { buildCoachingSnapshot } from './coachingExport'
 import { blueprintToPlan, importProgramJson } from './importer'
