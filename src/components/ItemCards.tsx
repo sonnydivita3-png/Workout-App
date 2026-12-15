@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { getExercisePR, getLastSetsBefore } from '../lib/history'
+import { estimate1_5MileVo2max, formatMmSs, getExercisePR, getLastSetsBefore, parseMmSs } from '../lib/history'
 import { resolveExercisesForDay, type ResolvedExercise } from '../lib/importer'
 import { itemLabel, typeColor, typeDot } from '../lib/labels'
 import { weekOf, workoutOn, type Plan, type PlanItem } from '../lib/plan'
@@ -59,6 +59,7 @@ export function ActivityCard(props: Props) {
   const [time, setTime] = useState(log.minutes != null ? formatDuration(log.minutes).replace(' min', '') : '')
   const save = (patch: Partial<WorkoutItemStatus>) => updateWorkoutItem(date, index, (l) => ({ ...l, ...patch, title: item.title, type: item.type }))
   const p = pace(log.miles ?? (log.status === 'done' ? item.miles : undefined), log.minutes)
+  if (item.benchmark) return <TimeTrialCard {...props} />
   return (
     <section className={card} aria-label={item.title}>
       <StatusRow {...props} />
@@ -77,6 +78,34 @@ export function ActivityCard(props: Props) {
           {p && <p className="num pb-2 text-sm text-neutral-500">{p}</p>}
         </div>
       )}
+    </section>
+  )
+}
+
+/** A timed test (2,000 m row, 1.5-mile run): the time box shows right away; a time marks it done and saves the benchmark. */
+function TimeTrialCard(props: Props) {
+  const { date, index, item, log } = props
+  const recordTimeTrial = useStore((s) => s.recordTimeTrial)
+  const saved = useStore((s) => s.benchmark_logs.find((b) => b.date === date && b.type === item.benchmark))
+  const [time, setTime] = useState(saved ? formatMmSs(saved.value) : log.minutes != null ? formatMmSs(log.minutes * 60) : '')
+  const seconds = parseMmSs(time)
+  const vo2 = item.benchmark === 'run_1_5mi' && seconds != null ? estimate1_5MileVo2max(seconds) : null
+  return (
+    <section className={card} aria-label={item.title}>
+      <StatusRow {...props} />
+      <div className="mt-3 flex items-end gap-3 pl-12">
+        <label className="w-28 text-xs text-neutral-500">Your time (m:ss)
+          <input inputMode="decimal" value={time} placeholder={item.benchmark === 'row_2k' ? '7:45' : '11:30'} aria-label={`${item.title} time`}
+            onChange={(e) => {
+              setTime(e.target.value)
+              const s = parseMmSs(e.target.value)
+              if (s != null && item.benchmark) recordTimeTrial(date, index, { title: item.title, type: item.type, benchmark: item.benchmark }, s)
+            }}
+            className={`${input} mt-1`} />
+        </label>
+        {vo2 != null && <p className="num pb-2 text-sm text-neutral-500">VO2max ≈ {vo2}</p>}
+        {saved && <p className="pb-2 text-xs text-neutral-400">Saved to benchmarks</p>}
+      </div>
     </section>
   )
 }

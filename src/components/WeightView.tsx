@@ -3,7 +3,7 @@ import { makeBackupV2, readBackup } from '../lib/backup'
 import { buildCoachingSnapshot } from '../lib/coachingExport'
 import { longDate, shortDate } from '../lib/dates'
 import { downloadJson, readJsonFile } from '../lib/download'
-import { estimateCooperVo2max } from '../lib/history'
+import { estimate1_5MileVo2max, estimateCooperVo2max, formatMmSs, parseMmSs } from '../lib/history'
 import { weekOf } from '../lib/plan'
 import { analyzeCardioTrends, analyzeWeightTrend, evaluateAutoRegulationAlerts } from '../lib/progression'
 import { weekAverage } from '../lib/progress'
@@ -13,6 +13,8 @@ import { AlertsBanner } from './AlertsBanner'
 import { card, input, sectionTitle } from './ui'
 
 const BENCHMARK_PRESETS: { type: BenchmarkType; label: string; metric: string; unit: string; placeholder: string }[] = [
+  { type: 'run_1_5mi', label: '1.5-mile run', metric: '1.5-mile run', unit: 'm:ss', placeholder: 'e.g. 11:30' },
+  { type: 'row_2k', label: '2,000 m row', metric: '2,000 m row', unit: 'm:ss', placeholder: 'e.g. 7:45' },
   { type: 'cooper_12min', label: 'Cooper 12-min run', metric: 'Cooper 12-min run', unit: 'miles', placeholder: 'e.g. 1.55' },
   { type: 'bike_20min_watts', label: '20-min bike power', metric: 'Bike 20-min power test', unit: 'watts', placeholder: 'e.g. 225' },
   { type: 'inbody', label: 'InBody scan', metric: 'Life Time InBody scan', unit: 'lb', placeholder: 'Weight (lb)' },
@@ -50,7 +52,7 @@ export function WeightView({ today }: { today: string }) {
   const valid = text.trim() !== '' && Number.isFinite(lb) && lb > 50 && lb < 700
 
   // Benchmark form state
-  const [bmType, setBmType] = useState<BenchmarkType>('cooper_12min')
+  const [bmType, setBmType] = useState<BenchmarkType>('run_1_5mi')
   const [bmDate, setBmDate] = useState(today)
   const [bmVal, setBmVal] = useState('')
   const [bmBf, setBmBf] = useState('')
@@ -59,8 +61,11 @@ export function WeightView({ today }: { today: string }) {
   const [bmHr, setBmHr] = useState('')
 
   const preset = BENCHMARK_PRESETS.find((p) => p.type === bmType) ?? BENCHMARK_PRESETS[0]
-  const bmNum = optNum(bmVal)
-  const cooperEst = bmType === 'cooper_12min' && bmNum != null ? estimateCooperVo2max(bmNum) : null
+  // Timed tests take m:ss and are stored in seconds.
+  const timed = bmType === 'run_1_5mi' || bmType === 'row_2k'
+  const bmNum = timed ? parseMmSs(bmVal) ?? undefined : optNum(bmVal)
+  const cooperEst = bmType === 'cooper_12min' && bmNum != null ? estimateCooperVo2max(bmNum)
+    : bmType === 'run_1_5mi' && bmNum != null ? estimate1_5MileVo2max(bmNum) : null
 
   const weightTrend = useMemo(() => analyzeWeightTrend(dailyCheckins, today), [dailyCheckins, today])
   const cardioTrends = useMemo(
@@ -161,7 +166,9 @@ export function WeightView({ today }: { today: string }) {
             <p className="text-xs text-neutral-500">
               {cardioTrends.cooper.vo2maxDelta != null
                 ? `${cardioTrends.cooper.vo2maxDelta > 0 ? '+' : ''}${cardioTrends.cooper.vo2maxDelta} vs baseline`
-                : cardioTrends.cooper.latest ? `${cardioTrends.cooper.latest.miles} mi` : 'No test yet'}
+                : cardioTrends.cooper.latest
+                  ? cardioTrends.cooper.latest.seconds != null ? `1.5 mi in ${formatMmSs(cardioTrends.cooper.latest.seconds)}` : `${cardioTrends.cooper.latest.miles} mi`
+                  : 'No test yet'}
             </p>
           </div>
           <div className="rounded-2xl bg-neutral-100/70 p-3">
@@ -234,7 +241,7 @@ export function WeightView({ today }: { today: string }) {
             type: bmType,
             metric: preset.metric,
             value: bmNum,
-            unit: preset.unit,
+            unit: timed ? 's' : preset.unit,
             ...(Object.keys(secondary).length ? { secondary } : {}),
           })
           setBmVal(''); setBmBf(''); setBmSmm(''); setBmWaist(''); setBmHr('')
@@ -295,7 +302,7 @@ export function WeightView({ today }: { today: string }) {
                   <div className="min-w-0">
                     <p className="font-medium">{b.metric}</p>
                     <p className="num text-xs text-neutral-500">
-                      {shortDate(b.date)} · <span className="font-semibold text-neutral-800">{b.value} {b.unit}</span>{extras ? ` · ${extras}` : ''}
+                      {shortDate(b.date)} · <span className="font-semibold text-neutral-800">{b.unit === 's' ? formatMmSs(b.value) : `${b.value} ${b.unit}`}</span>{extras ? ` · ${extras}` : ''}
                     </p>
                   </div>
                   <button onClick={() => deleteBenchmark(b.id)} aria-label={`Delete ${b.metric} on ${shortDate(b.date)}`} className="hit shrink-0 rounded-full px-2 text-xs text-red-600">

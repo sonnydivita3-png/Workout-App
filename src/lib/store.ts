@@ -2,8 +2,9 @@ import { create } from 'zustand'
 import { createJSONStorage, persist } from 'zustand/middleware'
 import cleanSheetRaw from '../plans/clean-sheet-36wk.json'
 import { normalizeExerciseKey } from './exercises'
+import { estimate1_5MileVo2max } from './history'
 import { blueprintToPlan, importProgramJson } from './importer'
-import { addDaysIso, workoutOn, type Plan } from './plan'
+import { addDaysIso, workoutOn, type Plan, type PlanItem } from './plan'
 import type {
   BenchmarkLog,
   CanonicalExercise,
@@ -171,6 +172,8 @@ export interface State {
   upsertCheckin: (date: string, patch: Partial<Omit<DailyCheckin, 'date' | 'updated_at'>>) => void
   setWeight: (date: string, lb: number | null) => void
   addBenchmark: (entry: Omit<BenchmarkLog, 'id'>) => void
+  /** Save a timed test from Today: marks the item done with its time and records (or replaces) that day's benchmark. */
+  recordTimeTrial: (date: string, itemIndex: number, item: { title: string; type: PlanItem['type']; benchmark: 'run_1_5mi' | 'row_2k' }, seconds: number) => void
   deleteBenchmark: (id: string) => void
 
   // Theme & backup restore
@@ -785,6 +788,21 @@ export const useStore = create<State>()(
           { ...entry, id: `bm-${entry.date}-${entry.type}-${Date.now()}` },
         ].sort((a, b) => b.date.localeCompare(a.date)),
       })),
+
+      recordTimeTrial: (date, itemIndex, item, seconds) => {
+        get().updateWorkoutItem(date, itemIndex, (l) => ({ ...l, status: 'done', minutes: Math.round(seconds / 6) / 10, title: item.title, type: item.type }))
+        const vo2 = item.benchmark === 'run_1_5mi' ? estimate1_5MileVo2max(seconds) : null
+        set((s) => ({
+          benchmark_logs: [
+            ...s.benchmark_logs.filter((b) => !(b.date === date && b.type === item.benchmark)),
+            {
+              id: `bm-${date}-${item.benchmark}`, date, type: item.benchmark,
+              metric: item.benchmark === 'run_1_5mi' ? '1.5-mile run' : '2,000 m row', value: seconds, unit: 's',
+              ...(vo2 != null ? { secondary: { est_vo2max: vo2 } } : {}),
+            },
+          ].sort((a, b) => b.date.localeCompare(a.date)),
+        }))
+      },
 
       deleteBenchmark: (id) => set((s) => ({
         benchmark_logs: s.benchmark_logs.filter((b) => b.id !== id),

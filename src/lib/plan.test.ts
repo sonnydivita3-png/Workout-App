@@ -37,6 +37,9 @@ describe('the 36-Week Clean-Sheet plan file', () => {
     expect(day('2026-12-17').items[0].detail).toBe('Test: hip thrust 6RM')
     expect(day('2026-12-18').items[0].detail).toBe('Light legs, fresh for Saturday')
     expect(titles('2026-12-19')).toEqual(['1.5-mile run test', 'Full flex'])
+    // Timed tests ask for the time on Today.
+    expect(plan.days.flatMap((d) => d.items.filter((i) => i.benchmark).map((i) => `${d.date} ${i.benchmark}`))).toEqual([
+      '2026-12-16 row_2k', '2026-12-19 run_1_5mi', '2027-03-09 row_2k', '2027-03-13 run_1_5mi', '2027-06-01 row_2k', '2027-06-05 run_1_5mi', '2027-08-24 row_2k', '2027-08-28 run_1_5mi'])
     expect(day('2026-12-20')).toMatchObject({ label: 'Mandatory full rest', items: [{ title: 'Walk' }] })
     expect([15, 16, 17, 18, 19, 20].map((d) => kcal(`2026-12-${d}`))).toEqual([2550, 2550, 2550, 2550, 2550, 2200])
     expect(plan.days.filter((d) => d.date < '2026-12-21').flatMap((d) => d.items).some((i) => i.optional)).toBe(false)

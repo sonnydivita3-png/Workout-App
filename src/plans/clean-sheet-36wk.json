@@ -1803,7 +1803,8 @@
      "type": "other",
      "title": "RowErg 2,000 m test",
      "detail": "time trial",
-     "note": "Fresh: log the time."
+     "note": "Fresh: log the time.",
+     "benchmark": "row_2k"
     },
     {
      "type": "mobility",
@@ -1914,7 +1915,8 @@
      "type": "run",
      "title": "1.5-mile run test",
      "detail": "time trial",
-     "note": "Log the time and VO2 estimate."
+     "note": "Log the time and VO2 estimate.",
+     "benchmark": "run_1_5mi"
     },
     {
      "type": "mobility",
@@ -5001,7 +5003,8 @@
      "type": "other",
      "title": "RowErg 2,000 m test",
      "detail": "time trial",
-     "note": "Log the time."
+     "note": "Log the time.",
+     "benchmark": "row_2k"
     },
     {
      "type": "mobility",
@@ -5146,7 +5149,8 @@
      "type": "run",
      "title": "1.5-mile run test",
      "detail": "time trial",
-     "note": "Log the time and VO2 estimate."
+     "note": "Log the time and VO2 estimate.",
+     "benchmark": "run_1_5mi"
     },
     {
      "type": "mobility",
@@ -8232,7 +8236,8 @@
      "type": "other",
      "title": "RowErg 2,000 m test",
      "detail": "time trial",
-     "note": "Log the time."
+     "note": "Log the time.",
+     "benchmark": "row_2k"
     },
     {
      "type": "mobility",
@@ -8377,7 +8382,8 @@
      "type": "run",
      "title": "1.5-mile run test",
      "detail": "time trial",
-     "note": "Log the time and VO2 estimate."
+     "note": "Log the time and VO2 estimate.",
+     "benchmark": "run_1_5mi"
     },
     {
      "type": "mobility",
@@ -11459,7 +11465,8 @@
      "type": "other",
      "title": "RowErg 2,000 m test",
      "detail": "time trial",
-     "note": "Log the time."
+     "note": "Log the time.",
+     "benchmark": "row_2k"
     },
     {
      "type": "mobility",
@@ -11607,7 +11614,8 @@
      "type": "run",
      "title": "1.5-mile run test",
      "detail": "time trial",
-     "note": "Log the time and VO2 estimate."
+     "note": "Log the time and VO2 estimate.",
+     "benchmark": "run_1_5mi"
     },
     {
      "type": "mobility",
