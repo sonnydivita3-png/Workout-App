@@ -23,21 +23,33 @@ describe('the 36-Week Clean-Sheet plan file', () => {
   it('has the launch week as printed: it starts Tue, Dec 15 after Monday’s heavy leg day', () => {
     expect(day('2026-12-14')).toEqual({ date: '2026-12-14', label: 'Heavy leg day, done before the plan', items: [] })
     expect(day('2026-12-15').items).toEqual([
-      { type: 'strength', title: 'Upper push/pull (no legs)', detail: 'Test: iso chest 8RM' },
-      { type: 'mobility', title: 'Spine lab A', minutes: 35, workout: 'LabA' },
+      { type: 'strength', title: 'Upper push/pull (no legs)', workout: 'Up', detail: 'Test: iso chest 8RM, iso row 8RM, max chin-ups' },
+      { type: 'mobility', title: 'Spine lab A', minutes: 25, workout: 'LabA' },
       { type: 'other', title: 'Z2 flush', minutes: 20, note: 'Easy, to respect Monday’s heavy leg day.' },
     ])
-    expect(titles('2026-12-16')).toEqual(['Z2 base', 'Spine lab B'])
-    expect(day('2026-12-16').items[0].minutes).toBe(45)
-    expect(titles('2026-12-17')).toEqual(['Strength B', 'RowErg 2,000 m test'])
-    expect(day('2026-12-17').items[0].detail).toBe('Test: hip thrust 6RM, iso row 8RM')
-    expect(day('2026-12-18').items[0].detail).toBe('Test: max chin-ups')
+    expect(workoutOn(plan, 'Up', '2026-12-15')!.version.exercises.map((e) => [e.name, e.prescription, e.sets])).toEqual([
+      ['Iso-lateral chest press', '2 WU + 3 × 8, to an 8RM', 3], ['Iso-lateral chest-supported row', '2 WU + 3 × 8, to an 8RM', 3],
+      ['Neutral-grip chin-up', '1 WU + 1 max + 1 back-off', 2], ['1-arm cable face pull to ER', '3 × 15 ea', 3]])
+    // The 2k row is done fresh on Wednesday, with no lifting.
+    expect(day('2026-12-16')).toMatchObject({ label: 'Fresh day (no lifting)' })
+    expect(titles('2026-12-16')).toEqual(['RowErg 2,000 m test', 'Spine lab B'])
+    expect(titles('2026-12-17')).toEqual(['Strength B', 'Z2 easy'])
+    expect(day('2026-12-17').items[0].detail).toBe('Test: hip thrust 6RM')
+    expect(day('2026-12-18').items[0].detail).toBe('Light legs, fresh for Saturday')
     expect(titles('2026-12-19')).toEqual(['1.5-mile run test', 'Full flex'])
     expect(day('2026-12-20')).toMatchObject({ label: 'Mandatory full rest', items: [{ title: 'Walk' }] })
-    expect([15, 16, 17, 18, 19, 20].map((d) => kcal(`2026-12-${d}`))).toEqual([2550, 2200, 2550, 2550, 2550, 2200])
+    expect([15, 16, 17, 18, 19, 20].map((d) => kcal(`2026-12-${d}`))).toEqual([2550, 2550, 2550, 2550, 2550, 2200])
     expect(plan.days.filter((d) => d.date < '2026-12-21').flatMap((d) => d.items).some((i) => i.optional)).toBe(false)
     expect(phaseOf(plan, '2026-12-15')!.name).toBe('Launch week')
     expect(weekOf(plan, '2026-12-15')).toBeUndefined()
+  })
+
+  it('starts every training day with the 15-min spine primer, but not Sunday', () => {
+    const on = (d: string) => routinesOn(plan, day(d)).map((r) => r.routine.name)
+    expect(plan.routines![0]).toMatchObject({ name: 'Spine primer', minutes: 15 })
+    expect(plan.routines![0].steps[0]).toBe('Row or bike, 5 min easy')
+    for (const d of ['2026-12-15', '2026-12-21', '2026-12-26', '2027-08-28']) expect(on(d), d).toEqual(['Spine primer'])
+    for (const d of ['2026-12-14', '2026-12-20', '2026-12-27', '2027-08-29']) expect(on(d), d).toEqual([])
   })
 
   it('has the 36 weeks, deloads, test weeks and weight goals as printed', () => {
@@ -49,7 +61,7 @@ describe('the 36-Week Clean-Sheet plan file', () => {
       195, 194.1, 193.2, 192.3, 191.4, 191.4, 190.5, 189.6, 188.7, 188.4, 188.4, 188.4])
     expect(phaseOf(plan, '2027-03-14')!.name).toBe('Block 1 · Engine & cut base')
     expect(phaseOf(plan, '2027-03-15')!.name).toBe('Block 2 · VO2max intensification')
-    expect(phaseOf(plan, '2027-06-07')!.name).toBe('Block 3 · Final shred & peak')
+    expect(phaseOf(plan, '2027-06-07')!.name).toBe('Block 3 · Final shred & maintain strength')
   })
 
   it('has the days as printed', () => {
@@ -106,6 +118,11 @@ describe('the 36-Week Clean-Sheet plan file', () => {
     expect(week('2027-08-23')).toEqual([2900, 2900, 2900, 2500, 2900, 2900, 2500]) // maintenance
     expect(plan.targets['b1-hi']).toMatchObject({ protein: 205, carbs: 255, fat: 75 })
     expect(plan.targets['b3-lo']).toMatchObject({ protein: 200, carbs: 145, fat: 65 })
+    // Weeks 34–36 now have macros too.
+    expect(plan.targets['rev-hi']).toMatchObject({ protein: 200, carbs: 260, fat: 70 })
+    expect(plan.targets['dl35-lo']).toMatchObject({ protein: 200, carbs: 225, fat: 75 })
+    expect(plan.targets['mt-hi']).toMatchObject({ protein: 200, carbs: 350, fat: 75 })
+    expect(plan.targets['b1-hi'].notes).toContain('PM session: +200 kcal of carbs only for 45+ min of moderate cardio (swim, spin or steep incline, RPE 4+). Walks and sauna add nothing.')
     // Pre-AM fuel only on high days.
     expect(foodOn(plan, day('2026-12-21')).meals.map((m) => m.name)).toEqual(['Pre-AM fuel', 'Recovery bowl', 'Afternoon anchor', 'Big dinner'])
     expect(foodOn(plan, day('2026-12-24')).meals.map((m) => m.name)).toEqual(['Recovery bowl', 'Afternoon anchor', 'Big dinner'])
@@ -135,7 +152,9 @@ describe('the 36-Week Clean-Sheet plan file', () => {
     expect(t('2026-12-21')).toContain('Baseline test numbers · launch week') // the leg press 6RM is logged Dec 21
     expect(t('2027-08-25')).toContain('Final benchmark numbers · week 36')
     expect(weekOf(plan, '2027-08-29')).toMatchObject({ number: 36 })
-    expect(routinesOn(plan, day('2026-12-21'))).toEqual([])
+    // Intervals carry RPE and pace or watt targets, not just heart rate.
+    expect(day('2027-03-16').items[0].note).toContain('RPE 8.5–9/10, ~105–110% of 2k watts')
+    expect(day('2027-06-12').items[0].note).toContain('~3k pace (1.5-mile test pace + 5–10 s/mi)')
   })
 })
 

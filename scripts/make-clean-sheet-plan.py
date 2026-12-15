@@ -32,14 +32,14 @@ for key, label, kcal, p, c, f in [
  ('b2-dl-hi', 'Deload high day', 2900, 200, 360, 70), ('b2-dl-lo', 'Deload low day', 2500, 200, 260, 70),
  ('b3-hi', 'Shred high day', 2250, 200, 215, 65), ('b3-lo', 'Shred low day', 1950, 200, 145, 65),
  ('b3-dl-hi', 'Deload high day (diet break)', 2800, 200, 355, 65), ('b3-dl-lo', 'Deload low day (diet break)', 2400, 200, 255, 65),
- ('rev-hi', 'Reverse diet high day', 2500, None, None, None), ('rev-lo', 'Reverse diet low day', 2150, None, None, None),
- ('dl35-hi', 'Deload high day', 2750, None, None, None), ('dl35-lo', 'Deload low day', 2400, None, None, None),
- ('mt-hi', 'Maintenance high day', 2900, None, None, None), ('mt-lo', 'Maintenance low day', 2500, None, None, None)]:
+ ('rev-hi', 'Reverse diet high day', 2500, 200, 260, 70), ('rev-lo', 'Reverse diet low day', 2150, 200, 175, 70),
+ ('dl35-hi', 'Deload high day', 2750, 200, 315, 75), ('dl35-lo', 'Deload low day', 2400, 200, 225, 75),
+ ('mt-hi', 'Maintenance high day', 2900, 200, 350, 75), ('mt-lo', 'Maintenance low day', 2500, 200, 250, 75)]:
     t = dict(label=label, kcal=kcal)
     for k, v in (('protein', p), ('carbs', c), ('fat', f)):
         if v is not None: t[k] = v
     T[key] = t
-PM_NOTE = 'PM session: +200 kcal, carbs only, and only if the PM session burns more than 350 kcal.'
+PM_NOTE = 'PM session: +200 kcal of carbs only for 45+ min of moderate cardio (swim, spin or steep incline, RPE 4+). Walks and sauna add nothing.'
 FUEL_NOTE = 'Pre-AM fuel on high days: 30–40 g fast carbs + 25 g whey, counted in the day’s total.'
 for k, t in T.items():
     t['notes'] = ([FUEL_NOTE] if k.endswith('-hi') else []) + ([PM_NOTE] if k in ('b1-hi', 'b1-lo', 'b2-hi', 'b2-lo', 'b3-hi', 'b3-lo') else [])
@@ -57,7 +57,7 @@ def lift(key, title, detail=None):
     it = dict(type='strength', title=title, workout=key)
     if detail: it['detail'] = detail
     return it
-def lab(key, title): return dict(type='mobility', title=title, minutes=35, workout=key)
+def lab(key, title, minutes=35): return dict(type='mobility', title=title, minutes=minutes, workout=key)
 def flex(detail=None):
     it = dict(type='mobility', title='Full flex', minutes=30, workout='Flex')
     if detail: it['detail'] = detail
@@ -84,20 +84,22 @@ PMS = [pm('hike', 'PM: walk 45–60 min'), pm('other', 'PM: swim + sauna', 35), 
 def tue_cond(n, b):
     if b == 1:
         sets = '3 × 8 min' if n <= 5 else '3 × 10 min'
-        return cond('other', 'Threshold', sets, 'RowErg, bike or incline @ 85–88% HR, 3 min easy between.')
+        rpe = 'RPE 7.5–8/10' if n <= 5 else 'RPE 8/10'
+        return cond('other', 'Threshold', sets, f'RowErg, bike or incline @ 85–88% HR, {rpe}, ~80–85% of 2k watts; 3 min easy between.')
     if b == 2:
         sets = '2 × 8 × 40/20 s' if n <= 17 else '3 × 8 × 40/20 s'
-        return cond('other', 'Erg VO2', sets, '40 s hard / 20 s easy @ 90–95% HR, 4 min easy between sets.')
-    return cond('other', 'Erg VO2', '3 × 6 min', '@ 88–92% HR, 3 min easy between.')
+        rpe = 'RPE 8.5–9/10' if n <= 17 else 'RPE 9/10'
+        return cond('other', 'Erg VO2', sets, f'40 s hard / 20 s easy @ 90–95% HR, {rpe}, ~105–110% of 2k watts; 4 min easy between sets.')
+    return cond('other', 'Erg VO2', '3 × 6 min', '@ 88–92% HR, RPE 8.5/10, ~90–95% of 2k watts; 3 min easy between.')
 def sat_cond(n, b):
     if b == 1:
-        if n <= 5: return cond('run', 'Incline VO2', '5 × 3 min', '4–8% grade @ 90–93% HR, 3 min walk between.')
-        return cond('run', 'Incline VO2', '4 × 4 min', '3–6% grade or flat Woodway @ 90–95% HR, 3 min easy between.')
+        if n <= 5: return cond('run', 'Incline VO2', '5 × 3 min', '4–8% grade @ 90–93% HR, RPE 8–8.5/10, ~3k–5k effort; 3 min walk between.')
+        return cond('run', 'Incline VO2', '4 × 4 min', '3–6% grade or flat Woodway @ 90–95% HR, RPE 8.5/10, ~5k effort; 3 min easy between.')
     if b == 2:
-        if n <= 17: return cond('run', 'Run VO2', '4 × 4 min', '@ 90–95% HR, 3 min jog between.')
-        return cond('run', 'Run VO2', '5 × 4 min', 'Woodway, track or hills @ 92–95% HR, 3 min jog between.')
-    return cond('run', 'Peak run', '6 × 3 min', '@ 93–97% HR, 2.5–3 min jog between; or 5 × 1,000 m.')
-def thu_base(b): return z2('Z2 base', {1: 60, 2: 70, 3: 60}[b], 'Incline, bike, row/bike or swim @ 65–75% HR.')
+        if n <= 17: return cond('run', 'Run VO2', '4 × 4 min', '@ 90–95% HR, RPE 8.5–9/10, ~5k pace (1.5-mile test pace + 15–20 s/mi); 3 min jog between.')
+        return cond('run', 'Run VO2', '5 × 4 min', 'Woodway, track or hills @ 92–95% HR, RPE 8.5–9/10, ~5k pace (1.5-mile test pace + 15–20 s/mi); 3 min jog between.')
+    return cond('run', 'Peak run', '6 × 3 min', '@ 93–97% HR, RPE 9/10, ~3k pace (1.5-mile test pace + 5–10 s/mi); 2.5–3 min jog between.')
+def thu_base(b): return z2('Z2 base', {1: 60, 2: 70, 3: 60}[b], 'Incline, bike, row/bike or swim @ 65–75% HR, RPE 3–4/10, conversational.')
 Z2_MIN = {1: 30, 2: 35, 3: 30}
 
 days = []
@@ -111,16 +113,16 @@ REST = 'Mandatory full rest'
 # Launch week: Mon, Dec 14's heavy leg day was done before the plan; spaced baseline tests Tue to Sat, no PM sessions.
 LAUNCH = D('2026-12-14')
 add(LAUNCH, [], None, 'Heavy leg day, done before the plan')
-for i, (items, tgt) in enumerate([
-    ([dict(type='strength', title='Upper push/pull (no legs)', detail='Test: iso chest 8RM'), lab('LabA', 'Spine lab A'),
-      z2('Z2 flush', 20, 'Easy, to respect Monday’s heavy leg day.')], 'b1-hi'),
-    ([z2('Z2 base', 45, 'Low impact. 48 h leg recovery buffer.'), lab('LabB', 'Spine lab B')], 'b1-lo'),
-    ([lift('B', 'Strength B', 'Test: hip thrust 6RM, iso row 8RM'), cond('other', 'RowErg 2,000 m test', 'time trial', 'Log the time.')], 'b1-hi'),
-    ([lift('C', 'Strength C', 'Test: max chin-ups'), finisher(20)], 'b1-hi'),
-    ([cond('run', '1.5-mile run test', 'time trial', 'Log the time and VO2 estimate.'), flex('+ InBody scan')], 'b1-hi'),
-    ([walk()], 'b1-lo'),
+for i, (items, tgt, label) in enumerate([
+    ([lift('Up', 'Upper push/pull (no legs)', 'Test: iso chest 8RM, iso row 8RM, max chin-ups'), lab('LabA', 'Spine lab A', 25),
+      z2('Z2 flush', 20, 'Easy, to respect Monday’s heavy leg day.')], 'b1-hi', None),
+    ([cond('other', 'RowErg 2,000 m test', 'time trial', 'Fresh: log the time.'), lab('LabB', 'Spine lab B')], 'b1-hi', 'Fresh day (no lifting)'),
+    ([lift('B', 'Strength B', 'Test: hip thrust 6RM'), z2('Z2 easy', 20)], 'b1-hi', None),
+    ([lift('C', 'Strength C', 'Light legs, fresh for Saturday'), finisher(20)], 'b1-hi', None),
+    ([cond('run', '1.5-mile run test', 'time trial', 'Log the time and VO2 estimate.'), flex('+ InBody scan')], 'b1-hi', None),
+    ([walk()], 'b1-lo', REST),
 ], start=1):
-    add(LAUNCH + dt.timedelta(days=i), items, tgt, REST if i == 6 else None)
+    add(LAUNCH + dt.timedelta(days=i), items, tgt, label)
 
 for n, kind, goal in W:
     mon = wk_start(n)
@@ -250,12 +252,27 @@ def clean(versions):
         for e in v['exercises']:
             if e.get('deload_sets') is None: e.pop('deload_sets', None)
     return versions
+LAUNCH_UP = dict(name='Upper push/pull (no legs)', short='Upper', focus='Tuesday', notes=[
+    '2 WU = two warm-up sets; work up to the 8RM across the work sets. Chin-ups: 1 warm-up set, 1 max set, 1 back-off set.'],
+  versions=[dict(label='Launch', start='2026-12-15', end='2026-12-15', exercises=[
+    dict(name='Iso-lateral chest press', prescription='2 WU + 3 × 8, to an 8RM', sets=3, exercise_key='iso_lateral_chest_press'),
+    dict(name='Iso-lateral chest-supported row', prescription='2 WU + 3 × 8, to an 8RM', sets=3, exercise_key='iso_lateral_chest_supported_row'),
+    dict(name='Neutral-grip chin-up', prescription='1 WU + 1 max + 1 back-off', sets=2, exercise_key='neutral_grip_chin_up'),
+    dict(name='1-arm cable face pull to ER', prescription='3 × 15 ea', sets=3, exercise_key='one_arm_face_pull_er')])])
+routines = [dict(name='Spine primer', minutes=15, when='Every AM, before the main work (20 min on Saturday)', start='2026-12-15', end='2027-08-29', steps=[
+  'Row or bike, 5 min easy', 'Wall thoracic flexion + left-rib breath, 2 × 5 breaths', 'LEFT-only open book, 1 × 8', 'Serratus wall slide, 2 × 8',
+  'Dead hang, 2 × 25 s', '90/90 hips 6 ea + glute bridge 10 + band pull-apart 15',
+  'Saturday adds 5 min: leg swings and A-marches, then a 12 min jog with 4 × 20 s strides'])]
+# The primer runs on every training day, not on the Sunday rest day or before the plan.
+for d in days:
+    if d['items']: d['routines'] = [0] if D(d['date']).weekday() != 6 else []
 workouts = {
+ 'Up': LAUNCH_UP,
  'A': dict(name='Strength A', short='Str A', focus='Monday · quad, push, pull', notes=[LIFT], versions=table(A)),
  'B': dict(name='Strength B', short='Str B', focus='Wednesday · hinge, row, incline', notes=[LIFT], versions=table(B)),
  'C': dict(name='Strength C', short='Str C', focus='Friday · unilateral, pull, arms, turf', notes=[LIFT], versions=table(C)),
- 'LabA': dict(name='Spine lab A', short='Lab A', focus='Tuesday · 35 min', notes=[SPINE], versions=clean(lab_table(LAB_A))),
- 'LabB': dict(name='Spine lab B', short='Lab B', focus='Thursday · 35 min', notes=[SPINE], versions=clean(lab_table(LAB_B))),
+ 'LabA': dict(name='Spine lab A', short='Lab A', focus='Tuesday', notes=[SPINE], versions=clean(lab_table(LAB_A))),
+ 'LabB': dict(name='Spine lab B', short='Lab B', focus='Thursday', notes=[SPINE], versions=clean(lab_table(LAB_B))),
  'Flex': dict(name='Full flex', short='Flex', focus='Saturday · 30 min', versions=clean(lab_table(FLEX))),
 }
 
@@ -269,19 +286,19 @@ for n, kind, goal in W:
 
 phases = [
  dict(name='Launch week', start='2026-12-14', end='2026-12-20',
-      summary='Starts Tue, Dec 15: upper-only push/pull after Monday’s heavy leg day, then spaced baseline tests Thu–Sat.'),
+      summary='Starts Tue, Dec 15: upper-only push/pull with the chest, row and chin-up tests after Monday’s heavy leg day, then a fresh 2k row Wednesday and spaced tests Thu and Sat.'),
  dict(name='Block 1 · Engine & cut base', start='2026-12-21', end='2027-03-14',
       summary='Baseline tests, iso-lateral full-body lifting (8–12 reps, 2 RIR), threshold and incline VO2. Steady ~1.3 lb a week.'),
  dict(name='Block 2 · VO2max intensification', start='2027-03-15', end='2027-06-06',
       summary='Heavy full-body (4 × 6–8, 1–2 RIR), erg 40/20s and run VO2max, 70-min Thursday Zone 2. Break 200 lb.'),
- dict(name='Block 3 · Final shred & peak', start='2027-06-07', end='2027-08-29',
-      summary='Peak strength (4 × 4–7), fast 6 × 3 min runs, ~0.9 lb a week. Reverse diet weeks 34–36, final benchmarks Aug 23–29.'),
+ dict(name='Block 3 · Final shred & maintain strength', start='2027-06-07', end='2027-08-29',
+      summary='Maintain strength (4 × 4–7), fast 6 × 3 min runs, ~0.9 lb a week. Reverse diet weeks 34–36, final benchmarks Aug 23–29.'),
 ]
 
 effort = [
- dict(term='Zone 2', meaning='65–75% of max heart rate, conversational.'),
- dict(term='Threshold', meaning='85–88% of max heart rate.'),
- dict(term='VO2', meaning='90–97% of max heart rate, by the session’s note.'),
+ dict(term='Zone 2', meaning='65–75% of max heart rate, RPE 3–4/10, conversational.'),
+ dict(term='Threshold', meaning='85–88% of max heart rate, RPE 7.5–8/10.'),
+ dict(term='VO2', meaning='Use the session’s RPE, watt or pace target first: heart rate lags on short reps.'),
  dict(term='RIR', meaning='Reps in reserve: stop that many reps short of failure.'),
  dict(term='PM', meaning='Optional 45–60 min fat-loss or recovery session. The day counts as done without it.'),
 ]
@@ -296,13 +313,13 @@ TESTS = ['Weight average: lb', 'Waist: in', 'Resting HR: bpm', 'Leg press 6RM: l
 def month(start, end, bullets): return dict(title='This month', start=start, end=end, bullets=bullets)
 notes = [
  dict(title='When to change the plan', start='2026-12-14', end='2027-08-29', bullets=CHANGE),
- dict(title='Every day', bullets=['AM (90–120 min): 15–20 min spine primer, the main work, then Zone 2 or the spine lab.',
+ dict(title='Every day', bullets=['AM (90–120 min): the 15-min spine primer (20 min on Saturday), the main work, then Zone 2 or the spine lab.',
    'PM (45–60 min): optional fat-loss or recovery session.', 'Sunday: mandatory full rest; an easy walk is fine.']),
  dict(title='Set up this week', start='2026-12-14', end='2026-12-20', bullets=[
    'Book a 3D Schroth or SEAS PT evaluation (50° R-thoracic + flat back)', 'Schedule a baseline InBody scan at Life Time Brookfield (Sat, Dec 19)',
    'HR strap or watch for intervals; log daily weight and lifts in Durata']),
- month('2026-12-14', '2027-01-03', ['Tue, Dec 15 (start): upper-only push/pull + spine lab A + 20 min easy Zone 2 flush, to respect Mon, Dec 14’s heavy leg day.',
-   'Dec 16–19: 48 h leg recovery Wednesday, then spaced baseline tests Thu–Sat. Leg press 6RM is logged fresh on Mon, Dec 21.',
+ month('2026-12-14', '2027-01-03', ['Tue, Dec 15 (start): upper-only push/pull with the iso chest and row 8RM and max chin-up tests, spine lab A (25 min) and a 20 min Zone 2 flush.',
+   'Wed, Dec 16: fresh 2,000 m row test and spine lab B, no lifting. Thu: hip thrust 6RM. Fri: light legs. Sat: 1.5-mile run test + InBody. Leg press 6RM is logged fresh on Mon, Dec 21.',
    'Dec 21 (week 1): full Block 1 rhythm begins. Holiday weeks stay normal: shift a day if needed, don’t drop it.']),
  month('2027-01-04', '2027-01-31', ['Weeks 2–5: build consistency on 3 × 8 min threshold and 5 × 3 min incline VO2. Add weight when all sets hit the top of the range at 2 RIR.',
    'Jan 25–31 (week 6): true deload + maintenance diet break. Expect the scale to hold flat around 214.6 lb.']),
@@ -321,11 +338,12 @@ notes = [
    'Use the week 36 InBody, 2k row, 1.5-mile run and 6/8RM numbers to set the next block.']),
  dict(title='Food', bullets=['Pre-AM fuel on high days (Mon, Tue, Wed, Fri, Sat): 30–40 g fast carbs + 25 g whey, counted in the day’s total.',
    'Then a recovery bowl, an afternoon anchor meal and a big dinner.', 'Creatine 5 g, vitamin D3, omega-3 and electrolytes daily.',
-   'PM sessions: +200 kcal of carbs, only if the PM session burns more than 350 kcal.']),
+   'PM sessions: +200 kcal of carbs only for 45+ min of moderate cardio (swim, spin or steep incline, RPE 4+). Walks and sauna add nothing.',
+   'Why 2,550 / 2,200: maintenance with the AM sessions alone is about 3,050 kcal at 220 lb, so the 2,450 average is a ~600 kcal daily deficit (~1.2 lb a week). Earlier 3,100–3,200 plans assumed lifting 7 days a week plus 5 PM sessions (~3,650).']),
 ]
 notes.append(dict(title='Baseline test numbers · launch week', start='2026-12-14', end='2026-12-21', bullets=[
-    'Weight average: lb', 'Waist: in', 'Resting HR: bpm', 'Iso chest 8RM (Tue): lb', 'Hip thrust 6RM (Thu): lb', 'Iso row 8RM (Thu): lb',
-    '2k row (Thu): time', 'Max chin-ups (Fri)', '1.5 mi / VO2 (Sat): time', 'Leg press 6RM (Mon, Dec 21): lb']))
+    'Weight average: lb', 'Waist: in', 'Resting HR: bpm', 'Iso chest 8RM (Tue): lb', 'Iso row 8RM (Tue): lb', 'Max chin-ups (Tue)',
+    '2k row (Wed): time', 'Hip thrust 6RM (Thu): lb', '1.5 mi / VO2 (Sat): time', 'Leg press 6RM (Mon, Dec 21): lb']))
 for n, kind, _ in W:
     if kind == 'T':
         s = wk_start(n)
@@ -340,9 +358,9 @@ for k, t in T.items(): t['meals'] = MEALS_HI if k.endswith('-hi') else MEALS_LO
 
 plan = {
  'format': 'durata-plan', 'version': 1, 'id': 'clean-sheet-36wk-2027', 'name': '36-Week Clean-Sheet',
- 'description': 'Launch week from Tue, Dec 15, 2026, then 36 weeks, Mon, Dec 21 to Sun, Aug 29, 2027, at Life Time Brookfield. Three blocks: engine & cut base, VO2max intensification, final shred & peak.',
+ 'description': 'Launch week from Tue, Dec 15, 2026, then 36 weeks, Mon, Dec 21 to Sun, Aug 29, 2027, at Life Time Brookfield. Three blocks: engine & cut base, VO2max intensification, final shred & maintain strength.',
  'start': '2026-12-14', 'end': '2027-08-29',
- 'phases': phases, 'weeks': weeks, 'targets': T, 'workouts': workouts,
+ 'phases': phases, 'weeks': weeks, 'targets': T, 'workouts': workouts, 'routines': routines,
  'effort': effort, 'notes': notes, 'days': days,
 }
 json.dump(plan, open(sys.argv[1], 'w'), ensure_ascii=False, indent=1)

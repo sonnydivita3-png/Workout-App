@@ -74,19 +74,26 @@ test('launch week and week structure: upper-only start, spaced baseline tests, S
   await expect(page.getByRole('region', { name: 'Z2 flush' })).toBeVisible()
   await expect(page.getByRole('region', { name: /^PM:/ })).toHaveCount(0)
 
-  // Thursday: Strength B with the hip thrust and row tests, and the 2,000 m row test.
-  await page.getByRole('navigation', { name: 'This week' }).getByRole('button', { name: /Thu, Dec 17/ }).click()
+  // Tuesday's upper session lists its tests and exercises; every training day starts with the spine primer.
+  await expect(page.getByRole('region', { name: 'Upper push/pull (no legs)' }).getByText('0 of 4 exercises', { exact: false })).toBeVisible()
+  await expect(page.getByRole('checkbox', { name: 'Spine primer done' })).toBeVisible()
+
+  // Wednesday: a fresh 2,000 m row test, no lifting. Thursday: Strength B with the hip thrust test.
+  await page.getByRole('navigation', { name: 'This week' }).getByRole('button', { name: /Wed, Dec 16/ }).click()
   await expect(page.getByRole('region', { name: 'RowErg 2,000 m test' })).toBeVisible()
-  await expect(page.getByText(/Test: hip thrust 6RM, iso row 8RM/)).toBeVisible()
+  await expect(page.getByText('Fresh day (no lifting)')).toBeVisible()
+  await page.getByRole('navigation', { name: 'This week' }).getByRole('button', { name: /Thu, Dec 17/ }).click()
+  await expect(page.getByText(/Test: hip thrust 6RM/)).toBeVisible()
 
   // Saturday: 1.5-mile run test + full flex with the InBody scan.
   await page.getByRole('navigation', { name: 'This week' }).getByRole('button', { name: /Sat, Dec 19/ }).click()
   await expect(page.getByRole('region', { name: '1.5-mile run test' })).toBeVisible()
   await expect(page.getByRole('region', { name: 'Full flex' })).toBeVisible()
 
-  // Sunday: mandatory full rest, low day.
+  // Sunday: mandatory full rest, low day, no spine primer.
   await page.getByRole('navigation', { name: 'This week' }).getByRole('button', { name: /Sun, Dec 20/ }).click()
   await expect(page.getByText('Mandatory full rest')).toBeVisible()
+  await expect(page.getByRole('checkbox', { name: 'Spine primer done' })).toHaveCount(0)
   await expect(page.getByRole('region', { name: 'Food' }).getByText(/2,200 kcal/)).toBeVisible()
 
   // Deload week 6: 2 work sets per lift, diet break 3,050 kcal, no PM sessions.

@@ -3,7 +3,7 @@
  "version": 1,
  "id": "clean-sheet-36wk-2027",
  "name": "36-Week Clean-Sheet",
- "description": "Launch week from Tue, Dec 15, 2026, then 36 weeks, Mon, Dec 21 to Sun, Aug 29, 2027, at Life Time Brookfield. Three blocks: engine & cut base, VO2max intensification, final shred & peak.",
+ "description": "Launch week from Tue, Dec 15, 2026, then 36 weeks, Mon, Dec 21 to Sun, Aug 29, 2027, at Life Time Brookfield. Three blocks: engine & cut base, VO2max intensification, final shred & maintain strength.",
  "start": "2026-12-14",
  "end": "2027-08-29",
  "phases": [
@@ -11,7 +11,7 @@
    "name": "Launch week",
    "start": "2026-12-14",
    "end": "2026-12-20",
-   "summary": "Starts Tue, Dec 15: upper-only push/pull after Monday’s heavy leg day, then spaced baseline tests Thu–Sat."
+   "summary": "Starts Tue, Dec 15: upper-only push/pull with the chest, row and chin-up tests after Monday’s heavy leg day, then a fresh 2k row Wednesday and spaced tests Thu and Sat."
   },
   {
    "name": "Block 1 · Engine & cut base",
@@ -26,10 +26,10 @@
    "summary": "Heavy full-body (4 × 6–8, 1–2 RIR), erg 40/20s and run VO2max, 70-min Thursday Zone 2. Break 200 lb."
   },
   {
-   "name": "Block 3 · Final shred & peak",
+   "name": "Block 3 · Final shred & maintain strength",
    "start": "2027-06-07",
    "end": "2027-08-29",
-   "summary": "Peak strength (4 × 4–7), fast 6 × 3 min runs, ~0.9 lb a week. Reverse diet weeks 34–36, final benchmarks Aug 23–29."
+   "summary": "Maintain strength (4 × 4–7), fast 6 × 3 min runs, ~0.9 lb a week. Reverse diet weeks 34–36, final benchmarks Aug 23–29."
   }
  ],
  "weeks": [
@@ -232,7 +232,7 @@
    "fat": 75,
    "notes": [
     "Pre-AM fuel on high days: 30–40 g fast carbs + 25 g whey, counted in the day’s total.",
-    "PM session: +200 kcal, carbs only, and only if the PM session burns more than 350 kcal."
+    "PM session: +200 kcal of carbs only for 45+ min of moderate cardio (swim, spin or steep incline, RPE 4+). Walks and sauna add nothing."
    ],
    "meals": [
     {
@@ -257,7 +257,7 @@
    "carbs": 170,
    "fat": 75,
    "notes": [
-    "PM session: +200 kcal, carbs only, and only if the PM session burns more than 350 kcal."
+    "PM session: +200 kcal of carbs only for 45+ min of moderate cardio (swim, spin or steep incline, RPE 4+). Walks and sauna add nothing."
    ],
    "meals": [
     {
@@ -323,7 +323,7 @@
    "fat": 70,
    "notes": [
     "Pre-AM fuel on high days: 30–40 g fast carbs + 25 g whey, counted in the day’s total.",
-    "PM session: +200 kcal, carbs only, and only if the PM session burns more than 350 kcal."
+    "PM session: +200 kcal of carbs only for 45+ min of moderate cardio (swim, spin or steep incline, RPE 4+). Walks and sauna add nothing."
    ],
    "meals": [
     {
@@ -348,7 +348,7 @@
    "carbs": 155,
    "fat": 70,
    "notes": [
-    "PM session: +200 kcal, carbs only, and only if the PM session burns more than 350 kcal."
+    "PM session: +200 kcal of carbs only for 45+ min of moderate cardio (swim, spin or steep incline, RPE 4+). Walks and sauna add nothing."
    ],
    "meals": [
     {
@@ -414,7 +414,7 @@
    "fat": 65,
    "notes": [
     "Pre-AM fuel on high days: 30–40 g fast carbs + 25 g whey, counted in the day’s total.",
-    "PM session: +200 kcal, carbs only, and only if the PM session burns more than 350 kcal."
+    "PM session: +200 kcal of carbs only for 45+ min of moderate cardio (swim, spin or steep incline, RPE 4+). Walks and sauna add nothing."
    ],
    "meals": [
     {
@@ -439,7 +439,7 @@
    "carbs": 145,
    "fat": 65,
    "notes": [
-    "PM session: +200 kcal, carbs only, and only if the PM session burns more than 350 kcal."
+    "PM session: +200 kcal of carbs only for 45+ min of moderate cardio (swim, spin or steep incline, RPE 4+). Walks and sauna add nothing."
    ],
    "meals": [
     {
@@ -500,6 +500,9 @@
   "rev-hi": {
    "label": "Reverse diet high day",
    "kcal": 2500,
+   "protein": 200,
+   "carbs": 260,
+   "fat": 70,
    "notes": [
     "Pre-AM fuel on high days: 30–40 g fast carbs + 25 g whey, counted in the day’s total."
    ],
@@ -522,6 +525,9 @@
   "rev-lo": {
    "label": "Reverse diet low day",
    "kcal": 2150,
+   "protein": 200,
+   "carbs": 175,
+   "fat": 70,
    "notes": [],
    "meals": [
     {
@@ -538,6 +544,9 @@
   "dl35-hi": {
    "label": "Deload high day",
    "kcal": 2750,
+   "protein": 200,
+   "carbs": 315,
+   "fat": 75,
    "notes": [
     "Pre-AM fuel on high days: 30–40 g fast carbs + 25 g whey, counted in the day’s total."
    ],
@@ -560,6 +569,9 @@
   "dl35-lo": {
    "label": "Deload low day",
    "kcal": 2400,
+   "protein": 200,
+   "carbs": 225,
+   "fat": 75,
    "notes": [],
    "meals": [
     {
@@ -576,6 +588,9 @@
   "mt-hi": {
    "label": "Maintenance high day",
    "kcal": 2900,
+   "protein": 200,
+   "carbs": 350,
+   "fat": 75,
    "notes": [
     "Pre-AM fuel on high days: 30–40 g fast carbs + 25 g whey, counted in the day’s total."
    ],
@@ -598,6 +613,9 @@
   "mt-lo": {
    "label": "Maintenance low day",
    "kcal": 2500,
+   "protein": 200,
+   "carbs": 250,
+   "fat": 75,
    "notes": [],
    "meals": [
     {
@@ -613,6 +631,47 @@
   }
  },
  "workouts": {
+  "Up": {
+   "name": "Upper push/pull (no legs)",
+   "short": "Upper",
+   "focus": "Tuesday",
+   "notes": [
+    "2 WU = two warm-up sets; work up to the 8RM across the work sets. Chin-ups: 1 warm-up set, 1 max set, 1 back-off set."
+   ],
+   "versions": [
+    {
+     "label": "Launch",
+     "start": "2026-12-15",
+     "end": "2026-12-15",
+     "exercises": [
+      {
+       "name": "Iso-lateral chest press",
+       "prescription": "2 WU + 3 × 8, to an 8RM",
+       "sets": 3,
+       "exercise_key": "iso_lateral_chest_press"
+      },
+      {
+       "name": "Iso-lateral chest-supported row",
+       "prescription": "2 WU + 3 × 8, to an 8RM",
+       "sets": 3,
+       "exercise_key": "iso_lateral_chest_supported_row"
+      },
+      {
+       "name": "Neutral-grip chin-up",
+       "prescription": "1 WU + 1 max + 1 back-off",
+       "sets": 2,
+       "exercise_key": "neutral_grip_chin_up"
+      },
+      {
+       "name": "1-arm cable face pull to ER",
+       "prescription": "3 × 15 ea",
+       "sets": 3,
+       "exercise_key": "one_arm_face_pull_er"
+      }
+     ]
+    }
+   ]
+  },
   "A": {
    "name": "Strength A",
    "short": "Str A",
@@ -1285,7 +1344,7 @@
   "LabA": {
    "name": "Spine lab A",
    "short": "Lab A",
-   "focus": "Tuesday · 35 min",
+   "focus": "Tuesday",
    "notes": [
     "Flat-back safe: no foam-roller thoracic extension, no right-side open-book cranking."
    ],
@@ -1424,7 +1483,7 @@
   "LabB": {
    "name": "Spine lab B",
    "short": "Lab B",
-   "focus": "Thursday · 35 min",
+   "focus": "Thursday",
    "notes": [
     "Flat-back safe: no foam-roller thoracic extension, no right-side open-book cranking."
    ],
@@ -1715,18 +1774,36 @@
    ]
   }
  },
+ "routines": [
+  {
+   "name": "Spine primer",
+   "minutes": 15,
+   "when": "Every AM, before the main work (20 min on Saturday)",
+   "start": "2026-12-15",
+   "end": "2027-08-29",
+   "steps": [
+    "Row or bike, 5 min easy",
+    "Wall thoracic flexion + left-rib breath, 2 × 5 breaths",
+    "LEFT-only open book, 1 × 8",
+    "Serratus wall slide, 2 × 8",
+    "Dead hang, 2 × 25 s",
+    "90/90 hips 6 ea + glute bridge 10 + band pull-apart 15",
+    "Saturday adds 5 min: leg swings and A-marches, then a 12 min jog with 4 × 20 s strides"
+   ]
+  }
+ ],
  "effort": [
   {
    "term": "Zone 2",
-   "meaning": "65–75% of max heart rate, conversational."
+   "meaning": "65–75% of max heart rate, RPE 3–4/10, conversational."
   },
   {
    "term": "Threshold",
-   "meaning": "85–88% of max heart rate."
+   "meaning": "85–88% of max heart rate, RPE 7.5–8/10."
   },
   {
    "term": "VO2",
-   "meaning": "90–97% of max heart rate, by the session’s note."
+   "meaning": "Use the session’s RPE, watt or pace target first: heart rate lags on short reps."
   },
   {
    "term": "RIR",
@@ -1752,7 +1829,7 @@
   {
    "title": "Every day",
    "bullets": [
-    "AM (90–120 min): 15–20 min spine primer, the main work, then Zone 2 or the spine lab.",
+    "AM (90–120 min): the 15-min spine primer (20 min on Saturday), the main work, then Zone 2 or the spine lab.",
     "PM (45–60 min): optional fat-loss or recovery session.",
     "Sunday: mandatory full rest; an easy walk is fine."
    ]
@@ -1772,8 +1849,8 @@
    "start": "2026-12-14",
    "end": "2027-01-03",
    "bullets": [
-    "Tue, Dec 15 (start): upper-only push/pull + spine lab A + 20 min easy Zone 2 flush, to respect Mon, Dec 14’s heavy leg day.",
-    "Dec 16–19: 48 h leg recovery Wednesday, then spaced baseline tests Thu–Sat. Leg press 6RM is logged fresh on Mon, Dec 21.",
+    "Tue, Dec 15 (start): upper-only push/pull with the iso chest and row 8RM and max chin-up tests, spine lab A (25 min) and a 20 min Zone 2 flush.",
+    "Wed, Dec 16: fresh 2,000 m row test and spine lab B, no lifting. Thu: hip thrust 6RM. Fri: light legs. Sat: 1.5-mile run test + InBody. Leg press 6RM is logged fresh on Mon, Dec 21.",
     "Dec 21 (week 1): full Block 1 rhythm begins. Holiday weeks stay normal: shift a day if needed, don’t drop it."
    ]
   },
@@ -1861,7 +1938,8 @@
     "Pre-AM fuel on high days (Mon, Tue, Wed, Fri, Sat): 30–40 g fast carbs + 25 g whey, counted in the day’s total.",
     "Then a recovery bowl, an afternoon anchor meal and a big dinner.",
     "Creatine 5 g, vitamin D3, omega-3 and electrolytes daily.",
-    "PM sessions: +200 kcal of carbs, only if the PM session burns more than 350 kcal."
+    "PM sessions: +200 kcal of carbs only for 45+ min of moderate cardio (swim, spin or steep incline, RPE 4+). Walks and sauna add nothing.",
+    "Why 2,550 / 2,200: maintenance with the AM sessions alone is about 3,050 kcal at 220 lb, so the 2,450 average is a ~600 kcal daily deficit (~1.2 lb a week). Earlier 3,100–3,200 plans assumed lifting 7 days a week plus 5 PM sessions (~3,650)."
    ]
   },
   {
@@ -1873,10 +1951,10 @@
     "Waist: in",
     "Resting HR: bpm",
     "Iso chest 8RM (Tue): lb",
+    "Iso row 8RM (Tue): lb",
+    "Max chin-ups (Tue)",
+    "2k row (Wed): time",
     "Hip thrust 6RM (Thu): lb",
-    "Iso row 8RM (Thu): lb",
-    "2k row (Thu): time",
-    "Max chin-ups (Fri)",
     "1.5 mi / VO2 (Sat): time",
     "Leg press 6RM (Mon, Dec 21): lb"
    ]
@@ -1946,12 +2024,13 @@
     {
      "type": "strength",
      "title": "Upper push/pull (no legs)",
-     "detail": "Test: iso chest 8RM"
+     "workout": "Up",
+     "detail": "Test: iso chest 8RM, iso row 8RM, max chin-ups"
     },
     {
      "type": "mobility",
      "title": "Spine lab A",
-     "minutes": 35,
+     "minutes": 25,
      "workout": "LabA"
     },
     {
@@ -1961,16 +2040,19 @@
      "note": "Easy, to respect Monday’s heavy leg day."
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2026-12-16",
    "items": [
     {
      "type": "other",
-     "title": "Z2 base",
-     "minutes": 45,
-     "note": "Low impact. 48 h leg recovery buffer."
+     "title": "RowErg 2,000 m test",
+     "detail": "time trial",
+     "note": "Fresh: log the time."
     },
     {
      "type": "mobility",
@@ -1979,7 +2061,11 @@
      "workout": "LabB"
     }
    ],
-   "target": "b1-lo"
+   "target": "b1-hi",
+   "label": "Fresh day (no lifting)",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2026-12-17",
@@ -1988,16 +2074,18 @@
      "type": "strength",
      "title": "Strength B",
      "workout": "B",
-     "detail": "Test: hip thrust 6RM, iso row 8RM"
+     "detail": "Test: hip thrust 6RM"
     },
     {
      "type": "other",
-     "title": "RowErg 2,000 m test",
-     "detail": "time trial",
-     "note": "Log the time."
+     "title": "Z2 easy",
+     "minutes": 20
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2026-12-18",
@@ -2006,7 +2094,7 @@
      "type": "strength",
      "title": "Strength C",
      "workout": "C",
-     "detail": "Test: max chin-ups"
+     "detail": "Light legs, fresh for Saturday"
     },
     {
      "type": "other",
@@ -2015,7 +2103,10 @@
      "note": "Post-lift Zone 2, low impact: incline, bike or row."
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2026-12-19",
@@ -2034,7 +2125,10 @@
      "detail": "+ InBody scan"
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2026-12-20",
@@ -2046,7 +2140,8 @@
     }
    ],
    "target": "b1-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2026-12-21",
@@ -2069,7 +2164,10 @@
      "optional": true
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2026-12-22",
@@ -2078,7 +2176,7 @@
      "type": "other",
      "title": "Threshold",
      "detail": "3 × 8 min",
-     "note": "RowErg, bike or incline @ 85–88% HR, 3 min easy between."
+     "note": "RowErg, bike or incline @ 85–88% HR, RPE 7.5–8/10, ~80–85% of 2k watts; 3 min easy between."
     },
     {
      "type": "mobility",
@@ -2093,7 +2191,10 @@
      "minutes": 35
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2026-12-23",
@@ -2116,7 +2217,10 @@
      "minutes": 45
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2026-12-24",
@@ -2125,7 +2229,7 @@
      "type": "other",
      "title": "Z2 base",
      "minutes": 60,
-     "note": "Incline, bike, row/bike or swim @ 65–75% HR."
+     "note": "Incline, bike, row/bike or swim @ 65–75% HR, RPE 3–4/10, conversational."
     },
     {
      "type": "mobility",
@@ -2140,7 +2244,10 @@
      "minutes": 30
     }
    ],
-   "target": "b1-lo"
+   "target": "b1-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2026-12-25",
@@ -2163,7 +2270,10 @@
      "minutes": 45
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2026-12-26",
@@ -2172,7 +2282,7 @@
      "type": "run",
      "title": "Incline VO2",
      "detail": "5 × 3 min",
-     "note": "4–8% grade @ 90–93% HR, 3 min walk between."
+     "note": "4–8% grade @ 90–93% HR, RPE 8–8.5/10, ~3k–5k effort; 3 min walk between."
     },
     {
      "type": "mobility",
@@ -2187,7 +2297,10 @@
      "minutes": 45
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2026-12-27",
@@ -2199,7 +2312,8 @@
     }
    ],
    "target": "b1-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2026-12-28",
@@ -2221,7 +2335,10 @@
      "optional": true
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2026-12-29",
@@ -2230,7 +2347,7 @@
      "type": "other",
      "title": "Threshold",
      "detail": "3 × 8 min",
-     "note": "RowErg, bike or incline @ 85–88% HR, 3 min easy between."
+     "note": "RowErg, bike or incline @ 85–88% HR, RPE 7.5–8/10, ~80–85% of 2k watts; 3 min easy between."
     },
     {
      "type": "mobility",
@@ -2245,7 +2362,10 @@
      "minutes": 35
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2026-12-30",
@@ -2268,7 +2388,10 @@
      "minutes": 45
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2026-12-31",
@@ -2277,7 +2400,7 @@
      "type": "other",
      "title": "Z2 base",
      "minutes": 60,
-     "note": "Incline, bike, row/bike or swim @ 65–75% HR."
+     "note": "Incline, bike, row/bike or swim @ 65–75% HR, RPE 3–4/10, conversational."
     },
     {
      "type": "mobility",
@@ -2292,7 +2415,10 @@
      "minutes": 30
     }
    ],
-   "target": "b1-lo"
+   "target": "b1-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-01-01",
@@ -2315,7 +2441,10 @@
      "minutes": 45
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-01-02",
@@ -2324,7 +2453,7 @@
      "type": "run",
      "title": "Incline VO2",
      "detail": "5 × 3 min",
-     "note": "4–8% grade @ 90–93% HR, 3 min walk between."
+     "note": "4–8% grade @ 90–93% HR, RPE 8–8.5/10, ~3k–5k effort; 3 min walk between."
     },
     {
      "type": "mobility",
@@ -2339,7 +2468,10 @@
      "minutes": 45
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-01-03",
@@ -2351,7 +2483,8 @@
     }
    ],
    "target": "b1-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-01-04",
@@ -2373,7 +2506,10 @@
      "optional": true
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-01-05",
@@ -2382,7 +2518,7 @@
      "type": "other",
      "title": "Threshold",
      "detail": "3 × 8 min",
-     "note": "RowErg, bike or incline @ 85–88% HR, 3 min easy between."
+     "note": "RowErg, bike or incline @ 85–88% HR, RPE 7.5–8/10, ~80–85% of 2k watts; 3 min easy between."
     },
     {
      "type": "mobility",
@@ -2397,7 +2533,10 @@
      "minutes": 35
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-01-06",
@@ -2420,7 +2559,10 @@
      "minutes": 45
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-01-07",
@@ -2429,7 +2571,7 @@
      "type": "other",
      "title": "Z2 base",
      "minutes": 60,
-     "note": "Incline, bike, row/bike or swim @ 65–75% HR."
+     "note": "Incline, bike, row/bike or swim @ 65–75% HR, RPE 3–4/10, conversational."
     },
     {
      "type": "mobility",
@@ -2444,7 +2586,10 @@
      "minutes": 30
     }
    ],
-   "target": "b1-lo"
+   "target": "b1-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-01-08",
@@ -2467,7 +2612,10 @@
      "minutes": 45
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-01-09",
@@ -2476,7 +2624,7 @@
      "type": "run",
      "title": "Incline VO2",
      "detail": "5 × 3 min",
-     "note": "4–8% grade @ 90–93% HR, 3 min walk between."
+     "note": "4–8% grade @ 90–93% HR, RPE 8–8.5/10, ~3k–5k effort; 3 min walk between."
     },
     {
      "type": "mobility",
@@ -2491,7 +2639,10 @@
      "minutes": 45
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-01-10",
@@ -2503,7 +2654,8 @@
     }
    ],
    "target": "b1-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-01-11",
@@ -2525,7 +2677,10 @@
      "optional": true
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-01-12",
@@ -2534,7 +2689,7 @@
      "type": "other",
      "title": "Threshold",
      "detail": "3 × 8 min",
-     "note": "RowErg, bike or incline @ 85–88% HR, 3 min easy between."
+     "note": "RowErg, bike or incline @ 85–88% HR, RPE 7.5–8/10, ~80–85% of 2k watts; 3 min easy between."
     },
     {
      "type": "mobility",
@@ -2549,7 +2704,10 @@
      "minutes": 35
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-01-13",
@@ -2572,7 +2730,10 @@
      "minutes": 45
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-01-14",
@@ -2581,7 +2742,7 @@
      "type": "other",
      "title": "Z2 base",
      "minutes": 60,
-     "note": "Incline, bike, row/bike or swim @ 65–75% HR."
+     "note": "Incline, bike, row/bike or swim @ 65–75% HR, RPE 3–4/10, conversational."
     },
     {
      "type": "mobility",
@@ -2596,7 +2757,10 @@
      "minutes": 30
     }
    ],
-   "target": "b1-lo"
+   "target": "b1-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-01-15",
@@ -2619,7 +2783,10 @@
      "minutes": 45
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-01-16",
@@ -2628,7 +2795,7 @@
      "type": "run",
      "title": "Incline VO2",
      "detail": "5 × 3 min",
-     "note": "4–8% grade @ 90–93% HR, 3 min walk between."
+     "note": "4–8% grade @ 90–93% HR, RPE 8–8.5/10, ~3k–5k effort; 3 min walk between."
     },
     {
      "type": "mobility",
@@ -2643,7 +2810,10 @@
      "minutes": 45
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-01-17",
@@ -2655,7 +2825,8 @@
     }
    ],
    "target": "b1-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-01-18",
@@ -2677,7 +2848,10 @@
      "optional": true
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-01-19",
@@ -2686,7 +2860,7 @@
      "type": "other",
      "title": "Threshold",
      "detail": "3 × 8 min",
-     "note": "RowErg, bike or incline @ 85–88% HR, 3 min easy between."
+     "note": "RowErg, bike or incline @ 85–88% HR, RPE 7.5–8/10, ~80–85% of 2k watts; 3 min easy between."
     },
     {
      "type": "mobility",
@@ -2701,7 +2875,10 @@
      "minutes": 35
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-01-20",
@@ -2724,7 +2901,10 @@
      "minutes": 45
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-01-21",
@@ -2733,7 +2913,7 @@
      "type": "other",
      "title": "Z2 base",
      "minutes": 60,
-     "note": "Incline, bike, row/bike or swim @ 65–75% HR."
+     "note": "Incline, bike, row/bike or swim @ 65–75% HR, RPE 3–4/10, conversational."
     },
     {
      "type": "mobility",
@@ -2748,7 +2928,10 @@
      "minutes": 30
     }
    ],
-   "target": "b1-lo"
+   "target": "b1-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-01-22",
@@ -2771,7 +2954,10 @@
      "minutes": 45
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-01-23",
@@ -2780,7 +2966,7 @@
      "type": "run",
      "title": "Incline VO2",
      "detail": "5 × 3 min",
-     "note": "4–8% grade @ 90–93% HR, 3 min walk between."
+     "note": "4–8% grade @ 90–93% HR, RPE 8–8.5/10, ~3k–5k effort; 3 min walk between."
     },
     {
      "type": "mobility",
@@ -2795,7 +2981,10 @@
      "minutes": 45
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-01-24",
@@ -2807,7 +2996,8 @@
     }
    ],
    "target": "b1-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-01-25",
@@ -2824,7 +3014,10 @@
      "minutes": 20
     }
    ],
-   "target": "b1-dl-hi"
+   "target": "b1-dl-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-01-26",
@@ -2842,7 +3035,10 @@
      "workout": "LabA"
     }
    ],
-   "target": "b1-dl-hi"
+   "target": "b1-dl-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-01-27",
@@ -2859,7 +3055,10 @@
      "minutes": 20
     }
    ],
-   "target": "b1-dl-hi"
+   "target": "b1-dl-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-01-28",
@@ -2876,7 +3075,10 @@
      "workout": "LabB"
     }
    ],
-   "target": "b1-dl-lo"
+   "target": "b1-dl-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-01-29",
@@ -2893,7 +3095,10 @@
      "minutes": 20
     }
    ],
-   "target": "b1-dl-hi"
+   "target": "b1-dl-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-01-30",
@@ -2911,7 +3116,10 @@
      "workout": "Flex"
     }
    ],
-   "target": "b1-dl-hi"
+   "target": "b1-dl-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-01-31",
@@ -2923,7 +3131,8 @@
     }
    ],
    "target": "b1-dl-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-02-01",
@@ -2945,7 +3154,10 @@
      "optional": true
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-02-02",
@@ -2954,7 +3166,7 @@
      "type": "other",
      "title": "Threshold",
      "detail": "3 × 10 min",
-     "note": "RowErg, bike or incline @ 85–88% HR, 3 min easy between."
+     "note": "RowErg, bike or incline @ 85–88% HR, RPE 8/10, ~80–85% of 2k watts; 3 min easy between."
     },
     {
      "type": "mobility",
@@ -2969,7 +3181,10 @@
      "minutes": 35
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-02-03",
@@ -2992,7 +3207,10 @@
      "minutes": 45
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-02-04",
@@ -3001,7 +3219,7 @@
      "type": "other",
      "title": "Z2 base",
      "minutes": 60,
-     "note": "Incline, bike, row/bike or swim @ 65–75% HR."
+     "note": "Incline, bike, row/bike or swim @ 65–75% HR, RPE 3–4/10, conversational."
     },
     {
      "type": "mobility",
@@ -3016,7 +3234,10 @@
      "minutes": 30
     }
    ],
-   "target": "b1-lo"
+   "target": "b1-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-02-05",
@@ -3039,7 +3260,10 @@
      "minutes": 45
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-02-06",
@@ -3048,7 +3272,7 @@
      "type": "run",
      "title": "Incline VO2",
      "detail": "4 × 4 min",
-     "note": "3–6% grade or flat Woodway @ 90–95% HR, 3 min easy between."
+     "note": "3–6% grade or flat Woodway @ 90–95% HR, RPE 8.5/10, ~5k effort; 3 min easy between."
     },
     {
      "type": "mobility",
@@ -3063,7 +3287,10 @@
      "minutes": 45
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-02-07",
@@ -3075,7 +3302,8 @@
     }
    ],
    "target": "b1-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-02-08",
@@ -3097,7 +3325,10 @@
      "optional": true
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-02-09",
@@ -3106,7 +3337,7 @@
      "type": "other",
      "title": "Threshold",
      "detail": "3 × 10 min",
-     "note": "RowErg, bike or incline @ 85–88% HR, 3 min easy between."
+     "note": "RowErg, bike or incline @ 85–88% HR, RPE 8/10, ~80–85% of 2k watts; 3 min easy between."
     },
     {
      "type": "mobility",
@@ -3121,7 +3352,10 @@
      "minutes": 35
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-02-10",
@@ -3144,7 +3378,10 @@
      "minutes": 45
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-02-11",
@@ -3153,7 +3390,7 @@
      "type": "other",
      "title": "Z2 base",
      "minutes": 60,
-     "note": "Incline, bike, row/bike or swim @ 65–75% HR."
+     "note": "Incline, bike, row/bike or swim @ 65–75% HR, RPE 3–4/10, conversational."
     },
     {
      "type": "mobility",
@@ -3168,7 +3405,10 @@
      "minutes": 30
     }
    ],
-   "target": "b1-lo"
+   "target": "b1-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-02-12",
@@ -3191,7 +3431,10 @@
      "minutes": 45
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-02-13",
@@ -3200,7 +3443,7 @@
      "type": "run",
      "title": "Incline VO2",
      "detail": "4 × 4 min",
-     "note": "3–6% grade or flat Woodway @ 90–95% HR, 3 min easy between."
+     "note": "3–6% grade or flat Woodway @ 90–95% HR, RPE 8.5/10, ~5k effort; 3 min easy between."
     },
     {
      "type": "mobility",
@@ -3215,7 +3458,10 @@
      "minutes": 45
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-02-14",
@@ -3227,7 +3473,8 @@
     }
    ],
    "target": "b1-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-02-15",
@@ -3249,7 +3496,10 @@
      "optional": true
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-02-16",
@@ -3258,7 +3508,7 @@
      "type": "other",
      "title": "Threshold",
      "detail": "3 × 10 min",
-     "note": "RowErg, bike or incline @ 85–88% HR, 3 min easy between."
+     "note": "RowErg, bike or incline @ 85–88% HR, RPE 8/10, ~80–85% of 2k watts; 3 min easy between."
     },
     {
      "type": "mobility",
@@ -3273,7 +3523,10 @@
      "minutes": 35
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-02-17",
@@ -3296,7 +3549,10 @@
      "minutes": 45
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-02-18",
@@ -3305,7 +3561,7 @@
      "type": "other",
      "title": "Z2 base",
      "minutes": 60,
-     "note": "Incline, bike, row/bike or swim @ 65–75% HR."
+     "note": "Incline, bike, row/bike or swim @ 65–75% HR, RPE 3–4/10, conversational."
     },
     {
      "type": "mobility",
@@ -3320,7 +3576,10 @@
      "minutes": 30
     }
    ],
-   "target": "b1-lo"
+   "target": "b1-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-02-19",
@@ -3343,7 +3602,10 @@
      "minutes": 45
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-02-20",
@@ -3352,7 +3614,7 @@
      "type": "run",
      "title": "Incline VO2",
      "detail": "4 × 4 min",
-     "note": "3–6% grade or flat Woodway @ 90–95% HR, 3 min easy between."
+     "note": "3–6% grade or flat Woodway @ 90–95% HR, RPE 8.5/10, ~5k effort; 3 min easy between."
     },
     {
      "type": "mobility",
@@ -3367,7 +3629,10 @@
      "minutes": 45
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-02-21",
@@ -3379,7 +3644,8 @@
     }
    ],
    "target": "b1-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-02-22",
@@ -3401,7 +3667,10 @@
      "optional": true
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-02-23",
@@ -3410,7 +3679,7 @@
      "type": "other",
      "title": "Threshold",
      "detail": "3 × 10 min",
-     "note": "RowErg, bike or incline @ 85–88% HR, 3 min easy between."
+     "note": "RowErg, bike or incline @ 85–88% HR, RPE 8/10, ~80–85% of 2k watts; 3 min easy between."
     },
     {
      "type": "mobility",
@@ -3425,7 +3694,10 @@
      "minutes": 35
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-02-24",
@@ -3448,7 +3720,10 @@
      "minutes": 45
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-02-25",
@@ -3457,7 +3732,7 @@
      "type": "other",
      "title": "Z2 base",
      "minutes": 60,
-     "note": "Incline, bike, row/bike or swim @ 65–75% HR."
+     "note": "Incline, bike, row/bike or swim @ 65–75% HR, RPE 3–4/10, conversational."
     },
     {
      "type": "mobility",
@@ -3472,7 +3747,10 @@
      "minutes": 30
     }
    ],
-   "target": "b1-lo"
+   "target": "b1-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-02-26",
@@ -3495,7 +3773,10 @@
      "minutes": 45
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-02-27",
@@ -3504,7 +3785,7 @@
      "type": "run",
      "title": "Incline VO2",
      "detail": "4 × 4 min",
-     "note": "3–6% grade or flat Woodway @ 90–95% HR, 3 min easy between."
+     "note": "3–6% grade or flat Woodway @ 90–95% HR, RPE 8.5/10, ~5k effort; 3 min easy between."
     },
     {
      "type": "mobility",
@@ -3519,7 +3800,10 @@
      "minutes": 45
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-02-28",
@@ -3531,7 +3815,8 @@
     }
    ],
    "target": "b1-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-03-01",
@@ -3548,7 +3833,10 @@
      "minutes": 20
     }
    ],
-   "target": "b1-dl-hi"
+   "target": "b1-dl-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-03-02",
@@ -3566,7 +3854,10 @@
      "workout": "LabA"
     }
    ],
-   "target": "b1-dl-hi"
+   "target": "b1-dl-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-03-03",
@@ -3583,7 +3874,10 @@
      "minutes": 20
     }
    ],
-   "target": "b1-dl-hi"
+   "target": "b1-dl-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-03-04",
@@ -3600,7 +3894,10 @@
      "workout": "LabB"
     }
    ],
-   "target": "b1-dl-lo"
+   "target": "b1-dl-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-03-05",
@@ -3617,7 +3914,10 @@
      "minutes": 20
     }
    ],
-   "target": "b1-dl-hi"
+   "target": "b1-dl-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-03-06",
@@ -3635,7 +3935,10 @@
      "workout": "Flex"
     }
    ],
-   "target": "b1-dl-hi"
+   "target": "b1-dl-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-03-07",
@@ -3647,7 +3950,8 @@
     }
    ],
    "target": "b1-dl-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-03-08",
@@ -3665,7 +3969,10 @@
      "note": "Post-lift Zone 2, low impact: incline, bike or row."
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-03-09",
@@ -3683,7 +3990,10 @@
      "workout": "LabA"
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-03-10",
@@ -3701,7 +4011,10 @@
      "note": "Post-lift Zone 2, low impact: incline, bike or row."
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-03-11",
@@ -3719,7 +4032,10 @@
      "workout": "LabB"
     }
    ],
-   "target": "b1-lo"
+   "target": "b1-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-03-12",
@@ -3737,7 +4053,10 @@
      "note": "Post-lift Zone 2, low impact: incline, bike or row."
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-03-13",
@@ -3756,7 +4075,10 @@
      "detail": "+ InBody scan"
     }
    ],
-   "target": "b1-hi"
+   "target": "b1-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-03-14",
@@ -3768,7 +4090,8 @@
     }
    ],
    "target": "b1-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-03-15",
@@ -3790,7 +4113,10 @@
      "optional": true
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-03-16",
@@ -3799,7 +4125,7 @@
      "type": "other",
      "title": "Erg VO2",
      "detail": "2 × 8 × 40/20 s",
-     "note": "40 s hard / 20 s easy @ 90–95% HR, 4 min easy between sets."
+     "note": "40 s hard / 20 s easy @ 90–95% HR, RPE 8.5–9/10, ~105–110% of 2k watts; 4 min easy between sets."
     },
     {
      "type": "mobility",
@@ -3814,7 +4140,10 @@
      "minutes": 35
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-03-17",
@@ -3837,7 +4166,10 @@
      "minutes": 45
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-03-18",
@@ -3846,7 +4178,7 @@
      "type": "other",
      "title": "Z2 base",
      "minutes": 70,
-     "note": "Incline, bike, row/bike or swim @ 65–75% HR."
+     "note": "Incline, bike, row/bike or swim @ 65–75% HR, RPE 3–4/10, conversational."
     },
     {
      "type": "mobility",
@@ -3861,7 +4193,10 @@
      "minutes": 30
     }
    ],
-   "target": "b2-lo"
+   "target": "b2-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-03-19",
@@ -3884,7 +4219,10 @@
      "minutes": 45
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-03-20",
@@ -3893,7 +4231,7 @@
      "type": "run",
      "title": "Run VO2",
      "detail": "4 × 4 min",
-     "note": "@ 90–95% HR, 3 min jog between."
+     "note": "@ 90–95% HR, RPE 8.5–9/10, ~5k pace (1.5-mile test pace + 15–20 s/mi); 3 min jog between."
     },
     {
      "type": "mobility",
@@ -3908,7 +4246,10 @@
      "minutes": 45
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-03-21",
@@ -3920,7 +4261,8 @@
     }
    ],
    "target": "b2-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-03-22",
@@ -3942,7 +4284,10 @@
      "optional": true
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-03-23",
@@ -3951,7 +4296,7 @@
      "type": "other",
      "title": "Erg VO2",
      "detail": "2 × 8 × 40/20 s",
-     "note": "40 s hard / 20 s easy @ 90–95% HR, 4 min easy between sets."
+     "note": "40 s hard / 20 s easy @ 90–95% HR, RPE 8.5–9/10, ~105–110% of 2k watts; 4 min easy between sets."
     },
     {
      "type": "mobility",
@@ -3966,7 +4311,10 @@
      "minutes": 35
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-03-24",
@@ -3989,7 +4337,10 @@
      "minutes": 45
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-03-25",
@@ -3998,7 +4349,7 @@
      "type": "other",
      "title": "Z2 base",
      "minutes": 70,
-     "note": "Incline, bike, row/bike or swim @ 65–75% HR."
+     "note": "Incline, bike, row/bike or swim @ 65–75% HR, RPE 3–4/10, conversational."
     },
     {
      "type": "mobility",
@@ -4013,7 +4364,10 @@
      "minutes": 30
     }
    ],
-   "target": "b2-lo"
+   "target": "b2-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-03-26",
@@ -4036,7 +4390,10 @@
      "minutes": 45
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-03-27",
@@ -4045,7 +4402,7 @@
      "type": "run",
      "title": "Run VO2",
      "detail": "4 × 4 min",
-     "note": "@ 90–95% HR, 3 min jog between."
+     "note": "@ 90–95% HR, RPE 8.5–9/10, ~5k pace (1.5-mile test pace + 15–20 s/mi); 3 min jog between."
     },
     {
      "type": "mobility",
@@ -4060,7 +4417,10 @@
      "minutes": 45
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-03-28",
@@ -4072,7 +4432,8 @@
     }
    ],
    "target": "b2-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-03-29",
@@ -4094,7 +4455,10 @@
      "optional": true
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-03-30",
@@ -4103,7 +4467,7 @@
      "type": "other",
      "title": "Erg VO2",
      "detail": "2 × 8 × 40/20 s",
-     "note": "40 s hard / 20 s easy @ 90–95% HR, 4 min easy between sets."
+     "note": "40 s hard / 20 s easy @ 90–95% HR, RPE 8.5–9/10, ~105–110% of 2k watts; 4 min easy between sets."
     },
     {
      "type": "mobility",
@@ -4118,7 +4482,10 @@
      "minutes": 35
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-03-31",
@@ -4141,7 +4508,10 @@
      "minutes": 45
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-04-01",
@@ -4150,7 +4520,7 @@
      "type": "other",
      "title": "Z2 base",
      "minutes": 70,
-     "note": "Incline, bike, row/bike or swim @ 65–75% HR."
+     "note": "Incline, bike, row/bike or swim @ 65–75% HR, RPE 3–4/10, conversational."
     },
     {
      "type": "mobility",
@@ -4165,7 +4535,10 @@
      "minutes": 30
     }
    ],
-   "target": "b2-lo"
+   "target": "b2-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-04-02",
@@ -4188,7 +4561,10 @@
      "minutes": 45
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-04-03",
@@ -4197,7 +4573,7 @@
      "type": "run",
      "title": "Run VO2",
      "detail": "4 × 4 min",
-     "note": "@ 90–95% HR, 3 min jog between."
+     "note": "@ 90–95% HR, RPE 8.5–9/10, ~5k pace (1.5-mile test pace + 15–20 s/mi); 3 min jog between."
     },
     {
      "type": "mobility",
@@ -4212,7 +4588,10 @@
      "minutes": 45
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-04-04",
@@ -4224,7 +4603,8 @@
     }
    ],
    "target": "b2-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-04-05",
@@ -4246,7 +4626,10 @@
      "optional": true
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-04-06",
@@ -4255,7 +4638,7 @@
      "type": "other",
      "title": "Erg VO2",
      "detail": "2 × 8 × 40/20 s",
-     "note": "40 s hard / 20 s easy @ 90–95% HR, 4 min easy between sets."
+     "note": "40 s hard / 20 s easy @ 90–95% HR, RPE 8.5–9/10, ~105–110% of 2k watts; 4 min easy between sets."
     },
     {
      "type": "mobility",
@@ -4270,7 +4653,10 @@
      "minutes": 35
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-04-07",
@@ -4293,7 +4679,10 @@
      "minutes": 45
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-04-08",
@@ -4302,7 +4691,7 @@
      "type": "other",
      "title": "Z2 base",
      "minutes": 70,
-     "note": "Incline, bike, row/bike or swim @ 65–75% HR."
+     "note": "Incline, bike, row/bike or swim @ 65–75% HR, RPE 3–4/10, conversational."
     },
     {
      "type": "mobility",
@@ -4317,7 +4706,10 @@
      "minutes": 30
     }
    ],
-   "target": "b2-lo"
+   "target": "b2-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-04-09",
@@ -4340,7 +4732,10 @@
      "minutes": 45
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-04-10",
@@ -4349,7 +4744,7 @@
      "type": "run",
      "title": "Run VO2",
      "detail": "4 × 4 min",
-     "note": "@ 90–95% HR, 3 min jog between."
+     "note": "@ 90–95% HR, RPE 8.5–9/10, ~5k pace (1.5-mile test pace + 15–20 s/mi); 3 min jog between."
     },
     {
      "type": "mobility",
@@ -4364,7 +4759,10 @@
      "minutes": 45
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-04-11",
@@ -4376,7 +4774,8 @@
     }
    ],
    "target": "b2-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-04-12",
@@ -4398,7 +4797,10 @@
      "optional": true
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-04-13",
@@ -4407,7 +4809,7 @@
      "type": "other",
      "title": "Erg VO2",
      "detail": "2 × 8 × 40/20 s",
-     "note": "40 s hard / 20 s easy @ 90–95% HR, 4 min easy between sets."
+     "note": "40 s hard / 20 s easy @ 90–95% HR, RPE 8.5–9/10, ~105–110% of 2k watts; 4 min easy between sets."
     },
     {
      "type": "mobility",
@@ -4422,7 +4824,10 @@
      "minutes": 35
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-04-14",
@@ -4445,7 +4850,10 @@
      "minutes": 45
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-04-15",
@@ -4454,7 +4862,7 @@
      "type": "other",
      "title": "Z2 base",
      "minutes": 70,
-     "note": "Incline, bike, row/bike or swim @ 65–75% HR."
+     "note": "Incline, bike, row/bike or swim @ 65–75% HR, RPE 3–4/10, conversational."
     },
     {
      "type": "mobility",
@@ -4469,7 +4877,10 @@
      "minutes": 30
     }
    ],
-   "target": "b2-lo"
+   "target": "b2-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-04-16",
@@ -4492,7 +4903,10 @@
      "minutes": 45
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-04-17",
@@ -4501,7 +4915,7 @@
      "type": "run",
      "title": "Run VO2",
      "detail": "4 × 4 min",
-     "note": "@ 90–95% HR, 3 min jog between."
+     "note": "@ 90–95% HR, RPE 8.5–9/10, ~5k pace (1.5-mile test pace + 15–20 s/mi); 3 min jog between."
     },
     {
      "type": "mobility",
@@ -4516,7 +4930,10 @@
      "minutes": 45
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-04-18",
@@ -4528,7 +4945,8 @@
     }
    ],
    "target": "b2-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-04-19",
@@ -4545,7 +4963,10 @@
      "minutes": 20
     }
    ],
-   "target": "b2-dl-hi"
+   "target": "b2-dl-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-04-20",
@@ -4563,7 +4984,10 @@
      "workout": "LabA"
     }
    ],
-   "target": "b2-dl-hi"
+   "target": "b2-dl-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-04-21",
@@ -4580,7 +5004,10 @@
      "minutes": 20
     }
    ],
-   "target": "b2-dl-hi"
+   "target": "b2-dl-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-04-22",
@@ -4597,7 +5024,10 @@
      "workout": "LabB"
     }
    ],
-   "target": "b2-dl-lo"
+   "target": "b2-dl-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-04-23",
@@ -4614,7 +5044,10 @@
      "minutes": 20
     }
    ],
-   "target": "b2-dl-hi"
+   "target": "b2-dl-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-04-24",
@@ -4632,7 +5065,10 @@
      "workout": "Flex"
     }
    ],
-   "target": "b2-dl-hi"
+   "target": "b2-dl-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-04-25",
@@ -4644,7 +5080,8 @@
     }
    ],
    "target": "b2-dl-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-04-26",
@@ -4666,7 +5103,10 @@
      "optional": true
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-04-27",
@@ -4675,7 +5115,7 @@
      "type": "other",
      "title": "Erg VO2",
      "detail": "3 × 8 × 40/20 s",
-     "note": "40 s hard / 20 s easy @ 90–95% HR, 4 min easy between sets."
+     "note": "40 s hard / 20 s easy @ 90–95% HR, RPE 9/10, ~105–110% of 2k watts; 4 min easy between sets."
     },
     {
      "type": "mobility",
@@ -4690,7 +5130,10 @@
      "minutes": 35
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-04-28",
@@ -4713,7 +5156,10 @@
      "minutes": 45
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-04-29",
@@ -4722,7 +5168,7 @@
      "type": "other",
      "title": "Z2 base",
      "minutes": 70,
-     "note": "Incline, bike, row/bike or swim @ 65–75% HR."
+     "note": "Incline, bike, row/bike or swim @ 65–75% HR, RPE 3–4/10, conversational."
     },
     {
      "type": "mobility",
@@ -4737,7 +5183,10 @@
      "minutes": 30
     }
    ],
-   "target": "b2-lo"
+   "target": "b2-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-04-30",
@@ -4760,7 +5209,10 @@
      "minutes": 45
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-05-01",
@@ -4769,7 +5221,7 @@
      "type": "run",
      "title": "Run VO2",
      "detail": "5 × 4 min",
-     "note": "Woodway, track or hills @ 92–95% HR, 3 min jog between."
+     "note": "Woodway, track or hills @ 92–95% HR, RPE 8.5–9/10, ~5k pace (1.5-mile test pace + 15–20 s/mi); 3 min jog between."
     },
     {
      "type": "mobility",
@@ -4784,7 +5236,10 @@
      "minutes": 45
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-05-02",
@@ -4796,7 +5251,8 @@
     }
    ],
    "target": "b2-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-05-03",
@@ -4818,7 +5274,10 @@
      "optional": true
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-05-04",
@@ -4827,7 +5286,7 @@
      "type": "other",
      "title": "Erg VO2",
      "detail": "3 × 8 × 40/20 s",
-     "note": "40 s hard / 20 s easy @ 90–95% HR, 4 min easy between sets."
+     "note": "40 s hard / 20 s easy @ 90–95% HR, RPE 9/10, ~105–110% of 2k watts; 4 min easy between sets."
     },
     {
      "type": "mobility",
@@ -4842,7 +5301,10 @@
      "minutes": 35
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-05-05",
@@ -4865,7 +5327,10 @@
      "minutes": 45
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-05-06",
@@ -4874,7 +5339,7 @@
      "type": "other",
      "title": "Z2 base",
      "minutes": 70,
-     "note": "Incline, bike, row/bike or swim @ 65–75% HR."
+     "note": "Incline, bike, row/bike or swim @ 65–75% HR, RPE 3–4/10, conversational."
     },
     {
      "type": "mobility",
@@ -4889,7 +5354,10 @@
      "minutes": 30
     }
    ],
-   "target": "b2-lo"
+   "target": "b2-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-05-07",
@@ -4912,7 +5380,10 @@
      "minutes": 45
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-05-08",
@@ -4921,7 +5392,7 @@
      "type": "run",
      "title": "Run VO2",
      "detail": "5 × 4 min",
-     "note": "Woodway, track or hills @ 92–95% HR, 3 min jog between."
+     "note": "Woodway, track or hills @ 92–95% HR, RPE 8.5–9/10, ~5k pace (1.5-mile test pace + 15–20 s/mi); 3 min jog between."
     },
     {
      "type": "mobility",
@@ -4936,7 +5407,10 @@
      "minutes": 45
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-05-09",
@@ -4948,7 +5422,8 @@
     }
    ],
    "target": "b2-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-05-10",
@@ -4970,7 +5445,10 @@
      "optional": true
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-05-11",
@@ -4979,7 +5457,7 @@
      "type": "other",
      "title": "Erg VO2",
      "detail": "3 × 8 × 40/20 s",
-     "note": "40 s hard / 20 s easy @ 90–95% HR, 4 min easy between sets."
+     "note": "40 s hard / 20 s easy @ 90–95% HR, RPE 9/10, ~105–110% of 2k watts; 4 min easy between sets."
     },
     {
      "type": "mobility",
@@ -4994,7 +5472,10 @@
      "minutes": 35
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-05-12",
@@ -5017,7 +5498,10 @@
      "minutes": 45
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-05-13",
@@ -5026,7 +5510,7 @@
      "type": "other",
      "title": "Z2 base",
      "minutes": 70,
-     "note": "Incline, bike, row/bike or swim @ 65–75% HR."
+     "note": "Incline, bike, row/bike or swim @ 65–75% HR, RPE 3–4/10, conversational."
     },
     {
      "type": "mobility",
@@ -5041,7 +5525,10 @@
      "minutes": 30
     }
    ],
-   "target": "b2-lo"
+   "target": "b2-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-05-14",
@@ -5064,7 +5551,10 @@
      "minutes": 45
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-05-15",
@@ -5073,7 +5563,7 @@
      "type": "run",
      "title": "Run VO2",
      "detail": "5 × 4 min",
-     "note": "Woodway, track or hills @ 92–95% HR, 3 min jog between."
+     "note": "Woodway, track or hills @ 92–95% HR, RPE 8.5–9/10, ~5k pace (1.5-mile test pace + 15–20 s/mi); 3 min jog between."
     },
     {
      "type": "mobility",
@@ -5088,7 +5578,10 @@
      "minutes": 45
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-05-16",
@@ -5100,7 +5593,8 @@
     }
    ],
    "target": "b2-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-05-17",
@@ -5122,7 +5616,10 @@
      "optional": true
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-05-18",
@@ -5131,7 +5628,7 @@
      "type": "other",
      "title": "Erg VO2",
      "detail": "3 × 8 × 40/20 s",
-     "note": "40 s hard / 20 s easy @ 90–95% HR, 4 min easy between sets."
+     "note": "40 s hard / 20 s easy @ 90–95% HR, RPE 9/10, ~105–110% of 2k watts; 4 min easy between sets."
     },
     {
      "type": "mobility",
@@ -5146,7 +5643,10 @@
      "minutes": 35
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-05-19",
@@ -5169,7 +5669,10 @@
      "minutes": 45
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-05-20",
@@ -5178,7 +5681,7 @@
      "type": "other",
      "title": "Z2 base",
      "minutes": 70,
-     "note": "Incline, bike, row/bike or swim @ 65–75% HR."
+     "note": "Incline, bike, row/bike or swim @ 65–75% HR, RPE 3–4/10, conversational."
     },
     {
      "type": "mobility",
@@ -5193,7 +5696,10 @@
      "minutes": 30
     }
    ],
-   "target": "b2-lo"
+   "target": "b2-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-05-21",
@@ -5216,7 +5722,10 @@
      "minutes": 45
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-05-22",
@@ -5225,7 +5734,7 @@
      "type": "run",
      "title": "Run VO2",
      "detail": "5 × 4 min",
-     "note": "Woodway, track or hills @ 92–95% HR, 3 min jog between."
+     "note": "Woodway, track or hills @ 92–95% HR, RPE 8.5–9/10, ~5k pace (1.5-mile test pace + 15–20 s/mi); 3 min jog between."
     },
     {
      "type": "mobility",
@@ -5240,7 +5749,10 @@
      "minutes": 45
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-05-23",
@@ -5252,7 +5764,8 @@
     }
    ],
    "target": "b2-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-05-24",
@@ -5269,7 +5782,10 @@
      "minutes": 20
     }
    ],
-   "target": "b2-dl-hi"
+   "target": "b2-dl-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-05-25",
@@ -5287,7 +5803,10 @@
      "workout": "LabA"
     }
    ],
-   "target": "b2-dl-hi"
+   "target": "b2-dl-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-05-26",
@@ -5304,7 +5823,10 @@
      "minutes": 20
     }
    ],
-   "target": "b2-dl-hi"
+   "target": "b2-dl-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-05-27",
@@ -5321,7 +5843,10 @@
      "workout": "LabB"
     }
    ],
-   "target": "b2-dl-lo"
+   "target": "b2-dl-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-05-28",
@@ -5338,7 +5863,10 @@
      "minutes": 20
     }
    ],
-   "target": "b2-dl-hi"
+   "target": "b2-dl-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-05-29",
@@ -5356,7 +5884,10 @@
      "workout": "Flex"
     }
    ],
-   "target": "b2-dl-hi"
+   "target": "b2-dl-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-05-30",
@@ -5368,7 +5899,8 @@
     }
    ],
    "target": "b2-dl-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-05-31",
@@ -5386,7 +5918,10 @@
      "note": "Post-lift Zone 2, low impact: incline, bike or row."
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-06-01",
@@ -5404,7 +5939,10 @@
      "workout": "LabA"
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-06-02",
@@ -5422,7 +5960,10 @@
      "note": "Post-lift Zone 2, low impact: incline, bike or row."
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-06-03",
@@ -5440,7 +5981,10 @@
      "workout": "LabB"
     }
    ],
-   "target": "b2-lo"
+   "target": "b2-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-06-04",
@@ -5458,7 +6002,10 @@
      "note": "Post-lift Zone 2, low impact: incline, bike or row."
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-06-05",
@@ -5477,7 +6024,10 @@
      "detail": "+ InBody scan"
     }
    ],
-   "target": "b2-hi"
+   "target": "b2-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-06-06",
@@ -5489,7 +6039,8 @@
     }
    ],
    "target": "b2-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-06-07",
@@ -5511,7 +6062,10 @@
      "optional": true
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-06-08",
@@ -5520,7 +6074,7 @@
      "type": "other",
      "title": "Erg VO2",
      "detail": "3 × 6 min",
-     "note": "@ 88–92% HR, 3 min easy between."
+     "note": "@ 88–92% HR, RPE 8.5/10, ~90–95% of 2k watts; 3 min easy between."
     },
     {
      "type": "mobility",
@@ -5535,7 +6089,10 @@
      "minutes": 35
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-06-09",
@@ -5558,7 +6115,10 @@
      "minutes": 45
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-06-10",
@@ -5567,7 +6127,7 @@
      "type": "other",
      "title": "Z2 base",
      "minutes": 60,
-     "note": "Incline, bike, row/bike or swim @ 65–75% HR."
+     "note": "Incline, bike, row/bike or swim @ 65–75% HR, RPE 3–4/10, conversational."
     },
     {
      "type": "mobility",
@@ -5582,7 +6142,10 @@
      "minutes": 30
     }
    ],
-   "target": "b3-lo"
+   "target": "b3-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-06-11",
@@ -5605,7 +6168,10 @@
      "minutes": 45
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-06-12",
@@ -5614,7 +6180,7 @@
      "type": "run",
      "title": "Peak run",
      "detail": "6 × 3 min",
-     "note": "@ 93–97% HR, 2.5–3 min jog between; or 5 × 1,000 m."
+     "note": "@ 93–97% HR, RPE 9/10, ~3k pace (1.5-mile test pace + 5–10 s/mi); 2.5–3 min jog between."
     },
     {
      "type": "mobility",
@@ -5629,7 +6195,10 @@
      "minutes": 45
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-06-13",
@@ -5641,7 +6210,8 @@
     }
    ],
    "target": "b3-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-06-14",
@@ -5663,7 +6233,10 @@
      "optional": true
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-06-15",
@@ -5672,7 +6245,7 @@
      "type": "other",
      "title": "Erg VO2",
      "detail": "3 × 6 min",
-     "note": "@ 88–92% HR, 3 min easy between."
+     "note": "@ 88–92% HR, RPE 8.5/10, ~90–95% of 2k watts; 3 min easy between."
     },
     {
      "type": "mobility",
@@ -5687,7 +6260,10 @@
      "minutes": 35
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-06-16",
@@ -5710,7 +6286,10 @@
      "minutes": 45
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-06-17",
@@ -5719,7 +6298,7 @@
      "type": "other",
      "title": "Z2 base",
      "minutes": 60,
-     "note": "Incline, bike, row/bike or swim @ 65–75% HR."
+     "note": "Incline, bike, row/bike or swim @ 65–75% HR, RPE 3–4/10, conversational."
     },
     {
      "type": "mobility",
@@ -5734,7 +6313,10 @@
      "minutes": 30
     }
    ],
-   "target": "b3-lo"
+   "target": "b3-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-06-18",
@@ -5757,7 +6339,10 @@
      "minutes": 45
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-06-19",
@@ -5766,7 +6351,7 @@
      "type": "run",
      "title": "Peak run",
      "detail": "6 × 3 min",
-     "note": "@ 93–97% HR, 2.5–3 min jog between; or 5 × 1,000 m."
+     "note": "@ 93–97% HR, RPE 9/10, ~3k pace (1.5-mile test pace + 5–10 s/mi); 2.5–3 min jog between."
     },
     {
      "type": "mobility",
@@ -5781,7 +6366,10 @@
      "minutes": 45
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-06-20",
@@ -5793,7 +6381,8 @@
     }
    ],
    "target": "b3-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-06-21",
@@ -5815,7 +6404,10 @@
      "optional": true
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-06-22",
@@ -5824,7 +6416,7 @@
      "type": "other",
      "title": "Erg VO2",
      "detail": "3 × 6 min",
-     "note": "@ 88–92% HR, 3 min easy between."
+     "note": "@ 88–92% HR, RPE 8.5/10, ~90–95% of 2k watts; 3 min easy between."
     },
     {
      "type": "mobility",
@@ -5839,7 +6431,10 @@
      "minutes": 35
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-06-23",
@@ -5862,7 +6457,10 @@
      "minutes": 45
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-06-24",
@@ -5871,7 +6469,7 @@
      "type": "other",
      "title": "Z2 base",
      "minutes": 60,
-     "note": "Incline, bike, row/bike or swim @ 65–75% HR."
+     "note": "Incline, bike, row/bike or swim @ 65–75% HR, RPE 3–4/10, conversational."
     },
     {
      "type": "mobility",
@@ -5886,7 +6484,10 @@
      "minutes": 30
     }
    ],
-   "target": "b3-lo"
+   "target": "b3-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-06-25",
@@ -5909,7 +6510,10 @@
      "minutes": 45
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-06-26",
@@ -5918,7 +6522,7 @@
      "type": "run",
      "title": "Peak run",
      "detail": "6 × 3 min",
-     "note": "@ 93–97% HR, 2.5–3 min jog between; or 5 × 1,000 m."
+     "note": "@ 93–97% HR, RPE 9/10, ~3k pace (1.5-mile test pace + 5–10 s/mi); 2.5–3 min jog between."
     },
     {
      "type": "mobility",
@@ -5933,7 +6537,10 @@
      "minutes": 45
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-06-27",
@@ -5945,7 +6552,8 @@
     }
    ],
    "target": "b3-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-06-28",
@@ -5967,7 +6575,10 @@
      "optional": true
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-06-29",
@@ -5976,7 +6587,7 @@
      "type": "other",
      "title": "Erg VO2",
      "detail": "3 × 6 min",
-     "note": "@ 88–92% HR, 3 min easy between."
+     "note": "@ 88–92% HR, RPE 8.5/10, ~90–95% of 2k watts; 3 min easy between."
     },
     {
      "type": "mobility",
@@ -5991,7 +6602,10 @@
      "minutes": 35
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-06-30",
@@ -6014,7 +6628,10 @@
      "minutes": 45
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-07-01",
@@ -6023,7 +6640,7 @@
      "type": "other",
      "title": "Z2 base",
      "minutes": 60,
-     "note": "Incline, bike, row/bike or swim @ 65–75% HR."
+     "note": "Incline, bike, row/bike or swim @ 65–75% HR, RPE 3–4/10, conversational."
     },
     {
      "type": "mobility",
@@ -6038,7 +6655,10 @@
      "minutes": 30
     }
    ],
-   "target": "b3-lo"
+   "target": "b3-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-07-02",
@@ -6061,7 +6681,10 @@
      "minutes": 45
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-07-03",
@@ -6070,7 +6693,7 @@
      "type": "run",
      "title": "Peak run",
      "detail": "6 × 3 min",
-     "note": "@ 93–97% HR, 2.5–3 min jog between; or 5 × 1,000 m."
+     "note": "@ 93–97% HR, RPE 9/10, ~3k pace (1.5-mile test pace + 5–10 s/mi); 2.5–3 min jog between."
     },
     {
      "type": "mobility",
@@ -6085,7 +6708,10 @@
      "minutes": 45
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-07-04",
@@ -6097,7 +6723,8 @@
     }
    ],
    "target": "b3-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-07-05",
@@ -6119,7 +6746,10 @@
      "optional": true
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-07-06",
@@ -6128,7 +6758,7 @@
      "type": "other",
      "title": "Erg VO2",
      "detail": "3 × 6 min",
-     "note": "@ 88–92% HR, 3 min easy between."
+     "note": "@ 88–92% HR, RPE 8.5/10, ~90–95% of 2k watts; 3 min easy between."
     },
     {
      "type": "mobility",
@@ -6143,7 +6773,10 @@
      "minutes": 35
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-07-07",
@@ -6166,7 +6799,10 @@
      "minutes": 45
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-07-08",
@@ -6175,7 +6811,7 @@
      "type": "other",
      "title": "Z2 base",
      "minutes": 60,
-     "note": "Incline, bike, row/bike or swim @ 65–75% HR."
+     "note": "Incline, bike, row/bike or swim @ 65–75% HR, RPE 3–4/10, conversational."
     },
     {
      "type": "mobility",
@@ -6190,7 +6826,10 @@
      "minutes": 30
     }
    ],
-   "target": "b3-lo"
+   "target": "b3-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-07-09",
@@ -6213,7 +6852,10 @@
      "minutes": 45
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-07-10",
@@ -6222,7 +6864,7 @@
      "type": "run",
      "title": "Peak run",
      "detail": "6 × 3 min",
-     "note": "@ 93–97% HR, 2.5–3 min jog between; or 5 × 1,000 m."
+     "note": "@ 93–97% HR, RPE 9/10, ~3k pace (1.5-mile test pace + 5–10 s/mi); 2.5–3 min jog between."
     },
     {
      "type": "mobility",
@@ -6237,7 +6879,10 @@
      "minutes": 45
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-07-11",
@@ -6249,7 +6894,8 @@
     }
    ],
    "target": "b3-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-07-12",
@@ -6266,7 +6912,10 @@
      "minutes": 20
     }
    ],
-   "target": "b3-dl-hi"
+   "target": "b3-dl-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-07-13",
@@ -6284,7 +6933,10 @@
      "workout": "LabA"
     }
    ],
-   "target": "b3-dl-hi"
+   "target": "b3-dl-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-07-14",
@@ -6301,7 +6953,10 @@
      "minutes": 20
     }
    ],
-   "target": "b3-dl-hi"
+   "target": "b3-dl-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-07-15",
@@ -6318,7 +6973,10 @@
      "workout": "LabB"
     }
    ],
-   "target": "b3-dl-lo"
+   "target": "b3-dl-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-07-16",
@@ -6335,7 +6993,10 @@
      "minutes": 20
     }
    ],
-   "target": "b3-dl-hi"
+   "target": "b3-dl-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-07-17",
@@ -6353,7 +7014,10 @@
      "workout": "Flex"
     }
    ],
-   "target": "b3-dl-hi"
+   "target": "b3-dl-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-07-18",
@@ -6365,7 +7029,8 @@
     }
    ],
    "target": "b3-dl-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-07-19",
@@ -6387,7 +7052,10 @@
      "optional": true
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-07-20",
@@ -6396,7 +7064,7 @@
      "type": "other",
      "title": "Erg VO2",
      "detail": "3 × 6 min",
-     "note": "@ 88–92% HR, 3 min easy between."
+     "note": "@ 88–92% HR, RPE 8.5/10, ~90–95% of 2k watts; 3 min easy between."
     },
     {
      "type": "mobility",
@@ -6411,7 +7079,10 @@
      "minutes": 35
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-07-21",
@@ -6434,7 +7105,10 @@
      "minutes": 45
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-07-22",
@@ -6443,7 +7117,7 @@
      "type": "other",
      "title": "Z2 base",
      "minutes": 60,
-     "note": "Incline, bike, row/bike or swim @ 65–75% HR."
+     "note": "Incline, bike, row/bike or swim @ 65–75% HR, RPE 3–4/10, conversational."
     },
     {
      "type": "mobility",
@@ -6458,7 +7132,10 @@
      "minutes": 30
     }
    ],
-   "target": "b3-lo"
+   "target": "b3-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-07-23",
@@ -6481,7 +7158,10 @@
      "minutes": 45
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-07-24",
@@ -6490,7 +7170,7 @@
      "type": "run",
      "title": "Peak run",
      "detail": "6 × 3 min",
-     "note": "@ 93–97% HR, 2.5–3 min jog between; or 5 × 1,000 m."
+     "note": "@ 93–97% HR, RPE 9/10, ~3k pace (1.5-mile test pace + 5–10 s/mi); 2.5–3 min jog between."
     },
     {
      "type": "mobility",
@@ -6505,7 +7185,10 @@
      "minutes": 45
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-07-25",
@@ -6517,7 +7200,8 @@
     }
    ],
    "target": "b3-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-07-26",
@@ -6539,7 +7223,10 @@
      "optional": true
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-07-27",
@@ -6548,7 +7235,7 @@
      "type": "other",
      "title": "Erg VO2",
      "detail": "3 × 6 min",
-     "note": "@ 88–92% HR, 3 min easy between."
+     "note": "@ 88–92% HR, RPE 8.5/10, ~90–95% of 2k watts; 3 min easy between."
     },
     {
      "type": "mobility",
@@ -6563,7 +7250,10 @@
      "minutes": 35
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-07-28",
@@ -6586,7 +7276,10 @@
      "minutes": 45
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-07-29",
@@ -6595,7 +7288,7 @@
      "type": "other",
      "title": "Z2 base",
      "minutes": 60,
-     "note": "Incline, bike, row/bike or swim @ 65–75% HR."
+     "note": "Incline, bike, row/bike or swim @ 65–75% HR, RPE 3–4/10, conversational."
     },
     {
      "type": "mobility",
@@ -6610,7 +7303,10 @@
      "minutes": 30
     }
    ],
-   "target": "b3-lo"
+   "target": "b3-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-07-30",
@@ -6633,7 +7329,10 @@
      "minutes": 45
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-07-31",
@@ -6642,7 +7341,7 @@
      "type": "run",
      "title": "Peak run",
      "detail": "6 × 3 min",
-     "note": "@ 93–97% HR, 2.5–3 min jog between; or 5 × 1,000 m."
+     "note": "@ 93–97% HR, RPE 9/10, ~3k pace (1.5-mile test pace + 5–10 s/mi); 2.5–3 min jog between."
     },
     {
      "type": "mobility",
@@ -6657,7 +7356,10 @@
      "minutes": 45
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-08-01",
@@ -6669,7 +7371,8 @@
     }
    ],
    "target": "b3-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-08-02",
@@ -6691,7 +7394,10 @@
      "optional": true
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-08-03",
@@ -6700,7 +7406,7 @@
      "type": "other",
      "title": "Erg VO2",
      "detail": "3 × 6 min",
-     "note": "@ 88–92% HR, 3 min easy between."
+     "note": "@ 88–92% HR, RPE 8.5/10, ~90–95% of 2k watts; 3 min easy between."
     },
     {
      "type": "mobility",
@@ -6715,7 +7421,10 @@
      "minutes": 35
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-08-04",
@@ -6738,7 +7447,10 @@
      "minutes": 45
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-08-05",
@@ -6747,7 +7459,7 @@
      "type": "other",
      "title": "Z2 base",
      "minutes": 60,
-     "note": "Incline, bike, row/bike or swim @ 65–75% HR."
+     "note": "Incline, bike, row/bike or swim @ 65–75% HR, RPE 3–4/10, conversational."
     },
     {
      "type": "mobility",
@@ -6762,7 +7474,10 @@
      "minutes": 30
     }
    ],
-   "target": "b3-lo"
+   "target": "b3-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-08-06",
@@ -6785,7 +7500,10 @@
      "minutes": 45
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-08-07",
@@ -6794,7 +7512,7 @@
      "type": "run",
      "title": "Peak run",
      "detail": "6 × 3 min",
-     "note": "@ 93–97% HR, 2.5–3 min jog between; or 5 × 1,000 m."
+     "note": "@ 93–97% HR, RPE 9/10, ~3k pace (1.5-mile test pace + 5–10 s/mi); 2.5–3 min jog between."
     },
     {
      "type": "mobility",
@@ -6809,7 +7527,10 @@
      "minutes": 45
     }
    ],
-   "target": "b3-hi"
+   "target": "b3-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-08-08",
@@ -6821,7 +7542,8 @@
     }
    ],
    "target": "b3-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-08-09",
@@ -6843,7 +7565,10 @@
      "optional": true
     }
    ],
-   "target": "rev-hi"
+   "target": "rev-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-08-10",
@@ -6852,7 +7577,7 @@
      "type": "other",
      "title": "Erg VO2",
      "detail": "3 × 6 min",
-     "note": "@ 88–92% HR, 3 min easy between."
+     "note": "@ 88–92% HR, RPE 8.5/10, ~90–95% of 2k watts; 3 min easy between."
     },
     {
      "type": "mobility",
@@ -6867,7 +7592,10 @@
      "minutes": 35
     }
    ],
-   "target": "rev-hi"
+   "target": "rev-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-08-11",
@@ -6890,7 +7618,10 @@
      "minutes": 45
     }
    ],
-   "target": "rev-hi"
+   "target": "rev-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-08-12",
@@ -6899,7 +7630,7 @@
      "type": "other",
      "title": "Z2 base",
      "minutes": 60,
-     "note": "Incline, bike, row/bike or swim @ 65–75% HR."
+     "note": "Incline, bike, row/bike or swim @ 65–75% HR, RPE 3–4/10, conversational."
     },
     {
      "type": "mobility",
@@ -6914,7 +7645,10 @@
      "minutes": 30
     }
    ],
-   "target": "rev-lo"
+   "target": "rev-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-08-13",
@@ -6937,7 +7671,10 @@
      "minutes": 45
     }
    ],
-   "target": "rev-hi"
+   "target": "rev-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-08-14",
@@ -6946,7 +7683,7 @@
      "type": "run",
      "title": "Peak run",
      "detail": "6 × 3 min",
-     "note": "@ 93–97% HR, 2.5–3 min jog between; or 5 × 1,000 m."
+     "note": "@ 93–97% HR, RPE 9/10, ~3k pace (1.5-mile test pace + 5–10 s/mi); 2.5–3 min jog between."
     },
     {
      "type": "mobility",
@@ -6961,7 +7698,10 @@
      "minutes": 45
     }
    ],
-   "target": "rev-hi"
+   "target": "rev-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-08-15",
@@ -6973,7 +7713,8 @@
     }
    ],
    "target": "rev-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-08-16",
@@ -6990,7 +7731,10 @@
      "minutes": 20
     }
    ],
-   "target": "dl35-hi"
+   "target": "dl35-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-08-17",
@@ -7008,7 +7752,10 @@
      "workout": "LabA"
     }
    ],
-   "target": "dl35-hi"
+   "target": "dl35-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-08-18",
@@ -7025,7 +7772,10 @@
      "minutes": 20
     }
    ],
-   "target": "dl35-hi"
+   "target": "dl35-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-08-19",
@@ -7042,7 +7792,10 @@
      "workout": "LabB"
     }
    ],
-   "target": "dl35-lo"
+   "target": "dl35-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-08-20",
@@ -7059,7 +7812,10 @@
      "minutes": 20
     }
    ],
-   "target": "dl35-hi"
+   "target": "dl35-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-08-21",
@@ -7077,7 +7833,10 @@
      "workout": "Flex"
     }
    ],
-   "target": "dl35-hi"
+   "target": "dl35-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-08-22",
@@ -7089,7 +7848,8 @@
     }
    ],
    "target": "dl35-lo",
-   "label": "Mandatory full rest"
+   "label": "Mandatory full rest",
+   "routines": []
   },
   {
    "date": "2027-08-23",
@@ -7107,7 +7867,10 @@
      "note": "Post-lift Zone 2, low impact: incline, bike or row."
     }
    ],
-   "target": "mt-hi"
+   "target": "mt-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-08-24",
@@ -7125,7 +7888,10 @@
      "workout": "LabA"
     }
    ],
-   "target": "mt-hi"
+   "target": "mt-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-08-25",
@@ -7143,7 +7909,10 @@
      "note": "Post-lift Zone 2, low impact: incline, bike or row."
     }
    ],
-   "target": "mt-hi"
+   "target": "mt-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-08-26",
@@ -7161,7 +7930,10 @@
      "workout": "LabB"
     }
    ],
-   "target": "mt-lo"
+   "target": "mt-lo",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-08-27",
@@ -7179,7 +7951,10 @@
      "note": "Post-lift Zone 2, low impact: incline, bike or row."
     }
    ],
-   "target": "mt-hi"
+   "target": "mt-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-08-28",
@@ -7198,7 +7973,10 @@
      "detail": "+ InBody scan"
     }
    ],
-   "target": "mt-hi"
+   "target": "mt-hi",
+   "routines": [
+    0
+   ]
   },
   {
    "date": "2027-08-29",
