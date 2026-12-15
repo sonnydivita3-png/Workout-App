@@ -3,8 +3,9 @@ import formatGuide from '../../docs/plan-format.md?raw'
 import { checkUpdateNow } from '../lib/appUpdate'
 import { makeBackup, readBackup } from '../lib/backup'
 import { longDate, todayIso } from '../lib/dates'
+import { convert48wkProgram, isNormalizedProgramFile } from '../lib/convert48wk'
 import { checkPlan } from '../lib/plan'
-import { bundledPlan, usePlan, useStore, type Theme } from '../lib/store'
+import { bundledPlan, bundledPlans, usePlan, useStore, type Theme } from '../lib/store'
 import { APP_VERSION } from '../lib/version'
 import { Sheet } from './Sheet'
 import { sectionTitle } from './ui'
@@ -32,14 +33,25 @@ const fileRow = `${row} cursor-pointer`
 export function SettingsSheet({ onClose }: { onClose: () => void }) {
   const plan = usePlan()
   const custom = useStore((s) => s.plan)
-  const { logs, weights, theme, setPlan, setTheme, restore } = useStore()
+  const { logs, weights, theme, setPlan, selectBundledPlan, setTheme, restore } = useStore()
   const [msg, setMsg] = useState<Msg>(null)
-  const logged = Object.keys(logs).filter((k) => k.startsWith(`${plan.id}|`)).length
+  const plans = bundledPlans()
+  const loggedFor = (id: string) => Object.keys(logs).filter((k) => k.startsWith(`${id}|`)).length
+  const logged = loggedFor(plan.id)
+
+  const switchBundled = (nextId: string) => {
+    const next = plans.find((p) => p.id === nextId)
+    if (!next || (!custom && next.id === plan.id)) return
+    if (!confirm(`Switch to “${next.name}” (${longDate(next.start)} to ${longDate(next.end)})? Your log for “${plan.name}” is kept and comes back if you switch back.`)) return
+    selectBundledPlan(next.id)
+    setMsg({ ok: true, text: `Now following “${next.name}”: ${next.days.length} days.` })
+  }
 
   const importPlan = async (file?: File) => {
     if (!file) return
     try {
-      const r = checkPlan(await readJsonFile(file))
+      const raw = await readJsonFile(file)
+      const r = checkPlan(isNormalizedProgramFile(raw) ? convert48wkProgram(raw) : raw)
       if ('errors' in r) return setMsg({ ok: false, text: `This plan file has problems:\n• ${r.errors.join('\n• ')}` })
       const same = r.plan.id === plan.id
       if (!confirm(same ? `Update “${r.plan.name}”? What you’ve logged stays.` : `Switch to “${r.plan.name}” (${longDate(r.plan.start)} to ${longDate(r.plan.end)})? Your log for “${plan.name}” is kept and comes back if you switch back.`)) return
@@ -80,7 +92,29 @@ export function SettingsSheet({ onClose }: { onClose: () => void }) {
           <p className={sectionTitle}>Plan</p>
           <p className="font-semibold">{plan.name}</p>
           <p className="text-sm text-neutral-500">{longDate(plan.start)} to {longDate(plan.end)} · {plan.days.length} days · {logged} logged</p>
-          <div className="mt-2 divide-y divide-neutral-200/70">
+
+          <div role="radiogroup" aria-label="Programs" className="mt-3 space-y-2">
+            {plans.map((p) => {
+              const active = !custom && plan.id === p.id
+              const count = loggedFor(p.id)
+              return (
+                <button key={p.id} role="radio" aria-checked={active} onClick={() => switchBundled(p.id)}
+                  className={`flex min-h-12 w-full items-center justify-between gap-3 rounded-2xl px-3.5 py-2.5 text-left ring-1 ${active ? 'bg-accent/15 ring-accent/60' : 'bg-neutral-100/70 ring-neutral-200/70'}`}>
+                  <span className="min-w-0">
+                    <span className="block text-sm font-semibold">{p.name}</span>
+                    <span className="block text-xs text-neutral-500">
+                      {p.weeks.length} weeks · {longDate(p.start)} – {longDate(p.end)}{count > 0 ? ` · ${count} logged` : ''}
+                    </span>
+                  </span>
+                  <span className={`shrink-0 rounded-full px-2.5 py-0.5 text-xs font-semibold ${active ? 'bg-accent text-on-accent' : 'bg-surface text-neutral-600'}`}>
+                    {active ? 'Active' : 'Select'}
+                  </span>
+                </button>
+              )
+            })}
+          </div>
+
+          <div className="mt-3 divide-y divide-neutral-200/70">
             <label className={fileRow}>Import a plan file<span className="text-neutral-400">.json</span>
               <input type="file" accept="application/json,.json" className="sr-only" aria-label="Import a plan file" onChange={(e) => { void importPlan(e.target.files?.[0]); e.target.value = '' }} />
             </label>
@@ -97,7 +131,7 @@ export function SettingsSheet({ onClose }: { onClose: () => void }) {
           <p className={sectionTitle}>Backup</p>
           <p className="mb-1 text-sm text-neutral-500">Everything is saved on this phone only. Export a backup now and then (to Files or Drive).</p>
           <div className="divide-y divide-neutral-200/70">
-            <button onClick={() => download(`durata-backup-${todayIso()}.json`, makeBackup(custom, logs, weights))} className={row}>Export a backup<span className="text-neutral-400">.json</span></button>
+            <button onClick={() => download(`durata-backup-${todayIso()}.json`, makeBackup(custom ?? (plan.id !== bundledPlan().id ? plan : null), logs, weights))} className={row}>Export a backup<span className="text-neutral-400">.json</span></button>
             <label className={fileRow}>Restore a backup<span className="text-neutral-400">.json</span>
               <input type="file" accept="application/json,.json" className="sr-only" aria-label="Restore a backup" onChange={(e) => { void importBackup(e.target.files?.[0]); e.target.value = '' }} />
             </label>

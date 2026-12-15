@@ -33,6 +33,7 @@ function StatusRow({ plan, date, index, item, log, extra }: Props & { extra?: Re
           {item.optional && <span className="shrink-0 rounded-full bg-neutral-100 px-2 py-0.5 text-[11px] font-medium text-neutral-600">Optional</span>}
         </p>
         {item.fuel && <p className="text-sm text-neutral-500">Fuel {item.fuel}</p>}
+        {item.note && <p className="mt-0.5 text-sm text-neutral-500">{item.note}</p>}
         {extra}
       </div>
       <button onClick={() => set(skipped ? undefined : 'skipped')} aria-pressed={skipped}
@@ -122,6 +123,7 @@ export function StrengthCard(props: Props) {
               </div>
               {expanded && (
                 <div className="mt-2 space-y-1.5 pl-10">
+                  {e.note && <p className="whitespace-pre-line pb-1 text-xs leading-relaxed text-neutral-500">{e.note}</p>}
                   {Array.from({ length: e.sets }, (_, s) => {
                     const v = l?.sets?.[s]
                     return (

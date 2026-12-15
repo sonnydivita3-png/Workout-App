@@ -1,6 +1,8 @@
 import { create } from 'zustand'
 import { createJSONStorage, persist } from 'zustand/middleware'
 import bundled from '../plans/recomp-vo2max.json'
+import cut48wkRaw from '../../data/durata-cut-vo2max-spine-48wk.json'
+import { convert48wkProgram, type NormalizedProgramFile } from './convert48wk'
 import { checkPlan, type Plan } from './plan'
 
 export type Status = 'done' | 'skipped'
@@ -25,14 +27,17 @@ export interface DayLog {
 export type Theme = 'dark' | 'light' | 'auto'
 
 export interface State {
-  /** The plan being followed (null: the bundled plan, src/plans/recomp-vo2max.json). */
+  /** A custom imported plan (null: use the selected bundled plan). */
   plan: Plan | null
+  /** ID of the selected bundled plan (null: default bundled plan, src/plans/recomp-vo2max.json). */
+  bundledId: string | null
   /** Keyed by `${plan id}|${date}`, so a new plan starts with a clean log and an old one keeps its own. */
   logs: Record<string, DayLog>
   /** Morning weigh-ins, lb, by date. */
   weights: Record<string, number>
   theme: Theme
   setPlan: (plan: Plan | null) => void
+  selectBundledPlan: (id: string) => void
   updateDay: (planId: string, date: string, fn: (d: DayLog) => DayLog) => void
   setWeight: (date: string, lb: number | null) => void
   setTheme: (t: Theme) => void
@@ -78,20 +83,26 @@ export function migrateSaved(saved: Partial<State>, from: number): Partial<State
 }
 export const logKey = (planId: string, date: string) => `${planId}|${date}`
 
-const BUNDLED = (() => {
-  const r = checkPlan(bundled)
-  if ('errors' in r) throw new Error(`Bundled plan is invalid: ${r.errors.join('; ')}`)
+function validateBundled(raw: unknown, label: string): Plan {
+  const r = checkPlan(raw)
+  if ('errors' in r) throw new Error(`Bundled plan (${label}) is invalid: ${r.errors.join('; ')}`)
   return r.plan
-})()
+}
+
+const BUNDLED = validateBundled(bundled, 'recomp-vo2max')
+const CUT_48WK = validateBundled(convert48wkProgram(cut48wkRaw as NormalizedProgramFile), 'durata-cut-vo2max-spine-48wk')
+const BUNDLED_PLANS: Plan[] = [BUNDLED, CUT_48WK]
 
 export const useStore = create<State>()(
   persist(
     (set) => ({
       plan: null,
+      bundledId: null,
       logs: {},
       weights: {},
       theme: 'dark',
-      setPlan: (plan) => set({ plan }),
+      setPlan: (plan) => set(plan == null ? { plan: null, bundledId: null } : { plan }),
+      selectBundledPlan: (id) => set({ plan: null, bundledId: id === BUNDLED.id ? null : id }),
       updateDay: (planId, date, fn) => set((s) => {
         const k = logKey(planId, date)
         return { logs: { ...s.logs, [k]: fn(s.logs[k] ?? {}) } }
@@ -103,21 +114,26 @@ export const useStore = create<State>()(
         return { weights }
       }),
       setTheme: (theme) => set({ theme }),
-      restore: ({ plan, logs, weights }) => set({ plan, logs, weights }),
+      restore: ({ plan, logs, weights }) => {
+        const match = plan ? BUNDLED_PLANS.find((p) => p.id === plan.id) : undefined
+        return set(match ? { plan: null, bundledId: match.id === BUNDLED.id ? null : match.id, logs, weights } : { plan, bundledId: null, logs, weights })
+      },
     }),
     {
       name: STORE_KEY,
       version: 3,
       migrate: (saved, from) => migrateSaved(saved as Partial<State>, from) as State,
       storage: createJSONStorage(() => localStorage),
-      partialize: (s) => ({ plan: s.plan, logs: s.logs, weights: s.weights, theme: s.theme }),
+      partialize: (s) => ({ plan: s.plan, bundledId: s.bundledId, logs: s.logs, weights: s.weights, theme: s.theme }),
     },
   ),
 )
 
 /** The plan in use. */
-export const usePlan = (): Plan => useStore((s) => s.plan) ?? BUNDLED
+export const usePlan = (): Plan =>
+  useStore((s) => s.plan ?? BUNDLED_PLANS.find((p) => p.id === s.bundledId) ?? BUNDLED)
 export const bundledPlan = () => BUNDLED
+export const bundledPlans = () => BUNDLED_PLANS
 
 /** Change one item's log on a day. */
 export function updateItem(planId: string, date: string, index: number, fn: (l: ItemLog) => ItemLog) {

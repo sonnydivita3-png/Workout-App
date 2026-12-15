@@ -93,16 +93,16 @@ export function TodayView({ date, setDate, today }: { date: string; setDate: (d:
           ) : (
           <>
           {routinesOn(plan, day).map(({ routine, index }) => (
-            <RoutineCard key={`${date}-r${index}`} routine={routine} done={routineDone(log, index)} onToggle={() => toggleRoutine(plan.id, date, index)} />
+            <RoutineCard key={`${plan.id}-${date}-r${index}`} routine={routine} done={routineDone(log, index)} onToggle={() => toggleRoutine(plan.id, date, index)} />
           ))}
           {day.items.map((item, i) => {
-            const Card = item.type === 'strength' && item.workout ? StrengthCard : ActivityCard
-            // Keyed by date so fields start fresh on another day.
-            return <Card key={`${date}-${i}`} plan={plan} date={date} index={i} item={item} log={log.items?.[i] ?? {}} />
+            const Card = item.workout ? StrengthCard : ActivityCard
+            // Keyed by plan and date so fields start fresh on another plan or day.
+            return <Card key={`${plan.id}-${date}-${i}`} plan={plan} date={date} index={i} item={item} log={log.items?.[i] ?? {}} />
           })}
           <section>
             <label htmlFor="day-note" className={sectionTitle}>Note</label>
-            <textarea id="day-note" key={date} defaultValue={log.note ?? ''} rows={2} placeholder="How it went, back score, anything to remember"
+            <textarea id="day-note" key={`${plan.id}-${date}`} defaultValue={log.note ?? ''} rows={2} placeholder="How it went, back score, anything to remember"
               onChange={(e) => updateDay(plan.id, date, (d) => ({ ...d, note: e.target.value || undefined }))}
               className="w-full rounded-2xl bg-surface px-4 py-3 text-base outline-none ring-1 ring-neutral-200/60 placeholder:text-neutral-400" />
           </section>
