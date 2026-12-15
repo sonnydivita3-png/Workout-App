@@ -122,7 +122,11 @@ describe('the 36-Week Clean-Sheet plan file', () => {
     expect(plan.targets['rev-hi']).toMatchObject({ protein: 200, carbs: 260, fat: 70 })
     expect(plan.targets['dl35-lo']).toMatchObject({ protein: 200, carbs: 225, fat: 75 })
     expect(plan.targets['mt-hi']).toMatchObject({ protein: 200, carbs: 350, fat: 75 })
-    expect(plan.targets['b1-hi'].notes).toContain('PM session: +200 kcal of carbs only for 45+ min of moderate cardio (swim, spin or steep incline, RPE 4+). Walks and sauna add nothing.')
+    // As scheduled no PM session reaches the 45 min the +200 kcal rule needs, so days don't offer it; the food notes explain.
+    expect(plan.targets['b1-hi'].notes).toEqual(['Pre-AM fuel on high days: 30–40 g fast carbs + 25 g whey, counted in the day’s total.'])
+    expect(plan.targets['b2-lo'].notes).toEqual([])
+    expect(plan.notes!.find((n) => n.title === 'Food')!.bullets.join(' ')).toContain('the scheduled 35 min swim and 30 min spin don’t reach it')
+    expect(Object.keys(plan.workouts)).toEqual(['A', 'B', 'C', 'LabA', 'LabB', 'Flex', 'Up'])
     // Pre-AM fuel only on high days.
     expect(foodOn(plan, day('2026-12-21')).meals.map((m) => m.name)).toEqual(['Pre-AM fuel', 'Recovery bowl', 'Afternoon anchor', 'Big dinner'])
     expect(foodOn(plan, day('2026-12-24')).meals.map((m) => m.name)).toEqual(['Recovery bowl', 'Afternoon anchor', 'Big dinner'])
