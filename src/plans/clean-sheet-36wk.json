@@ -231,8 +231,7 @@
    "carbs": 255,
    "fat": 75,
    "notes": [
-    "Pre-AM fuel on high days: 30–40 g fast carbs + 25 g whey, counted in the day’s total.",
-    "PM session: +200 kcal of carbs only for 45+ min of moderate cardio (swim, spin or steep incline, RPE 4+). Walks and sauna add nothing."
+    "Pre-AM fuel on high days: 30–40 g fast carbs + 25 g whey, counted in the day’s total."
    ],
    "meals": [
     {
@@ -256,9 +255,7 @@
    "protein": 205,
    "carbs": 170,
    "fat": 75,
-   "notes": [
-    "PM session: +200 kcal of carbs only for 45+ min of moderate cardio (swim, spin or steep incline, RPE 4+). Walks and sauna add nothing."
-   ],
+   "notes": [],
    "meals": [
     {
      "name": "Recovery bowl"
@@ -322,8 +319,7 @@
    "carbs": 235,
    "fat": 70,
    "notes": [
-    "Pre-AM fuel on high days: 30–40 g fast carbs + 25 g whey, counted in the day’s total.",
-    "PM session: +200 kcal of carbs only for 45+ min of moderate cardio (swim, spin or steep incline, RPE 4+). Walks and sauna add nothing."
+    "Pre-AM fuel on high days: 30–40 g fast carbs + 25 g whey, counted in the day’s total."
    ],
    "meals": [
     {
@@ -347,9 +343,7 @@
    "protein": 200,
    "carbs": 155,
    "fat": 70,
-   "notes": [
-    "PM session: +200 kcal of carbs only for 45+ min of moderate cardio (swim, spin or steep incline, RPE 4+). Walks and sauna add nothing."
-   ],
+   "notes": [],
    "meals": [
     {
      "name": "Recovery bowl"
@@ -413,8 +407,7 @@
    "carbs": 215,
    "fat": 65,
    "notes": [
-    "Pre-AM fuel on high days: 30–40 g fast carbs + 25 g whey, counted in the day’s total.",
-    "PM session: +200 kcal of carbs only for 45+ min of moderate cardio (swim, spin or steep incline, RPE 4+). Walks and sauna add nothing."
+    "Pre-AM fuel on high days: 30–40 g fast carbs + 25 g whey, counted in the day’s total."
    ],
    "meals": [
     {
@@ -438,9 +431,7 @@
    "protein": 200,
    "carbs": 145,
    "fat": 65,
-   "notes": [
-    "PM session: +200 kcal of carbs only for 45+ min of moderate cardio (swim, spin or steep incline, RPE 4+). Walks and sauna add nothing."
-   ],
+   "notes": [],
    "meals": [
     {
      "name": "Recovery bowl"
@@ -631,47 +622,6 @@
   }
  },
  "workouts": {
-  "Up": {
-   "name": "Upper push/pull (no legs)",
-   "short": "Upper",
-   "focus": "Tuesday",
-   "notes": [
-    "2 WU = two warm-up sets; work up to the 8RM across the work sets. Chin-ups: 1 warm-up set, 1 max set, 1 back-off set."
-   ],
-   "versions": [
-    {
-     "label": "Launch",
-     "start": "2026-12-15",
-     "end": "2026-12-15",
-     "exercises": [
-      {
-       "name": "Iso-lateral chest press",
-       "prescription": "2 WU + 3 × 8, to an 8RM",
-       "sets": 3,
-       "exercise_key": "iso_lateral_chest_press"
-      },
-      {
-       "name": "Iso-lateral chest-supported row",
-       "prescription": "2 WU + 3 × 8, to an 8RM",
-       "sets": 3,
-       "exercise_key": "iso_lateral_chest_supported_row"
-      },
-      {
-       "name": "Neutral-grip chin-up",
-       "prescription": "1 WU + 1 max + 1 back-off",
-       "sets": 2,
-       "exercise_key": "neutral_grip_chin_up"
-      },
-      {
-       "name": "1-arm cable face pull to ER",
-       "prescription": "3 × 15 ea",
-       "sets": 3,
-       "exercise_key": "one_arm_face_pull_er"
-      }
-     ]
-    }
-   ]
-  },
   "A": {
    "name": "Strength A",
    "short": "Str A",
@@ -1772,6 +1722,47 @@
      ]
     }
    ]
+  },
+  "Up": {
+   "name": "Upper push/pull (no legs)",
+   "short": "Upper",
+   "focus": "Tuesday",
+   "notes": [
+    "2 WU = two warm-up sets; work up to the 8RM across the work sets. Chin-ups: 1 warm-up set, 1 max set, 1 back-off set."
+   ],
+   "versions": [
+    {
+     "label": "Launch",
+     "start": "2026-12-15",
+     "end": "2026-12-15",
+     "exercises": [
+      {
+       "name": "Iso-lateral chest press",
+       "prescription": "2 WU + 3 × 8, to an 8RM",
+       "sets": 3,
+       "exercise_key": "iso_lateral_chest_press"
+      },
+      {
+       "name": "Iso-lateral chest-supported row",
+       "prescription": "2 WU + 3 × 8, to an 8RM",
+       "sets": 3,
+       "exercise_key": "iso_lateral_chest_supported_row"
+      },
+      {
+       "name": "Neutral-grip chin-up",
+       "prescription": "1 WU + 1 max + 1 back-off",
+       "sets": 2,
+       "exercise_key": "neutral_grip_chin_up"
+      },
+      {
+       "name": "1-arm cable face pull to ER",
+       "prescription": "3 × 15 ea",
+       "sets": 3,
+       "exercise_key": "one_arm_face_pull_er"
+      }
+     ]
+    }
+   ]
   }
  },
  "routines": [
@@ -1938,7 +1929,7 @@
     "Pre-AM fuel on high days (Mon, Tue, Wed, Fri, Sat): 30–40 g fast carbs + 25 g whey, counted in the day’s total.",
     "Then a recovery bowl, an afternoon anchor meal and a big dinner.",
     "Creatine 5 g, vitamin D3, omega-3 and electrolytes daily.",
-    "PM sessions: +200 kcal of carbs only for 45+ min of moderate cardio (swim, spin or steep incline, RPE 4+). Walks and sauna add nothing.",
+    "PM sessions: eat the listed calories. The +200 kcal of carbs is only for 45+ min of moderate cardio (swim, spin or steep incline, RPE 4+): the scheduled 35 min swim and 30 min spin don’t reach it, so add it only if you stretch one to 45 min. Walks and sauna add nothing.",
     "Why 2,550 / 2,200: maintenance with the AM sessions alone is about 3,050 kcal at 220 lb, so the 2,450 average is a ~600 kcal daily deficit (~1.2 lb a week). Earlier 3,100–3,200 plans assumed lifting 7 days a week plus 5 PM sessions (~3,650)."
    ]
   },

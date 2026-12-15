@@ -42,7 +42,8 @@ for key, label, kcal, p, c, f in [
 PM_NOTE = 'PM session: +200 kcal of carbs only for 45+ min of moderate cardio (swim, spin or steep incline, RPE 4+). Walks and sauna add nothing.'
 FUEL_NOTE = 'Pre-AM fuel on high days: 30–40 g fast carbs + 25 g whey, counted in the day’s total.'
 for k, t in T.items():
-    t['notes'] = ([FUEL_NOTE] if k.endswith('-hi') else []) + ([PM_NOTE] if k in ('b1-hi', 'b1-lo', 'b2-hi', 'b2-lo', 'b3-hi', 'b3-lo') else [])
+    # As scheduled, no PM session reaches the 45 min the +200 kcal rule asks for, so days show the fuel note only.
+    t['notes'] = [FUEL_NOTE] if k.endswith('-hi') else []
 
 def targets_for(n, kind, mon):
     """(high, low) target keys for a week."""
@@ -267,7 +268,6 @@ routines = [dict(name='Spine primer', minutes=15, when='Every AM, before the mai
 for d in days:
     if d['items']: d['routines'] = [0] if D(d['date']).weekday() != 6 else []
 workouts = {
- 'Up': LAUNCH_UP,
  'A': dict(name='Strength A', short='Str A', focus='Monday · quad, push, pull', notes=[LIFT], versions=table(A)),
  'B': dict(name='Strength B', short='Str B', focus='Wednesday · hinge, row, incline', notes=[LIFT], versions=table(B)),
  'C': dict(name='Strength C', short='Str C', focus='Friday · unilateral, pull, arms, turf', notes=[LIFT], versions=table(C)),
@@ -275,6 +275,8 @@ workouts = {
  'LabB': dict(name='Spine lab B', short='Lab B', focus='Thursday', notes=[SPINE], versions=clean(lab_table(LAB_B))),
  'Flex': dict(name='Full flex', short='Flex', focus='Saturday · 30 min', versions=clean(lab_table(FLEX))),
 }
+
+workouts['Up'] = LAUNCH_UP  # the one-day launch session goes last on the Plan tab
 
 # ---- weeks, phases, notes ----
 weeks = []
@@ -338,7 +340,7 @@ notes = [
    'Use the week 36 InBody, 2k row, 1.5-mile run and 6/8RM numbers to set the next block.']),
  dict(title='Food', bullets=['Pre-AM fuel on high days (Mon, Tue, Wed, Fri, Sat): 30–40 g fast carbs + 25 g whey, counted in the day’s total.',
    'Then a recovery bowl, an afternoon anchor meal and a big dinner.', 'Creatine 5 g, vitamin D3, omega-3 and electrolytes daily.',
-   'PM sessions: +200 kcal of carbs only for 45+ min of moderate cardio (swim, spin or steep incline, RPE 4+). Walks and sauna add nothing.',
+   'PM sessions: eat the listed calories. The +200 kcal of carbs is only for 45+ min of moderate cardio (swim, spin or steep incline, RPE 4+): the scheduled 35 min swim and 30 min spin don’t reach it, so add it only if you stretch one to 45 min. Walks and sauna add nothing.',
    'Why 2,550 / 2,200: maintenance with the AM sessions alone is about 3,050 kcal at 220 lb, so the 2,450 average is a ~600 kcal daily deficit (~1.2 lb a week). Earlier 3,100–3,200 plans assumed lifting 7 days a week plus 5 PM sessions (~3,650).']),
 ]
 notes.append(dict(title='Baseline test numbers · launch week', start='2026-12-14', end='2026-12-21', bullets=[
