@@ -95,9 +95,18 @@ export function readBackup(raw: unknown): { backup: Backup } | { error: string }
     const programs: Record<string, ProgramBlueprint> = {}
     for (const [k, v] of Object.entries(raw.programs)) {
       if (SAFE(k) && isObj(v) && typeof v.id === 'string' && typeof v.name === 'string') {
-        programs[k] = v as unknown as ProgramBlueprint
+        const bp = v as unknown as ProgramBlueprint
+        programs[k] = {
+          ...bp,
+          adaptations: {
+            exercise_swaps: Array.isArray(bp.adaptations?.exercise_swaps) ? bp.adaptations.exercise_swaps : [],
+            day_shifts: Array.isArray(bp.adaptations?.day_shifts) ? bp.adaptations.day_shifts : [],
+            ...(Array.isArray(bp.adaptations?.volume_modifiers) ? { volume_modifiers: bp.adaptations.volume_modifiers } : {}),
+          },
+        }
       }
     }
+    if (!Object.keys(programs).length) return { error: 'This v2 backup has no valid programs.' }
     const workout_logs: Record<string, WorkoutLog> = {}
     if (isObj(raw.workout_logs)) {
       for (const [k, v] of Object.entries(raw.workout_logs)) {

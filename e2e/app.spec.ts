@@ -1,3 +1,4 @@
+import { readFileSync } from 'node:fs'
 import { expect, test, type Page } from '@playwright/test'
 
 /** Open the app on a given morning with any console/CSP/page error failing the test. */
@@ -201,20 +202,68 @@ test('cross-program history: switch to Recomp + VO2max, import a new plan, and k
   expect(errors).toEqual([])
 })
 
-test('export a v2 backup and restore all 4 layers cleanly', async ({ page }) => {
-  await open(page)
+test('export coaching snapshot and full v2 backup / restore cleanly across Settings and Progress', async ({ page }) => {
+  const errors = await open(page)
   await page.getByRole('checkbox', { name: 'AM Spine-Safe Warm-Up + Flat-Back / Right-Thoracic Prep done' }).click()
   const lowerA = page.getByRole('region', { name: 'Lower A · heavy' })
   await lowerA.getByRole('button', { name: /Trap-bar deadlift \(high handles\)/ }).click()
   await lowerA.getByLabel('Trap-bar deadlift (high handles) set 1 weight').fill('240')
   await lowerA.getByLabel('Trap-bar deadlift (high handles) set 1 reps').fill('5')
+  await lowerA.getByLabel('Trap-bar deadlift (high handles) set 1 RIR').fill('2')
   await lowerA.getByRole('checkbox', { name: 'Trap-bar deadlift (high handles) set 1 done' }).click()
 
-  await page.getByRole('button', { name: 'Settings' }).click()
-  const [download] = await Promise.all([page.waitForEvent('download'), page.getByRole('button', { name: /Export a backup/ }).click()])
-  expect(download.suggestedFilename()).toBe('durata-backup-2026-12-14.json')
-  const file = await download.path()
+  // Log check-in + Cooper benchmark so all 4 layers are populated.
+  const ci = page.getByRole('region', { name: 'Daily check-in' })
+  await ci.getByRole('button', { name: /Daily check-in/ }).click()
+  await ci.getByLabel('Check-in weight').fill('219.4')
+  await ci.getByLabel('Check-in resting HR').fill('53')
+  await ci.getByLabel('Back pain score').fill('1')
 
+  await tab(page, 'Weight').click()
+  const bm = page.getByRole('region', { name: 'Benchmark logs' })
+  await bm.getByLabel('Benchmark value').fill('1.55')
+  await bm.getByRole('button', { name: 'Log' }).click()
+
+  // 1) Export Coaching Snapshot (JSON) from Progress/Weight view and validate JSON contents.
+  const snapSection = page.getByRole('region', { name: 'Progress snapshot' })
+  const [snapDownload] = await Promise.all([
+    page.waitForEvent('download'),
+    snapSection.getByRole('button', { name: 'Export Coaching Snapshot (JSON)' }).click(),
+  ])
+  expect(snapDownload.suggestedFilename()).toBe('durata-coaching-snapshot-2026-12-14.json')
+  const snapJson = JSON.parse(readFileSync((await snapDownload.path())!, 'utf8'))
+  expect(snapJson.format).toBe('durata-coaching-snapshot')
+  expect(snapJson.version).toBe(1)
+  expect(snapJson.active_program.id).toBe('durata-cut-vo2max-spine-48wk-2026')
+  expect(snapJson.rolling_4_weeks).toHaveLength(4)
+  expect(snapJson.rolling_4_weeks[3]).toMatchObject({ avg_weight_lb: 219.4, avg_resting_hr_bpm: 53, avg_back_pain: 1, checkin_days: 1 })
+  expect(snapJson.latest_benchmarks.cooper_12min).toMatchObject({ miles: 1.55, est_vo2max: 44.5 })
+  expect(snapJson.lift_progression[0]).toMatchObject({ exercise_key: 'trap_bar_deadlift', best_e1rm_lb: 280 })
+  expect(Array.isArray(snapJson.auto_regulation_flags)).toBe(true)
+
+  // 2) Export Coaching Snapshot + Full Backup (JSON) from Settings.
+  await page.getByRole('button', { name: 'Settings' }).click()
+  const settings = page.getByRole('dialog', { name: 'Settings' })
+  const [settingsSnap] = await Promise.all([
+    page.waitForEvent('download'),
+    settings.getByRole('button', { name: /Export Coaching Snapshot \(JSON\)/ }).click(),
+  ])
+  expect(settingsSnap.suggestedFilename()).toBe('durata-coaching-snapshot-2026-12-14.json')
+
+  const [download] = await Promise.all([
+    page.waitForEvent('download'),
+    settings.getByRole('button', { name: /Full Backup \(JSON\)/ }).click(),
+  ])
+  expect(download.suggestedFilename()).toBe('durata-backup-2026-12-14.json')
+  const file = (await download.path())!
+  const backupJson = JSON.parse(readFileSync(file, 'utf8'))
+  expect(backupJson.format).toBe('durata-backup')
+  expect(backupJson.version).toBe(2)
+  expect(backupJson.set_logs).toHaveLength(1)
+  expect(backupJson.benchmark_logs).toHaveLength(1)
+  expect(backupJson.daily_checkins['2026-12-14']).toMatchObject({ weight_lb: 219.4, resting_hr_bpm: 53 })
+
+  // 3) Wipe localStorage, reload, and verify 100% restore via Settings.
   await page.evaluate(() => localStorage.removeItem('durata-v2'))
   await page.reload()
   await expect(page.getByRole('checkbox', { name: 'AM Spine-Safe Warm-Up + Flat-Back / Right-Thoracic Prep done' })).toHaveAttribute('aria-checked', 'false')
@@ -223,8 +272,13 @@ test('export a v2 backup and restore all 4 layers cleanly', async ({ page }) => 
   await page.getByLabel('Restore a backup').setInputFiles(file)
   await expect(page.getByRole('dialog', { name: 'Settings' }).getByRole('status')).toHaveText('Backup restored.')
   await page.getByRole('dialog', { name: 'Settings' }).getByRole('button', { name: 'Close' }).click()
+
   await expect(page.getByRole('checkbox', { name: 'AM Spine-Safe Warm-Up + Flat-Back / Right-Thoracic Prep done' })).toHaveAttribute('aria-checked', 'true')
   await expect(page.getByRole('region', { name: 'Lower A · heavy' }).getByText('PR e1RM 280 lb')).toBeVisible()
+  await expect(page.getByRole('region', { name: 'Daily check-in' }).getByText(/219\.4 lb/)).toBeVisible()
+  await tab(page, 'Weight').click()
+  await expect(page.getByRole('region', { name: 'Benchmark logs' }).getByText(/1\.55 miles · VO2max 44\.5/)).toBeVisible()
+  expect(errors).toEqual([])
 })
 
 test('before the plan starts, Today says when it does', async ({ page }) => {

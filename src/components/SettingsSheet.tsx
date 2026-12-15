@@ -2,27 +2,15 @@ import { useState, type DragEvent } from 'react'
 import formatGuide from '../../docs/plan-format.md?raw'
 import { checkUpdateNow } from '../lib/appUpdate'
 import { makeBackupV2, readBackup } from '../lib/backup'
+import { buildCoachingSnapshot } from '../lib/coachingExport'
 import { longDate, todayIso } from '../lib/dates'
+import { downloadJson, readJsonFile } from '../lib/download'
 import { useActiveBlueprint, usePlan, useStore, type Theme } from '../lib/store'
 import { APP_VERSION } from '../lib/version'
 import { Sheet } from './Sheet'
 import { sectionTitle } from './ui'
 
 type Msg = { ok: boolean; text: string } | null
-
-async function readJsonFile(file: File): Promise<unknown> {
-  if (file.size > 5_000_000) throw new Error('That file is too big to be a plan or backup.')
-  try { return JSON.parse(await file.text()) } catch { throw new Error('That file isn’t valid JSON.') }
-}
-
-function download(name: string, data: unknown) {
-  const url = URL.createObjectURL(new Blob([JSON.stringify(data, null, 1)], { type: 'application/json' }))
-  const a = document.createElement('a')
-  a.href = url
-  a.download = name
-  a.click()
-  setTimeout(() => URL.revokeObjectURL(url), 1000)
-}
 
 const row = 'flex min-h-12 w-full items-center justify-between gap-3 rounded-xl px-1 py-2 text-left text-sm font-medium'
 const fileRow = `${row} cursor-pointer`
@@ -107,12 +95,28 @@ export function SettingsSheet({ onClose }: { onClose: () => void }) {
     }
   }
 
+  const exportCoachingSnapshot = () => {
+    const asOf = todayIso()
+    const snapshot = buildCoachingSnapshot({
+      exercises,
+      blueprint: activeBlueprint,
+      plan,
+      workoutLogs: workout_logs,
+      setLogs: set_logs,
+      dailyCheckins: daily_checkins,
+      benchmarkLogs: benchmark_logs,
+      asOfDate: asOf,
+    })
+    downloadJson(`durata-coaching-snapshot-${asOf}.json`, snapshot)
+    setMsg({ ok: true, text: `Coaching snapshot exported (${snapshot.lift_progression.length} lifts, ${snapshot.auto_regulation_flags.length} alerts).` })
+  }
+
   const copyGuide = async () => {
     try {
       await navigator.clipboard.writeText(formatGuide)
       setMsg({ ok: true, text: 'Copied. Paste it with your new plan to generate a Durata plan file.' })
     } catch {
-      download('durata-plan-format.md', formatGuide)
+      downloadJson('durata-plan-format.md', formatGuide)
     }
   }
 
@@ -182,13 +186,16 @@ export function SettingsSheet({ onClose }: { onClose: () => void }) {
         {msg && <p role="status" className={`whitespace-pre-line rounded-2xl px-3 py-2 text-sm ${msg.ok ? 'bg-green-50 text-green-800' : 'bg-red-50 text-red-700'}`}>{msg.text}</p>}
 
         <section>
-          <p className={sectionTitle}>Backup</p>
-          <p className="mb-1 text-sm text-neutral-500">Everything is saved locally on this device. Export a full 4-layer backup anytime.</p>
+          <p className={sectionTitle}>Coaching & Full Backup</p>
+          <p className="mb-1 text-sm text-neutral-500">Export a compact AI coaching summary, or export/restore 100% of your programs, sets, and check-ins.</p>
           <div className="divide-y divide-neutral-200/70">
-            <button onClick={() => download(`durata-backup-${todayIso()}.json`, makeBackupV2({ exercises, programs, activeProgramId, workout_logs, set_logs, daily_checkins, benchmark_logs }))} className={row}>
-              Export a backup<span className="text-neutral-400">.json</span>
+            <button onClick={exportCoachingSnapshot} className={row}>
+              Export Coaching Snapshot (JSON)<span className="text-neutral-400">.json</span>
             </button>
-            <label className={fileRow}>Restore a backup<span className="text-neutral-400">.json</span>
+            <button onClick={() => downloadJson(`durata-backup-${todayIso()}.json`, makeBackupV2({ exercises, programs, activeProgramId, workout_logs, set_logs, daily_checkins, benchmark_logs }))} className={row}>
+              Full Backup (JSON)<span className="text-neutral-400">.json</span>
+            </button>
+            <label className={fileRow}>Restore Backup (JSON)<span className="text-neutral-400">.json</span>
               <input type="file" accept="application/json,.json" className="sr-only" aria-label="Restore a backup" onChange={(e) => { void importBackup(e.target.files?.[0]); e.target.value = '' }} />
             </label>
           </div>

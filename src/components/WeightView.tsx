@@ -1,5 +1,8 @@
 import { useMemo, useState } from 'react'
+import { makeBackupV2, readBackup } from '../lib/backup'
+import { buildCoachingSnapshot } from '../lib/coachingExport'
 import { longDate, shortDate } from '../lib/dates'
+import { downloadJson, readJsonFile } from '../lib/download'
 import { estimateCooperVo2max } from '../lib/history'
 import { weekOf } from '../lib/plan'
 import { analyzeCardioTrends, analyzeWeightTrend, evaluateAutoRegulationAlerts } from '../lib/progression'
@@ -22,10 +25,13 @@ const optNum = (t: string) => {
   return t.trim() !== '' && Number.isFinite(n) && n >= 0 ? n : undefined
 }
 
-/** Morning weigh-ins, rolling trends, VO2max/W/kg/Zone 2 progress snapshot, and benchmark logs. */
+/** Morning weigh-ins, rolling trends, VO2max/W/kg/Zone 2 progress snapshot, coaching export, and benchmark logs. */
 export function WeightView({ today }: { today: string }) {
   const plan = usePlan()
   const blueprint = useActiveBlueprint()
+  const exercises = useStore((s) => s.exercises)
+  const programs = useStore((s) => s.programs)
+  const activeProgramId = useStore((s) => s.activeProgramId)
   const weights = useStore((s) => s.weights)
   const dailyCheckins = useStore((s) => s.daily_checkins)
   const workoutLogs = useStore((s) => s.workout_logs)
@@ -34,9 +40,12 @@ export function WeightView({ today }: { today: string }) {
   const setWeight = useStore((s) => s.setWeight)
   const addBenchmark = useStore((s) => s.addBenchmark)
   const deleteBenchmark = useStore((s) => s.deleteBenchmark)
+  const restore = useStore((s) => s.restore)
+  const restoreV2 = useStore((s) => s.restoreV2)
 
   const [date, setDate] = useState(today)
   const [text, setText] = useState(weights[today] != null ? String(weights[today]) : '')
+  const [exportMsg, setExportMsg] = useState<{ ok: boolean; text: string } | null>(null)
   const lb = Number(text)
   const valid = text.trim() !== '' && Number.isFinite(lb) && lb > 50 && lb < 700
 
@@ -71,6 +80,58 @@ export function WeightView({ today }: { today: string }) {
   const rateText = weightTrend.rateLbPerWeek14d != null
     ? `${weightTrend.rateLbPerWeek14d > 0 ? '+' : ''}${weightTrend.rateLbPerWeek14d} lb/wk`
     : '–'
+
+  const exportCoaching = () => {
+    const snapshot = buildCoachingSnapshot({
+      exercises,
+      blueprint,
+      plan,
+      workoutLogs,
+      setLogs,
+      dailyCheckins,
+      benchmarkLogs: benchmarks,
+      asOfDate: today,
+    })
+    downloadJson(`durata-coaching-snapshot-${today}.json`, snapshot)
+    setExportMsg({ ok: true, text: `Coaching snapshot exported (${snapshot.lift_progression.length} lifts, ${snapshot.auto_regulation_flags.length} alerts).` })
+  }
+
+  const exportFullBackup = () => {
+    downloadJson(
+      `durata-backup-${today}.json`,
+      makeBackupV2({
+        exercises,
+        programs,
+        activeProgramId,
+        workout_logs: workoutLogs,
+        set_logs: setLogs,
+        daily_checkins: dailyCheckins,
+        benchmark_logs: benchmarks,
+      }),
+    )
+    setExportMsg({ ok: true, text: 'Full backup exported.' })
+  }
+
+  const handleRestore = async (file?: File) => {
+    if (!file) return
+    try {
+      const r = readBackup(await readJsonFile(file))
+      if ('error' in r) return setExportMsg({ ok: false, text: r.error })
+      if (r.backup.version === 2) {
+        const pCount = Object.keys(r.backup.programs).length
+        const sCount = r.backup.set_logs.length
+        const cCount = Object.keys(r.backup.daily_checkins).length
+        if (!confirm(`Restore full backup? (${pCount} programs, ${sCount} logged sets, ${cCount} daily check-ins)`)) return
+        restoreV2(r.backup)
+      } else {
+        if (!confirm(`Restore legacy backup? (${Object.keys(r.backup.logs).length} logged days, ${Object.keys(r.backup.weights).length} weigh-ins)`)) return
+        restore(r.backup)
+      }
+      setExportMsg({ ok: true, text: 'Full backup restored.' })
+    } catch (e) {
+      setExportMsg({ ok: false, text: (e as Error).message })
+    }
+  }
 
   return (
     <div className="space-y-4">
@@ -112,6 +173,27 @@ export function WeightView({ today }: { today: string }) {
               {cardioTrends.bikePower.latest?.wPerKg != null ? `${cardioTrends.bikePower.latest.wPerKg} W/kg` : 'No test yet'}
             </p>
           </div>
+        </div>
+
+        <div className="mt-3 space-y-2 border-t border-neutral-200/70 pt-3">
+          <button onClick={exportCoaching} className="min-h-11 w-full rounded-2xl bg-neutral-900 px-4 py-2.5 text-sm font-semibold text-surface">
+            Export Coaching Snapshot (JSON)
+          </button>
+          <div className="grid grid-cols-2 gap-2">
+            <button onClick={exportFullBackup} className="min-h-11 rounded-2xl bg-neutral-100 px-3 py-2 text-xs font-semibold text-neutral-700">
+              Full Backup (JSON)
+            </button>
+            <label className="flex min-h-11 cursor-pointer items-center justify-center rounded-2xl bg-neutral-100 px-3 py-2 text-xs font-semibold text-neutral-700">
+              Restore Backup (JSON)
+              <input type="file" accept="application/json,.json" className="sr-only" aria-label="Restore backup from Progress"
+                onChange={(e) => { void handleRestore(e.target.files?.[0]); e.target.value = '' }} />
+            </label>
+          </div>
+          {exportMsg && (
+            <p role="status" className={`rounded-xl px-3 py-2 text-xs ${exportMsg.ok ? 'bg-green-50 text-green-800' : 'bg-red-50 text-red-700'}`}>
+              {exportMsg.text}
+            </p>
+          )}
         </div>
       </section>
 
