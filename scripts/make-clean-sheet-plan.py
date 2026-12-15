@@ -351,10 +351,82 @@ for n, kind, _ in W:
         bullets = TESTS if n != 36 else TESTS[:1] + ['Body fat %'] + TESTS[1:]
         notes.append(dict(title=title, start=iso(s), end=iso(s + dt.timedelta(days=6)), bullets=bullets))
 
-MEALS_HI = [dict(name='Pre-AM fuel', food='30–40 g fast carbs + 25 g whey, 20–30 min before the AM session.'),
-            dict(name='Recovery bowl'), dict(name='Afternoon anchor'), dict(name='Big dinner')]
-MEALS_LO = MEALS_HI[1:]
-for k, t in T.items(): t['meals'] = MEALS_HI if k.endswith('-hi') else MEALS_LO
+# ---- meals: each day type's targets, built from the foods of the earlier menu ----
+# Per portion: (kcal, protein, carbs, fat). Cooked weights for meat and starch.
+F = {
+ 'whey': (120, 24, 3, 1.5), 'yogurt': (130, 23, 9, 0), 'blueberries': (80, 0.7, 19, 0.5), 'oats': (150, 5, 27, 3),
+ 'flax': (37, 1.3, 2, 3), 'walnuts': (185, 4.3, 4, 18.5), 'banana': (121, 1.5, 31, 0.4), 'honey': (64, 0, 17, 0),
+ 'chicken_oz': (47, 8.8, 0, 1.0), 'salmon_oz': (48, 7.7, 0, 1.6), 'sirloin_oz': (51, 8.5, 0, 1.9),
+ 'rice_cup': (205, 4.3, 45, 0.4), 'sweet_potato_oz': (25.6, 0.6, 5.9, 0), 'potato_oz': (26.6, 0.7, 6.0, 0),
+ 'veg': (110, 7.4, 22, 1.2), 'greens': (48, 3.9, 9.1, 0.4), 'oil_tbsp': (119, 0, 0, 13.5),
+}
+DINNERS = [('salmon', 'sweet_potato_oz', 'sweet potato'), ('chicken', 'rice_cup', 'rice'), ('salmon', 'sweet_potato_oz', 'sweet potato'),
+           ('chicken', 'rice_cup', 'rice'), ('sirloin', 'potato_oz', 'potatoes'), ('salmon', 'sweet_potato_oz', 'sweet potato'),
+           ('chicken', 'rice_cup', 'rice')]  # Mon..Sun, the earlier rotation: salmon Mon/Wed/Sat, steak Fri
+DINNER_NAME = {'salmon': 'Dinner: salmon', 'chicken': 'Dinner: chicken burrito bowl', 'sirloin': 'Dinner: steak and potatoes'}
+def total(parts):
+    return [round(sum(F[k][i] * q for k, q in parts), 1) for i in range(4)]
+def amt(x):
+    whole, frac = int(x), x - int(x)
+    f = {0: '', 0.25: '¼', 0.5: '½', 0.75: '¾'}[round(frac * 4) / 4]
+    return (str(whole) if whole else '') + f or '0'
+def day_meals(tkey, weekday):
+    t = T[tkey]; hi = tkey.endswith('-hi')
+    protein, starch, starch_word = DINNERS[weekday]
+    anchor_oz, dinner_oz = (5, 7) if hi else (7, 8)
+    fixed = ([('whey', 1), ('banana', 1)] if hi else []) + [('yogurt', 1), ('whey', 1), ('blueberries', 1), ('oats', 1), ('flax', 1),
+             ('walnuts', 1), ('chicken_oz', anchor_oz), ('veg', 1), (f'{protein}_oz', dinner_oz), ('greens', 1)]
+    k0, p0, c0, f0 = total(fixed)
+    # Carbs: extra fruit and honey in the bowl on big-carb days, then rice at the anchor and the dinner starch, in half-cup steps.
+    extra = []
+    need = t['carbs'] - c0
+    if need > 200: extra = [('banana', 1), ('honey', 1)]; need -= 48
+    units = max(0.5, round(need / 45.5 * 2) / 2)
+    # The dinner starch tops out at 2 cups rice (16 oz potato); the rest goes to the afternoon rice, up to 2.5 cups.
+    dinner_units = min(2.0, max(0.5, round(units / 2 * 2) / 2))
+    anchor_rice = min(2.5, max(0.5, units - dinner_units))
+    starch_q = dinner_units if starch == 'rice_cup' else dinner_units * 8   # 8 oz potato ≈ 1 cup rice
+    # Fat: olive oil to the target, in half-tablespoons, split across the anchor and dinner.
+    pre_fat = total(fixed + extra + [('rice_cup', anchor_rice), (starch, starch_q)])[3]
+    oil = max(0.5, round((t['fat'] - pre_fat) / 13.5 * 2) / 2)
+    parts = fixed + extra + [('rice_cup', anchor_rice), (starch, starch_q), ('oil_tbsp', oil)]
+    k, p, c, f = total(parts)
+    # Carb-heavy days bring extra protein from the starch: trim the afternoon chicken to stay on target.
+    trim = min(anchor_oz - 4, max(0, round((p - t['protein']) / F['chicken_oz'][1])))
+    if trim:
+        anchor_oz -= trim
+        parts = [(('chicken_oz', anchor_oz) if (kk == 'chicken_oz' and q == anchor_oz + trim) else (kk, q)) for kk, q in parts]
+        k, p, c, f = total(parts)
+    target_kcal = t['protein'] * 4 + t['carbs'] * 4 + t['fat'] * 9
+    assert abs(p - t['protein']) <= 12 and abs(c - t['carbs']) <= 20 and abs(f - t['fat']) <= 7 and abs(k - target_kcal) <= 110, (tkey, weekday, k, p, c, f, t)
+    anchor_oil = 0.5 if oil > 0.5 else 0
+    dinner_oil = oil - anchor_oil
+    cups = lambda q: f'{amt(q)} cup' + ('' if q <= 1 else 's')
+    starch_txt = f'{cups(starch_q)} rice' if starch == 'rice_cup' else f'{int(starch_q)} oz {starch_word}'
+    meals = []
+    if hi: meals.append(dict(name='Pre-AM fuel'))
+    meals.append(dict(name='Recovery bowl', **({'add': '1 banana + 1 tbsp honey'} if extra else {})))
+    meals.append(dict(name='Afternoon anchor', add=f'{anchor_oz} oz chicken · {cups(anchor_rice)} rice' + (f' · {amt(anchor_oil)} tbsp olive oil' if anchor_oil else '')))
+    meals.append(dict(name=DINNER_NAME[protein], add=f'{dinner_oz} oz {"steak" if protein == "sirloin" else protein} · {starch_txt} · {amt(dinner_oil)} tbsp olive oil'))
+    return meals, (round(k), round(p), round(c), round(f))
+RECIPES = {
+ 'Pre-AM fuel': '1 scoop whey in water + 1 large banana, 20–30 min before the AM session: about 35 g fast carbs and 25 g protein, counted in the day’s total.',
+ 'Recovery bowl': 'Within an hour after the AM session: 1 cup plain nonfat Greek yogurt, 1 scoop whey, 1 cup frozen wild blueberries, ½ cup dry oats, 1 tbsp ground flaxseed, 1 oz walnuts.',
+ 'Afternoon anchor': 'Chicken breast (cooked weight) and rice, with 2 cups broccoli or peppers. The amounts change with the day.',
+ 'Dinner: salmon': 'Wild salmon (cooked weight) and baked sweet potato, with the greens: 3 cups spinach or arugula and 1 cup cherry tomatoes, olive oil and vinegar.',
+ 'Dinner: chicken burrito bowl': 'Chicken breast (cooked weight) and rice with salsa, with the greens: 3 cups spinach or arugula and 1 cup cherry tomatoes, olive oil and vinegar.',
+ 'Dinner: steak and potatoes': 'Top sirloin (cooked weight, trimmed) and baked potatoes, with the greens: 3 cups spinach or arugula and 1 cup cherry tomatoes, olive oil and vinegar.',
+}
+FOOD_NOTES = [
+ 'Four meals: pre-AM fuel (high days only), the recovery bowl after the AM session, an afternoon anchor and a big dinner. Each day’s portions hit that day’s calories and protein, carbs and fat.',
+ 'Weigh meat and starch cooked. Swap freely: chicken, salmon, steak or 93% lean turkey ounce for ounce; 1 cup rice = 8 oz potato or sweet potato.',
+ 'Keep salmon at least twice a week. Dinners rotate: salmon Mon, Wed, Sat · chicken burrito bowl Tue, Thu, Sun · steak Fri.',
+ 'Finish dinner 2–3 hours before bed. Creatine 5 g, vitamin D3, omega-3 and electrolytes daily.',
+]
+MEAL_CHECK = {}
+for d in days:
+    if 'target' in d:
+        d['meals'], MEAL_CHECK[(d['target'], D(d['date']).weekday())] = day_meals(d['target'], D(d['date']).weekday())
 
 plan = {
  'format': 'durata-plan', 'version': 1, 'id': 'clean-sheet-36wk-2027', 'name': '36-Week Clean-Sheet',
@@ -362,6 +434,7 @@ plan = {
  'start': '2026-12-14', 'end': '2027-08-29',
  'phases': phases, 'weeks': weeks, 'targets': T, 'workouts': workouts, 'routines': routines,
  'effort': effort, 'notes': notes, 'days': days,
+ 'food': dict(recipes=RECIPES, notes=FOOD_NOTES),
 }
 json.dump(plan, open(sys.argv[1], 'w'), ensure_ascii=False, indent=1)
 print(len(days), 'days', days[0]['date'], days[-1]['date'])
