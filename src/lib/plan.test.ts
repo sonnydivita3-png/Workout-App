@@ -134,14 +134,17 @@ describe('the 36-Week Clean-Sheet plan file', () => {
 
   it('gives each lifting and lab day its block’s doses', () => {
     const rx = (k: string, d: string, i: number) => workoutOn(plan, k, d)!.version.exercises[i]
-    expect(rx('A', '2026-12-21', 0)).toMatchObject({ name: 'Pendulum squat or 45° leg press', prescription: '2 WU + 3 × 8–10', sets: 3, deload_sets: 2, target_rir: '2' })
-    expect(rx('A', '2027-03-15', 0)).toMatchObject({ prescription: '2 WU + 4 × 6–8', sets: 4, target_rir: '1-2' })
+    expect(rx('A', '2026-12-21', 0)).toMatchObject({ name: 'Pendulum squat or 45° leg press', prescription: '2 WU + 3 × 8–10', sets: 3, deload_sets: 2 })
+    expect(rx('A', '2027-03-15', 0)).toMatchObject({ prescription: '2 WU + 4 × 6–8', sets: 4 })
+    // No reps-in-reserve targets anywhere in the plan.
+    expect(JSON.stringify(plan)).not.toMatch(/RIR|target_rir|in reserve/i)
     expect(rx('A', '2027-06-07', 0)).toMatchObject({ prescription: '2 WU + 4 × 4–6', sets: 4 })
     expect(rx('A', '2026-12-21', 2)).toMatchObject({ name: 'SS-1 · 1-arm kneeling lat pulldown', superset_group: 'SS-1', prescription: '3 × 10–12 ea' })
     expect(rx('B', '2027-06-09', 3)).toMatchObject({ name: 'SS-1 · Incline chest-supported Y-T-W', prescription: '3 × 10' })
     expect(rx('C', '2027-06-11', 6)).toMatchObject({ name: 'SS-3 · Heavy turf sled push', prescription: '5 × 20 yd', sets: 5 })
     expect(rx('LabA', '2027-06-08', 5)).toMatchObject({ name: 'Self-corrected axial elongation dead hang', prescription: '3 × 40 s' })
     expect(rx('LabB', '2027-03-18', 6)).toMatchObject({ prescription: '3 × 25 s ea' })
+    expect([ '2026-12-24', '2027-03-18', '2027-06-10'].map((d) => rx('LabB', d, 5).prescription)).toEqual(['3 × 30 s', '3 × 35 s', '3 × 40 s'])
     // The same lift keeps one exercise key across blocks, so history carries over.
     expect(new Set(['2026-12-21', '2027-03-15', '2027-06-07'].map((d) => rx('A', d, 2).exercise_key))).toEqual(new Set(['one_arm_lat_pulldown']))
     for (const d of plan.days) for (const it of d.items) if (it.workout) {

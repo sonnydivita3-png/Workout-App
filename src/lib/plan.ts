@@ -64,8 +64,6 @@ export interface Exercise {
   exercise_key?: string
   /** Optional superset grouping badge (e.g. "SS-1"). */
   superset_group?: string | null
-  /** Target RIR string (e.g. "2", "1-2"). */
-  target_rir?: string
   /** Rest between sets in seconds. */
   rest_sec?: number
   /** Deload work sets when the week is a deload week. */

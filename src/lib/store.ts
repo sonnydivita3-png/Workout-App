@@ -150,7 +150,6 @@ export interface State {
     setNumber: number
     weightLb?: number
     reps?: number
-    rir?: number
     completed?: boolean
     supersetGroup?: string | null
     swappedFrom?: string
@@ -617,7 +616,7 @@ export const useStore = create<State>()(
         return { programs: { ...s.programs, [prog.id]: nextProg } }
       }),
 
-      logSet: ({ date, exerciseKey, exerciseName, setNumber, weightLb, reps, rir, completed, supersetGroup, swappedFrom }) => set((s) => {
+      logSet: ({ date, exerciseKey, exerciseName, setNumber, weightLb, reps, completed, supersetGroup, swappedFrom }) => set((s) => {
         const now = new Date().toISOString()
         const id = setLogId(date, exerciseKey, setNumber)
         const existingIdx = s.set_logs.findIndex((entry) => entry.id === id)
@@ -632,7 +631,7 @@ export const useStore = create<State>()(
           set_number: setNumber,
           weight_lb: weightLb !== undefined ? weightLb : prev?.weight_lb,
           reps: reps !== undefined ? reps : prev?.reps,
-          rir: rir !== undefined ? rir : prev?.rir,
+          ...(prev?.rir != null ? { rir: prev.rir } : {}), // kept on old entries, no longer logged or shown
           completed: completed !== undefined ? completed : (prev?.completed ?? false),
           superset_group: supersetGroup !== undefined ? supersetGroup : prev?.superset_group,
           swapped_from: swappedFrom ?? prev?.swapped_from,

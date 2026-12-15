@@ -31,7 +31,6 @@ describe('mid-plan adaptability: exercise swaps, day shifts, deload sets, check-
       setNumber: 1,
       weightLb: 225,
       reps: 6,
-      rir: 2,
       completed: true,
     })
 
@@ -82,7 +81,6 @@ describe('mid-plan adaptability: exercise swaps, day shifts, deload sets, check-
       setNumber: 1,
       weightLb: 235,
       reps: 5,
-      rir: 2,
       completed: true,
     })
 

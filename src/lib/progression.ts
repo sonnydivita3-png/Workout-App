@@ -38,7 +38,6 @@ function mean(values: number[]): number | null {
 export interface TopSetMetrics {
   weight_lb: number
   reps: number
-  rir?: number
   e1rm: number
   volume: number
 }
@@ -63,8 +62,8 @@ export interface ExerciseProgressionReport {
 
 export interface LastTimePerformance {
   date: string
-  sets: { set_number: number; weight_lb?: number; reps?: number; rir?: number }[]
-  topSet: { weight_lb?: number; reps?: number; rir?: number } | null
+  sets: { set_number: number; weight_lb?: number; reps?: number }[]
+  topSet: { weight_lb?: number; reps?: number } | null
   summary: string
 }
 
@@ -74,7 +73,6 @@ export interface DoubleProgressionSignal {
   lastDate?: string
   lastWeightLb?: number
   targetRepTop?: number
-  targetRir?: number | null
   reason?: string
 }
 
@@ -109,15 +107,6 @@ export function parseRepRange(prescriptionOrReps: string): { min: number; max: n
   return null
 }
 
-/** Parse the minimum acceptable RIR from a target RIR string ("2" -> 2, "1-2" -> 1, "N/A" -> null). */
-export function parseTargetRir(targetRir?: string | null): number | null {
-  if (!targetRir) return null
-  const clean = targetRir.trim()
-  if (!clean || /^n\/a$/i.test(clean)) return null
-  const m = /(\d+(?:\.\d+)?)/.exec(clean)
-  return m ? Number(m[1]) : null
-}
-
 /** Compute Epley e1RM, top-set metrics, session volume, and trend for a canonical `exercise_key` across all programs. */
 export function analyzeExerciseProgression(
   setLogs: SetLogEntry[],
@@ -136,7 +125,7 @@ export function analyzeExerciseProgression(
         sessionVolume += vol
         const e = estimate1RM(st.weight_lb, st.reps)
         if (e != null && (!topSet || e > topSet.e1rm || (e === topSet.e1rm && st.weight_lb > topSet.weight_lb))) {
-          topSet = { weight_lb: st.weight_lb, reps: st.reps, rir: st.rir, e1rm: e, volume: Math.round(vol) }
+          topSet = { weight_lb: st.weight_lb, reps: st.reps, e1rm: e, volume: Math.round(vol) }
         }
       }
     }
@@ -168,7 +157,7 @@ export function analyzeExerciseProgression(
   return { exercise_key: exerciseKey, sessions, bestE1rm, latestSession, e1rmDelta, trend }
 }
 
-/** Return "Last Time" weight, reps, and RIR for a prescribed lift strictly before `beforeDate`. */
+/** Return "Last Time" weight and reps for a prescribed lift strictly before `beforeDate`. */
 export function getLastTimePerformance(
   setLogs: SetLogEntry[],
   exerciseKey: string,
@@ -182,18 +171,16 @@ export function getLastTimePerformance(
     set_number: s.set_number,
     weight_lb: s.weight_lb,
     reps: s.reps,
-    rir: s.rir,
   }))
 
   const best = prev.topSet
-    ? { weight_lb: prev.topSet.weight_lb, reps: prev.topSet.reps, rir: prev.topSet.rir }
+    ? { weight_lb: prev.topSet.weight_lb, reps: prev.topSet.reps }
     : sets.find((s) => s.weight_lb != null || s.reps != null) ?? null
 
   const parts: string[] = []
   if (best?.weight_lb != null && best?.reps != null) parts.push(`${best.weight_lb} lb × ${best.reps}`)
   else if (best?.reps != null) parts.push(`${best.reps} reps`)
   else if (best?.weight_lb != null) parts.push(`${best.weight_lb} lb`)
-  if (best?.rir != null) parts.push(`@ RIR ${best.rir}`)
 
   return {
     date: prev.date,
@@ -205,8 +192,8 @@ export function getLastTimePerformance(
 
 /**
  * Double Progression detector:
- * When the latest session's prescribed work sets ALL hit the top of the target rep range
- * at or better than target RIR (rir >= minTargetRir), emit "Ready to Progress (+load)".
+ * When the latest session's prescribed work sets ALL hit the top of the target rep range, emit
+ * "Ready to Progress (+load)".
  */
 export function checkDoubleProgression(
   setLogs: SetLogEntry[],
@@ -214,7 +201,6 @@ export function checkDoubleProgression(
     exerciseKey: string
     prescribedSets: number
     prescription: string
-    targetRir?: string | null
     asOfDate?: string
     strictlyBefore?: boolean
   },
@@ -222,7 +208,6 @@ export function checkDoubleProgression(
   const repRange = parseRepRange(opts.prescription)
   if (!repRange || opts.prescribedSets < 1) return { ready: false, signal: null }
 
-  const minRir = parseTargetRir(opts.targetRir)
   const sessions = getExerciseHistory(setLogs, opts.exerciseKey).filter((s) => {
     if (!opts.asOfDate) return true
     return opts.strictlyBefore ? s.date < opts.asOfDate : s.date <= opts.asOfDate
@@ -237,14 +222,8 @@ export function checkDoubleProgression(
   const allHitTopReps = evaluated.every((s) => (s.reps ?? 0) >= repRange.max)
   if (!allHitTopReps) return { ready: false, signal: null }
 
-  if (minRir != null) {
-    const allMetRir = evaluated.every((s) => s.rir != null && s.rir >= minRir)
-    if (!allMetRir) return { ready: false, signal: null }
-  }
-
   const weights = evaluated.map((s) => s.weight_lb).filter((w): w is number => w != null)
   const lastWeightLb = weights.length ? Math.max(...weights) : undefined
-  const rirLabel = minRir != null ? ` at ≥${minRir} RIR` : ''
 
   return {
     ready: true,
@@ -252,8 +231,7 @@ export function checkDoubleProgression(
     lastDate: latest.date,
     lastWeightLb,
     targetRepTop: repRange.max,
-    targetRir: minRir,
-    reason: `Hit ${opts.prescribedSets}×${repRange.max}${rirLabel} on ${latest.date}.`,
+    reason: `Hit ${opts.prescribedSets}×${repRange.max} on ${latest.date}.`,
   }
 }
 

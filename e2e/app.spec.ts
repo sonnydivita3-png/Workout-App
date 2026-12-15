@@ -15,7 +15,7 @@ async function open(page: Page, when = '2026-12-21T08:00:00') {
 const tab = (page: Page, name: string) => page.getByRole('navigation', { name: 'Main' }).getByRole('button', { name })
 const saved = async (page: Page) => JSON.parse((await page.evaluate(() => localStorage.getItem('durata-v2')))!).state
 
-test('default 36-week program: <=2-tap set logging (weight/reps/RIR), check-in, and persistence', async ({ page }) => {
+test('default 36-week program: <=2-tap set logging (weight/reps), check-in, and persistence', async ({ page }) => {
   const errors = await open(page)
   await expect(page.getByRole('heading', { name: 'Today' })).toBeVisible()
   await expect(page.getByText('Week 1 of 36')).toBeVisible()
@@ -24,13 +24,14 @@ test('default 36-week program: <=2-tap set logging (weight/reps/RIR), check-in, 
   // The post-lift Zone 2 finisher.
   await page.getByRole('checkbox', { name: 'Z2 finisher done' }).click()
 
-  // Expand the first lift, log weight, reps, RIR, and 1-tap complete set 1.
+  // Expand the first lift, log weight and reps, and 1-tap complete set 1. There's no reps-in-reserve field.
   const lowerA = page.getByRole('region', { name: 'Strength A' })
   await expect(lowerA.getByText('Monday · quad, push, pull · Block 1 · 0 of 8 exercises')).toBeVisible()
   await lowerA.getByRole('button', { name: /Pendulum squat or 45° leg press/ }).click()
   await lowerA.getByLabel('Pendulum squat or 45° leg press set 1 weight').fill('225')
   await lowerA.getByLabel('Pendulum squat or 45° leg press set 1 reps').fill('6')
-  await lowerA.getByLabel('Pendulum squat or 45° leg press set 1 RIR').fill('2')
+  await expect(lowerA.getByLabel('Pendulum squat or 45° leg press set 1 RIR')).toHaveCount(0)
+  await expect(lowerA.getByText(/RIR/)).toHaveCount(0)
   await lowerA.getByRole('checkbox', { name: 'Pendulum squat or 45° leg press set 1 done' }).click()
   await expect(lowerA.getByText('PR e1RM 270 lb')).toBeVisible()
 
@@ -59,7 +60,8 @@ test('default 36-week program: <=2-tap set logging (weight/reps/RIR), check-in, 
   const s = await saved(page)
   expect(s.activeProgramId).toBe('clean-sheet-36wk-2027')
   expect(Object.keys(s.programs)).toEqual(['clean-sheet-36wk-2027'])
-  expect(s.set_logs[0]).toMatchObject({ exercise_key: 'pendulum_squat', weight_lb: 225, reps: 6, rir: 2, completed: true })
+  expect(s.set_logs[0]).toMatchObject({ exercise_key: 'pendulum_squat', weight_lb: 225, reps: 6, completed: true })
+  expect(s.set_logs[0].rir).toBeUndefined()
   expect(s.daily_checkins['2026-12-21']).toMatchObject({ weight_lb: 219.8, resting_hr_bpm: 54, back_pain: 1, shoulder_pain: 2 })
   expect(errors).toEqual([])
 })
@@ -223,7 +225,6 @@ test('export coaching snapshot and full v2 backup / restore cleanly across Setti
   await lowerA.getByRole('button', { name: /Pendulum squat or 45° leg press/ }).click()
   await lowerA.getByLabel('Pendulum squat or 45° leg press set 1 weight').fill('240')
   await lowerA.getByLabel('Pendulum squat or 45° leg press set 1 reps').fill('5')
-  await lowerA.getByLabel('Pendulum squat or 45° leg press set 1 RIR').fill('2')
   await lowerA.getByRole('checkbox', { name: 'Pendulum squat or 45° leg press set 1 done' }).click()
 
   // Log check-in + Cooper benchmark so all 4 layers are populated.
@@ -310,7 +311,7 @@ test('progression & auto-regulation: Ready to Progress badge, Progress Snapshot,
   await ci.getByLabel('Check-in weight').fill('219.2')
   await ci.getByLabel('Back pain score').fill('3')
 
-  // Seed baseline pain=0 on Dec 21, elevated back_pain=3 on Dec 22, and 3 × 10 @ RIR 2 on the Dec 21 first lift (top of 8–10).
+  // Seed baseline pain=0 on Dec 21, elevated back_pain=3 on Dec 22, and 3 × 10 on the Dec 21 first lift (top of 8–10).
   await page.evaluate(() => {
     const raw = JSON.parse(localStorage.getItem('durata-v2')!)
     raw.state.daily_checkins['2026-12-21'] = { date: '2026-12-21', weight_lb: 220, back_pain: 0, updated_at: '2026-12-21T07:00:00Z' }
@@ -326,7 +327,6 @@ test('progression & auto-regulation: Ready to Progress badge, Progress Snapshot,
       set_number: n,
       weight_lb: 225,
       reps: 10,
-      rir: 2,
       completed: true,
       logged_at: '2026-12-21T08:00:00Z',
     }))

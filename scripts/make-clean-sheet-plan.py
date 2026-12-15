@@ -169,23 +169,22 @@ for n, kind, goal in W:
         add(mon + dt.timedelta(days=i), items, lo if i in (3, 6) else hi, labels[i])
 
 # ---- workouts (from the backs), one version per block ----
-BL = [('Block 1', '2026-12-14', '2027-03-14', '2'), ('Block 2', '2027-03-15', '2027-06-06', '1-2'), ('Block 3', '2027-06-07', '2027-08-29', '1-2')]
+BL = [('Block 1', '2026-12-14', '2027-03-14'), ('Block 2', '2027-03-15', '2027-06-06'), ('Block 3', '2027-06-07', '2027-08-29')]
 WU = '2 WU + '
-def ex(key, name, rx, ss=None, rir=None):
+def ex(key, name, rx, ss=None):
     first = rx.removeprefix(WU).split(' ')[0]
     e = dict(name=f'{ss} · {name}' if ss else name, prescription=rx, sets=int(first) if first.isdigit() else 1,
              exercise_key=key, deload_sets=2)
     if ss: e['superset_group'] = ss
-    if rir: e['target_rir'] = rir
     return e
 def table(rows):
     """rows: (key, name, superset, [Block 1, Block 2, Block 3 doses]); the first two are the day's main lifts (2 WU)."""
     out = []
-    for bi, (label, s, e, rir) in enumerate(BL):
+    for bi, (label, s, e) in enumerate(BL):
         exs = []
         for i, (key, name, ss, doses) in enumerate(rows):
             rx = (WU if ss is None else '') + doses[bi]
-            exs.append(ex(key, name, rx, ss, rir if ss is None else None))
+            exs.append(ex(key, name, rx, ss))
         out.append(dict(label=label, start=s, end=e, exercises=exs))
     return out
 
@@ -224,7 +223,7 @@ LIFT = ('2 WU = two warm-up sets before the work sets: 50% × 6, then 75% × 3. 
 
 def lab_table(rows):
     return [dict(label=label, start=s, end=e, exercises=[ex(k, nm, doses[bi], None) | {'deload_sets': None} for k, nm, doses in rows])
-            for bi, (label, s, e, _) in enumerate(BL)]
+            for bi, (label, s, e) in enumerate(BL)]
 LAB_A = [
  ('wall_thoracic_flexion_breath', 'Wall thoracic flexion + posterior rib breath', ['3 × 6 breaths'] * 3),
  ('r_bolster_left_open_book', 'R-side bolster, left-concave + LEFT open book', ['3 × 8 L'] * 3),
@@ -239,7 +238,7 @@ LAB_B = [
  ('doorway_pec_minor_stretch', 'Doorway pec minor stretch (R-bias)', ['2 × 60 s R / 1 × 45 s L'] * 3),
  ('prone_scapular_cars', 'Prone scapular CARs (swimmers)', ['2 × 6'] * 3),
  ('half_kneeling_anti_rotation_chop', 'Half-kneeling slow cable anti-rotation chop', ['3 × 10 ea'] * 3),
- ('asym_side_plank', 'SS-1 · Asymmetric side plank (3 R-down / 2 L-down)', ['3 × 30 s', '3 × 35 s', '3 × 45 s']),
+ ('asym_side_plank', 'SS-1 · Asymmetric side plank (3 R-down / 2 L-down)', ['3 × 30 s', '3 × 35 s', '3 × 40 s']),  # printed 45 s; 40 s keeps the +5 s a block of every other hold
  ('copenhagen_adductor_plank', 'SS-1 · Copenhagen adductor plank', ['3 × 20 s ea', '3 × 25 s ea', '3 × 30 s ea']),
 ]
 FLEX = [(k, nm, ['2 × 60 s ea'] * 3) for k, nm in [
@@ -273,7 +272,7 @@ workouts = {
  'C': dict(name='Strength C', short='Str C', focus='Friday · unilateral, pull, arms, turf', notes=[LIFT], versions=table(C)),
  'LabA': dict(name='Spine lab A', short='Lab A', focus='Tuesday', notes=[SPINE], versions=clean(lab_table(LAB_A))),
  'LabB': dict(name='Spine lab B', short='Lab B', focus='Thursday', notes=[SPINE], versions=clean(lab_table(LAB_B))),
- 'Flex': dict(name='Full flex', short='Flex', focus='Saturday · 30 min', versions=clean(lab_table(FLEX))),
+ 'Flex': dict(name='Full flex', short='Flex', focus='Saturday', versions=clean(lab_table(FLEX))),
 }
 
 workouts['Up'] = LAUNCH_UP  # the one-day launch session goes last on the Plan tab
@@ -290,9 +289,9 @@ phases = [
  dict(name='Launch week', start='2026-12-14', end='2026-12-20',
       summary='Starts Tue, Dec 15: upper-only push/pull with the chest, row and chin-up tests after Monday’s heavy leg day, then a fresh 2k row Wednesday and spaced tests Thu and Sat.'),
  dict(name='Block 1 · Engine & cut base', start='2026-12-21', end='2027-03-14',
-      summary='Baseline tests, iso-lateral full-body lifting (8–12 reps, 2 RIR), threshold and incline VO2. Steady ~1.3 lb a week.'),
+      summary='Baseline tests, iso-lateral full-body lifting (8–12 reps), threshold and incline VO2. Steady ~1.3 lb a week.'),
  dict(name='Block 2 · VO2max intensification', start='2027-03-15', end='2027-06-06',
-      summary='Heavy full-body (4 × 6–8, 1–2 RIR), erg 40/20s and run VO2max, 70-min Thursday Zone 2. Break 200 lb.'),
+      summary='Heavy full-body (4 × 6–8), erg 40/20s and run VO2max, 70-min Thursday Zone 2. Break 200 lb.'),
  dict(name='Block 3 · Final shred & maintain strength', start='2027-06-07', end='2027-08-29',
       summary='Maintain strength (4 × 4–7), fast 6 × 3 min runs, ~0.9 lb a week. Reverse diet weeks 34–36, final benchmarks Aug 23–29.'),
 ]
@@ -301,7 +300,6 @@ effort = [
  dict(term='Zone 2', meaning='65–75% of max heart rate, RPE 3–4/10, conversational.'),
  dict(term='Threshold', meaning='85–88% of max heart rate, RPE 7.5–8/10.'),
  dict(term='VO2', meaning='Use the session’s RPE, watt or pace target first: heart rate lags on short reps.'),
- dict(term='RIR', meaning='Reps in reserve: stop that many reps short of failure.'),
  dict(term='PM', meaning='Optional 45–60 min fat-loss or recovery session. The day counts as done without it.'),
 ]
 
@@ -323,7 +321,7 @@ notes = [
  month('2026-12-14', '2027-01-03', ['Tue, Dec 15 (start): upper-only push/pull with the iso chest and row 8RM and max chin-up tests, spine lab A (25 min) and a 20 min Zone 2 flush.',
    'Wed, Dec 16: fresh 2,000 m row test and spine lab B, no lifting. Thu: hip thrust 6RM. Fri: light legs. Sat: 1.5-mile run test + InBody. Leg press 6RM is logged fresh on Mon, Dec 21.',
    'Dec 21 (week 1): full Block 1 rhythm begins. Holiday weeks stay normal: shift a day if needed, don’t drop it.']),
- month('2027-01-04', '2027-01-31', ['Weeks 2–5: build consistency on 3 × 8 min threshold and 5 × 3 min incline VO2. Add weight when all sets hit the top of the range at 2 RIR.',
+ month('2027-01-04', '2027-01-31', ['Weeks 2–5: build consistency on 3 × 8 min threshold and 5 × 3 min incline VO2. Add weight when all sets hit the top of the range.',
    'Jan 25–31 (week 6): true deload + maintenance diet break. Expect the scale to hold flat around 214.6 lb.']),
  month('2027-02-01', '2027-02-28', ['Feb 1: threshold expands to 3 × 10 min; Saturday VO2 to 4 × 4 min.',
    'Four straight push weeks after the January deload. Mar 1: deload + diet break (week 11), then a fresh retest week (week 12).']),

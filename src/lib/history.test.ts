@@ -47,7 +47,6 @@ describe('canonical exercise_key history, PRs, e1RM, and cross-program persisten
       setNumber: 1,
       weightLb: 245,
       reps: 5,
-      rir: 2,
       completed: true,
     })
 
@@ -65,7 +64,6 @@ describe('canonical exercise_key history, PRs, e1RM, and cross-program persisten
       setNumber: 1,
       weightLb: 265,
       reps: 5,
-      rir: 1.5,
       completed: true,
     })
 
@@ -102,7 +100,8 @@ describe('canonical exercise_key history, PRs, e1RM, and cross-program persisten
     expect(pr.bestSet).toMatchObject({ weight_lb: 265, reps: 5, date: '2026-12-21' })
 
     const prev = getLastSetsBefore(sets, 'trap_bar_deadlift', '2027-01-04')
-    expect(prev[0]).toMatchObject({ weight_lb: 265, reps: 5, rir: 1.5 })
+    expect(prev[0]).toMatchObject({ weight_lb: 265, reps: 5 })
+    expect(prev[0].rir).toBeUndefined()
   })
 
   it('migrates legacy v3 durata-v2 state into the 4-layer v4 store without losing any logs or weights', () => {
@@ -148,7 +147,7 @@ describe('canonical exercise_key history, PRs, e1RM, and cross-program persisten
 
   it('round-trips a full 4-layer v2 backup cleanly', () => {
     const s = useStore.getState()
-    s.logSet({ date: '2026-12-14', exerciseKey: 'incline_db_press', exerciseName: 'Incline DB press', setNumber: 1, weightLb: 65, reps: 8, rir: 2, completed: true })
+    s.logSet({ date: '2026-12-14', exerciseKey: 'incline_db_press', exerciseName: 'Incline DB press', setNumber: 1, weightLb: 65, reps: 8, completed: true })
     s.upsertCheckin('2026-12-14', { weight_lb: 219.8, waist_in: 36.2, resting_hr_bpm: 54, back_pain: 1, shoulder_pain: 2, calories_eaten: 2640, optional_pm_completed: true })
     s.addBenchmark({ date: '2026-12-19', type: 'cooper_12min', metric: 'Cooper 12-min run', value: 1.55, unit: 'miles', secondary: { est_vo2max: 44.5 } })
 

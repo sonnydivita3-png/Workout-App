@@ -50,7 +50,7 @@ export interface CoachingLiftSummary {
   trend: 'up' | 'flat' | 'down' | 'insufficient'
   latest_session: {
     date: string
-    top_set: { weight_lb: number; reps: number; rir?: number; e1rm: number } | null
+    top_set: { weight_lb: number; reps: number; e1rm: number } | null
     session_volume: number
   } | null
   stalled: boolean
@@ -213,7 +213,6 @@ export function buildCoachingSnapshot(params: {
               ? {
                   weight_lb: rep.latestSession.topSet.weight_lb,
                   reps: rep.latestSession.topSet.reps,
-                  ...(rep.latestSession.topSet.rir != null ? { rir: rep.latestSession.topSet.rir } : {}),
                   e1rm: rep.latestSession.topSet.e1rm,
                 }
               : null,

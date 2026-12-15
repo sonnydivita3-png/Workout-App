@@ -249,7 +249,7 @@ describe('buildCoachingSnapshot', () => {
       stalled: false,
       latest_session: {
         date: '2026-12-28',
-        top_set: { weight_lb: 245, reps: 6, rir: 2, e1rm: 294 },
+        top_set: { weight_lb: 245, reps: 6, e1rm: 294 },
         session_volume: 1470,
       },
     })
@@ -273,7 +273,6 @@ describe('Full v2 Backup / Restore round-trip', () => {
       setNumber: 1,
       weightLb: 265,
       reps: 5,
-      rir: 2,
       completed: true,
     })
     store.upsertCheckin('2026-12-14', {

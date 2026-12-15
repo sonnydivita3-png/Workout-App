@@ -5,7 +5,7 @@ Standing project rules and engineering guidelines for **Durata**.
 ## Standing Product & Architecture Rules
 
 1. **Ultra-clean, modern, minimalist UI:** Follow a Linear / Apple Fitness aesthetic—generous whitespace, high-contrast typography, subtle borders, tabular numerals (`tabular-nums`), and zero clutter. Use theme tokens from `src/index.css` (no stray hex values) and maintain WCAG AA contrast in both light and dark themes.
-2. **Mobile-first gym usability:** Logging a set (weight, reps, RIR) must take **≤ 2 taps** with large thumb targets (≥ 44×44 px), zero horizontal scroll at `360–430 px` width, and quick pre-fill from previous sessions.
+2. **Mobile-first gym usability:** Logging a set (weight, reps) must take **≤ 2 taps** with large thumb targets (≥ 44×44 px), zero horizontal scroll at `360–430 px` width, and quick pre-fill from previous sessions.
 3. **Decoupled data layers:** Never couple workout logs to a hardcoded plan. Keep immutable/versioned **Program Blueprints** (`programs`) strictly separate from **Workout Logs & Set Logs** (`workout_logs`, `set_logs`) and **Daily Check-Ins & Benchmark Logs** (`daily_checkins`, `benchmark_logs`).
 4. **Canonical exercise history:** Link all exercise history by a canonical `exercise_key` (e.g., `trap_bar_deadlift`) in `exercises` so PRs, e1RM, and prior working sets carry seamlessly across plan changes.
 5. **Non-destructive adaptability:** Mid-plan edits, exercise swaps (`today` or `future`), day rescheduling/shifts, or importing/activating a new plan must **NEVER** delete or overwrite prior logged sessions.

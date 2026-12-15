@@ -283,7 +283,6 @@ function formatPrescription(ex: NormalizedExercise): string {
 function formatExerciseNote(ex: NormalizedExercise): string | undefined {
   const meta = [
     ex.warmup_sets ? `Warm-up: ${ex.warmup_sets}` : '',
-    ex.target_rir && ex.target_rir !== 'N/A' ? `RIR ${ex.target_rir}` : '',
     ex.rest_sec > 0 ? `Rest ${ex.rest_sec} s` : '',
     ex.deload_work_sets !== ex.work_sets ? `Deload: ${ex.deload_work_sets} sets` : '',
   ].filter(Boolean).join(' · ')
@@ -304,7 +303,6 @@ function mapExercise(ex: NormalizedExercise): Exercise {
     sets: ex.work_sets,
     exercise_key: ex.exercise_key || normalizeExerciseKey(ex.name),
     superset_group: ex.superset_group,
-    target_rir: ex.target_rir,
     rest_sec: ex.rest_sec,
     deload_sets: ex.deload_work_sets,
     ...(note ? { note } : {}),
@@ -516,7 +514,7 @@ export function blueprintToPlan(blueprint: ProgramBlueprint): Plan {
       muscles ? `Focus areas: ${muscles}.` : '',
       wuName ? `Warm-up: ${wuName} (${blueprint.warmup_templates[first.warmup_template_id!].duration_min} min).` : '',
       'Deload weeks (6, 11, 18, 23, 30, 35, 42, 47): 2 work sets per lift at normal weight.',
-      'Tap any exercise to log sets (weight, reps, RIR) or swap it for today or future weeks.',
+      'Tap any exercise to log sets (weight, reps) or swap it for today or future weeks.',
     ].filter(Boolean)
 
     workouts[meta.key] = {
@@ -714,7 +712,7 @@ export function blueprintToPlan(blueprint: ProgramBlueprint): Plan {
       { term: 'Zone 2', meaning: '65–75% max HR, RPE 3–4/10, conversational nasal/easy pace.' },
       { term: 'Bike 30/15s', meaning: '30 s hard @ 90–95% max HR (RPE 8–9/10), 15 s easy; 3 min easy between sets.' },
       { term: 'Norwegian intervals', meaning: '4×3 to 5×5 min @ 90–95% max HR (RPE 8.5–9/10); 3 min easy jog/walk recovery.' },
-      { term: 'Double progression', meaning: 'Work at 1–2 RIR; add load once all work sets hit the top of the rep range cleanly.' },
+      { term: 'Double progression', meaning: 'Add load once all work sets hit the top of the rep range cleanly.' },
       { term: 'Deload + diet break', meaning: '2 work sets per lift at normal weight, easy Zone 1–2 only, no optional PM sessions.' },
     ],
     notes,
