@@ -403,8 +403,8 @@
      "exercises": [
       {
        "name": "Pendulum squat or 45° leg press",
-       "prescription": "2 WU + 3 × 8–10",
-       "sets": 3,
+       "prescription": "2 WU + 4 × 8–10",
+       "sets": 4,
        "exercise_key": "pendulum_squat",
        "deload_sets": 2
       },
@@ -472,8 +472,8 @@
      "exercises": [
       {
        "name": "Pendulum squat or 45° leg press",
-       "prescription": "2 WU + 4 × 6–8",
-       "sets": 4,
+       "prescription": "2 WU + 5 × 6–8",
+       "sets": 5,
        "exercise_key": "pendulum_squat",
        "deload_sets": 2
       },
@@ -837,8 +837,8 @@
      "exercises": [
       {
        "name": "Front-foot elevated DB reverse lunge",
-       "prescription": "2 WU + 3 × 8–10 ea",
-       "sets": 3,
+       "prescription": "2 WU + 4 × 8–10 ea",
+       "sets": 4,
        "exercise_key": "front_foot_elevated_reverse_lunge",
        "deload_sets": 2
       },
@@ -906,8 +906,8 @@
      "exercises": [
       {
        "name": "Front-foot elevated DB reverse lunge",
-       "prescription": "2 WU + 4 × 8–10 ea",
-       "sets": 4,
+       "prescription": "2 WU + 5 × 8–10 ea",
+       "sets": 5,
        "exercise_key": "front_foot_elevated_reverse_lunge",
        "deload_sets": 2
       },
