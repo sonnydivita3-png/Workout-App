@@ -94,8 +94,8 @@ function TimeTrialCard(props: Props) {
     <section className={card} aria-label={item.title}>
       <StatusRow {...props} />
       <div className="mt-3 flex items-end gap-3 pl-12">
-        <label className="w-28 text-xs text-neutral-500">Your time (m:ss)
-          <input inputMode="decimal" value={time} placeholder={item.benchmark === 'row_2k' ? '7:45' : '11:30'} aria-label={`${item.title} time`}
+        <label className="w-28 text-xs text-neutral-500">Your time (min.sec)
+          <input inputMode="decimal" value={time} placeholder={item.benchmark === 'row_2k' ? '7.45' : '11.30'} aria-label={`${item.title} time`}
             onChange={(e) => {
               setTime(e.target.value)
               const s = parseMmSs(e.target.value)
@@ -103,6 +103,7 @@ function TimeTrialCard(props: Props) {
             }}
             className={`${input} mt-1`} />
         </label>
+        {seconds != null && <p className="num pb-2 text-sm font-medium text-neutral-700">= {formatMmSs(seconds)}</p>}
         {vo2 != null && <p className="num pb-2 text-sm text-neutral-500">VO2max ≈ {vo2}</p>}
         {saved && <p className="pb-2 text-xs text-neutral-400">Saved to benchmarks</p>}
       </div>

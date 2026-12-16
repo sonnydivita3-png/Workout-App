@@ -13,8 +13,8 @@ import { AlertsBanner } from './AlertsBanner'
 import { card, input, sectionTitle } from './ui'
 
 const BENCHMARK_PRESETS: { type: BenchmarkType; label: string; metric: string; unit: string; placeholder: string }[] = [
-  { type: 'run_1_5mi', label: '1.5-mile run', metric: '1.5-mile run', unit: 'm:ss', placeholder: 'e.g. 11:30' },
-  { type: 'row_2k', label: '2,000 m row', metric: '2,000 m row', unit: 'm:ss', placeholder: 'e.g. 7:45' },
+  { type: 'run_1_5mi', label: '1.5-mile run', metric: '1.5-mile run', unit: 'min.sec', placeholder: 'e.g. 11.30' },
+  { type: 'row_2k', label: '2,000 m row', metric: '2,000 m row', unit: 'min.sec', placeholder: 'e.g. 7.45' },
   { type: 'cooper_12min', label: 'Cooper 12-min run', metric: 'Cooper 12-min run', unit: 'miles', placeholder: 'e.g. 1.55' },
   { type: 'bike_20min_watts', label: '20-min bike power', metric: 'Bike 20-min power test', unit: 'watts', placeholder: 'e.g. 225' },
   { type: 'inbody', label: 'InBody scan', metric: 'Life Time InBody scan', unit: 'lb', placeholder: 'Weight (lb)' },
@@ -61,7 +61,7 @@ export function WeightView({ today }: { today: string }) {
   const [bmHr, setBmHr] = useState('')
 
   const preset = BENCHMARK_PRESETS.find((p) => p.type === bmType) ?? BENCHMARK_PRESETS[0]
-  // Timed tests take m:ss and are stored in seconds.
+  // Timed tests take min.sec (7.52 or 7:52) and are stored in seconds.
   const timed = bmType === 'run_1_5mi' || bmType === 'row_2k'
   const bmNum = timed ? parseMmSs(bmVal) ?? undefined : optNum(bmVal)
   const cooperEst = bmType === 'cooper_12min' && bmNum != null ? estimateCooperVo2max(bmNum)
@@ -260,6 +260,7 @@ export function WeightView({ today }: { today: string }) {
             <label className="flex-1 text-xs text-neutral-500">{preset.metric} ({preset.unit})
               <input inputMode="decimal" aria-label="Benchmark value" value={bmVal} onChange={(e) => setBmVal(e.target.value)} placeholder={preset.placeholder} className={`${input} mt-1 min-h-11`} />
             </label>
+            {timed && bmNum != null && <p className="num pb-3 text-sm font-medium text-neutral-700">= {formatMmSs(bmNum)}</p>}
             <button type="submit" disabled={bmNum == null || bmNum <= 0} className="min-h-11 shrink-0 rounded-xl bg-accent px-4 text-sm font-semibold text-on-accent">
               Log
             </button>

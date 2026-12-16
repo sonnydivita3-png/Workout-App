@@ -215,7 +215,11 @@ describe('timed tests: 1.5-mile run and 2,000 m row', () => {
   it('reads and writes m:ss times and estimates VO2max from the 1.5-mile time', () => {
     expect(parseMmSs('11:30')).toBe(690)
     expect(parseMmSs('7:05')).toBe(425)
-    expect(parseMmSs('11.5')).toBe(690)
+    // A phone's number pad has no colon: a period or comma is the divider.
+    expect(parseMmSs('7.52')).toBe(472)
+    expect(parseMmSs('11,30')).toBe(690)
+    expect(parseMmSs('8')).toBe(480)
+    expect(parseMmSs('7.5')).toBeNull() // half-typed, not 7½ minutes
     expect(parseMmSs('11:75')).toBeNull()
     expect(parseMmSs('')).toBeNull()
     expect(formatMmSs(425)).toBe('7:05')

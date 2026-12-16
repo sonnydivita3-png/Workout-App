@@ -302,21 +302,24 @@ test('time trials: enter the time on Today, see the VO2max estimate, and find it
   const errors = await open(page, '2026-12-19T08:00:00')
   const run = page.getByRole('region', { name: '1.5-mile run test' })
   // The time box is there before the test is marked done.
-  await run.getByLabel('1.5-mile run test time').fill('11:30')
+  // A phone's number pad has no colon, so 11.30 means 11:30.
+  await run.getByLabel('1.5-mile run test time').fill('11.30')
+  await expect(run.getByText('= 11:30')).toBeVisible()
   await expect(run.getByText('VO2max ≈ 45.5')).toBeVisible()
   await expect(run.getByText('Saved to benchmarks')).toBeVisible()
   await expect(run.getByRole('checkbox', { name: '1.5-mile run test done' })).toHaveAttribute('aria-checked', 'true')
   // Fixing a typo replaces the entry instead of adding a second one.
-  await run.getByLabel('1.5-mile run test time').fill('11:45')
+  await run.getByLabel('1.5-mile run test time').fill('11,45')
   const s = await saved(page)
   expect(s.benchmark_logs).toEqual([expect.objectContaining({ date: '2026-12-19', type: 'run_1_5mi', value: 705, unit: 's', secondary: { est_vo2max: 44.6 } })])
   await tab(page, 'Weight').click()
   await expect(page.getByRole('region', { name: 'Benchmark logs' }).getByText(/11:45 · VO2max 44\.6/)).toBeVisible()
   await expect(page.getByRole('region', { name: 'Progress snapshot' }).getByText('44.6')).toBeVisible()
-  // The 2k row from the Weight tab, in m:ss.
+  // The 2k row from the Weight tab, as min.sec.
   const bm = page.getByRole('region', { name: 'Benchmark logs' })
   await bm.getByLabel('Benchmark type').selectOption('row_2k')
-  await bm.getByLabel('Benchmark value').fill('7:52')
+  await bm.getByLabel('Benchmark value').fill('7.52')
+  await expect(bm.getByText('= 7:52')).toBeVisible()
   await bm.getByRole('button', { name: 'Log' }).click()
   await expect(bm.getByText(/^Dec 19 · 7:52$/)).toBeVisible()
   expect(errors).toEqual([])

@@ -26,13 +26,16 @@ export function estimate1RM(weightLb?: number, reps?: number): number | null {
   return round1(weightLb * (1 + reps / 30))
 }
 
-/** "11:42" (or "11.7" minutes) -> seconds; null if it isn't a time. */
+/**
+ * A time as minutes and two-digit seconds -> seconds. A phone's number pad has no colon, so a period or comma works
+ * as the divider too: "7:52", "7.52" and "7,52" are all 7 min 52 s. Whole minutes ("8") are fine; anything else
+ * (like "7.5", half-typed) is null.
+ */
 export function parseMmSs(text: string): number | null {
   const t = text.trim()
-  const m = /^(\d{1,2}):([0-5]\d)(?:\.\d+)?$/.exec(t)
+  const m = /^(\d{1,2})[:.,]([0-5]\d)$/.exec(t)
   if (m) return Number(m[1]) * 60 + Number(m[2])
-  const n = Number(t)
-  return t !== '' && Number.isFinite(n) && n > 0 ? Math.round(n * 60) : null
+  return /^\d{1,2}$/.test(t) && Number(t) > 0 ? Number(t) * 60 : null
 }
 
 /** Seconds -> "11:42". */
