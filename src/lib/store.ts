@@ -1,10 +1,10 @@
 import { create } from 'zustand'
 import { createJSONStorage, persist } from 'zustand/middleware'
-import bundledRaw from '../plans/recomp-12wk.json'
+import bundledRaw from '../plans/weekly.json'
 import { normalizeExerciseKey } from './exercises'
 import { estimate1_5MileVo2max } from './history'
 import { blueprintToPlan, importProgramJson } from './importer'
-import { addDaysIso, workoutOn, type Plan, type PlanItem } from './plan'
+import { addDaysIso, TIMED_BENCHMARKS, workoutOn, type Plan, type PlanItem, type TimedBenchmark } from './plan'
 import type {
   BenchmarkLog,
   CanonicalExercise,
@@ -41,12 +41,12 @@ export interface DayLog {
 }
 
 export const STORE_KEY = 'durata-v2'
-/** The bundled program (src/plans/recomp-12wk.json, written by scripts/make-recomp-12wk-plan.py). */
-export const DEFAULT_PROGRAM_ID = 'recomp-strength-vo2-12wk-2027'
+/** The bundled program (src/plans/weekly.json, written by scripts/make-weekly-plan.py). */
+export const DEFAULT_PROGRAM_ID = 'weekly-strength-conditioning-2027'
 /** Programs bundled by earlier versions and since retired: removed from saved data and backups (logs are kept). */
-export const RETIRED_PROGRAM_IDS = ['durata-cut-vo2max-spine-48wk-2026', 'recomp-vo2max-2027', 'clean-sheet-36wk-2027']
-/** Saved data older than this switches to the bundled program (the last switch: v6, the 12-week plan). */
-const SWITCH_TO_SEED_BEFORE = 6
+export const RETIRED_PROGRAM_IDS = ['durata-cut-vo2max-spine-48wk-2026', 'recomp-vo2max-2027', 'clean-sheet-36wk-2027', 'recomp-strength-vo2-12wk-2027']
+/** Saved data older than this switches to the bundled program (the last switch: v7, the owner's weekly plan). */
+const SWITCH_TO_SEED_BEFORE = 7
 
 export const logKey = (planId: string, date: string) => `${planId}|${date}`
 export const setLogId = (date: string, exerciseKey: string, setNumber: number) => `${date}|${exerciseKey}|${setNumber}`
@@ -175,7 +175,7 @@ export interface State {
   setWeight: (date: string, lb: number | null) => void
   addBenchmark: (entry: Omit<BenchmarkLog, 'id'>) => void
   /** Save a timed test from Today: marks the item done with its time and records (or replaces) that day's benchmark. */
-  recordTimeTrial: (date: string, itemIndex: number, item: { title: string; type: PlanItem['type']; benchmark: 'run_1_5mi' | 'row_2k' }, seconds: number) => void
+  recordTimeTrial: (date: string, itemIndex: number, item: { title: string; type: PlanItem['type']; benchmark: TimedBenchmark }, seconds: number) => void
   deleteBenchmark: (id: string) => void
 
   // Theme & backup restore
@@ -799,7 +799,7 @@ export const useStore = create<State>()(
             ...s.benchmark_logs.filter((b) => !(b.date === date && b.type === item.benchmark)),
             {
               id: `bm-${date}-${item.benchmark}`, date, type: item.benchmark,
-              metric: item.benchmark === 'run_1_5mi' ? '1.5-mile run' : '2,000 m row', value: seconds, unit: 's',
+              metric: TIMED_BENCHMARKS[item.benchmark].metric, value: seconds, unit: 's',
               ...(vo2 != null ? { secondary: { est_vo2max: vo2 } } : {}),
             },
           ].sort((a, b) => b.date.localeCompare(a.date)),
@@ -852,7 +852,7 @@ export const useStore = create<State>()(
     }),
     {
       name: STORE_KEY,
-      version: 6,
+      version: 7,
       migrate: (saved, from) => migrateSaved((saved ?? {}) as Record<string, unknown>, from) as State,
       storage: createJSONStorage(() => localStorage),
       // On every load, an updated bundled plan file replaces the saved copy of it.

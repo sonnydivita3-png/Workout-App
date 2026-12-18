@@ -60,6 +60,8 @@ Rules for writing the file:
 | `fuel` | no | e.g. `"30 g carbs/hr"` |
 | `workout` | no | For strength: the key of a workout in `workouts` |
 | `optional` | no | `true` for optional work (a PM session): the day counts as done without it, and Workout done leaves it alone |
+| `benchmark` | no | A timed test: `run_1_5mi`, `row_2k` or `murph`. Today asks for the time (min.sec) and saves it as a benchmark |
+| `note` | no | More detail, shown under the title |
 
 ## Targets
 

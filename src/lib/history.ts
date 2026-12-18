@@ -33,9 +33,9 @@ export function estimate1RM(weightLb?: number, reps?: number): number | null {
  */
 export function parseMmSs(text: string): number | null {
   const t = text.trim()
-  const m = /^(\d{1,2})[:.,]([0-5]\d)$/.exec(t)
+  const m = /^(\d{1,3})[:.,]([0-5]\d)$/.exec(t)
   if (m) return Number(m[1]) * 60 + Number(m[2])
-  return /^\d{1,2}$/.test(t) && Number(t) > 0 ? Number(t) * 60 : null
+  return /^\d{1,3}$/.test(t) && Number(t) > 0 ? Number(t) * 60 : null
 }
 
 /** Seconds -> "11:42". */

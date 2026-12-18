@@ -2,7 +2,7 @@ import { useState } from 'react'
 import { estimate1_5MileVo2max, formatMmSs, getExercisePR, getLastSetsBefore, parseMmSs } from '../lib/history'
 import { resolveExercisesForDay, type ResolvedExercise } from '../lib/importer'
 import { itemLabel, typeColor, typeDot } from '../lib/labels'
-import { weekOf, workoutOn, type Plan, type PlanItem } from '../lib/plan'
+import { TIMED_BENCHMARKS, weekOf, workoutOn, type Plan, type PlanItem } from '../lib/plan'
 import { checkDoubleProgression, detectLiftPlateau, getLastTimePerformance, getPrimaryExerciseKeys } from '../lib/progression'
 import { formatDuration, pace, parseDuration } from '../lib/progress'
 import type { WorkoutItemStatus } from '../lib/schema'
@@ -82,7 +82,7 @@ export function ActivityCard(props: Props) {
   )
 }
 
-/** A timed test (2,000 m row, 1.5-mile run): the time box shows right away; a time marks it done and saves the benchmark. */
+/** A timed test (2,000 m row, 1.5-mile run, Murph): the time box shows right away; a time marks it done and saves the benchmark. */
 function TimeTrialCard(props: Props) {
   const { date, index, item, log } = props
   const recordTimeTrial = useStore((s) => s.recordTimeTrial)
@@ -95,7 +95,7 @@ function TimeTrialCard(props: Props) {
       <StatusRow {...props} />
       <div className="mt-3 flex items-end gap-3 pl-12">
         <label className="w-28 text-xs text-neutral-500">Your time (min.sec)
-          <input inputMode="decimal" value={time} placeholder={item.benchmark === 'row_2k' ? '7.45' : '11.30'} aria-label={`${item.title} time`}
+          <input inputMode="decimal" value={time} placeholder={item.benchmark ? TIMED_BENCHMARKS[item.benchmark].placeholder : ''} aria-label={`${item.title} time`}
             onChange={(e) => {
               setTime(e.target.value)
               const s = parseMmSs(e.target.value)

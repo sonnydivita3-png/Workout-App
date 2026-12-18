@@ -1,0 +1,6923 @@
+{
+ "format": "durata-plan",
+ "version": 1,
+ "id": "weekly-strength-conditioning-2027",
+ "name": "Weekly Strength & Conditioning",
+ "description": "The same week every week from Mon, Dec 21, 2026: a 5 × 5 main lift and accessories Mon–Fri, cardio after, a timed Murph on Saturday, Sunday off.",
+ "start": "2026-12-21",
+ "end": "2027-12-19",
+ "phases": [],
+ "weeks": [
+  {
+   "number": 1,
+   "start": "2026-12-21"
+  },
+  {
+   "number": 2,
+   "start": "2026-12-28"
+  },
+  {
+   "number": 3,
+   "start": "2027-01-04"
+  },
+  {
+   "number": 4,
+   "start": "2027-01-11"
+  },
+  {
+   "number": 5,
+   "start": "2027-01-18"
+  },
+  {
+   "number": 6,
+   "start": "2027-01-25"
+  },
+  {
+   "number": 7,
+   "start": "2027-02-01"
+  },
+  {
+   "number": 8,
+   "start": "2027-02-08"
+  },
+  {
+   "number": 9,
+   "start": "2027-02-15"
+  },
+  {
+   "number": 10,
+   "start": "2027-02-22"
+  },
+  {
+   "number": 11,
+   "start": "2027-03-01"
+  },
+  {
+   "number": 12,
+   "start": "2027-03-08"
+  },
+  {
+   "number": 13,
+   "start": "2027-03-15"
+  },
+  {
+   "number": 14,
+   "start": "2027-03-22"
+  },
+  {
+   "number": 15,
+   "start": "2027-03-29"
+  },
+  {
+   "number": 16,
+   "start": "2027-04-05"
+  },
+  {
+   "number": 17,
+   "start": "2027-04-12"
+  },
+  {
+   "number": 18,
+   "start": "2027-04-19"
+  },
+  {
+   "number": 19,
+   "start": "2027-04-26"
+  },
+  {
+   "number": 20,
+   "start": "2027-05-03"
+  },
+  {
+   "number": 21,
+   "start": "2027-05-10"
+  },
+  {
+   "number": 22,
+   "start": "2027-05-17"
+  },
+  {
+   "number": 23,
+   "start": "2027-05-24"
+  },
+  {
+   "number": 24,
+   "start": "2027-05-31"
+  },
+  {
+   "number": 25,
+   "start": "2027-06-07"
+  },
+  {
+   "number": 26,
+   "start": "2027-06-14"
+  },
+  {
+   "number": 27,
+   "start": "2027-06-21"
+  },
+  {
+   "number": 28,
+   "start": "2027-06-28"
+  },
+  {
+   "number": 29,
+   "start": "2027-07-05"
+  },
+  {
+   "number": 30,
+   "start": "2027-07-12"
+  },
+  {
+   "number": 31,
+   "start": "2027-07-19"
+  },
+  {
+   "number": 32,
+   "start": "2027-07-26"
+  },
+  {
+   "number": 33,
+   "start": "2027-08-02"
+  },
+  {
+   "number": 34,
+   "start": "2027-08-09"
+  },
+  {
+   "number": 35,
+   "start": "2027-08-16"
+  },
+  {
+   "number": 36,
+   "start": "2027-08-23"
+  },
+  {
+   "number": 37,
+   "start": "2027-08-30"
+  },
+  {
+   "number": 38,
+   "start": "2027-09-06"
+  },
+  {
+   "number": 39,
+   "start": "2027-09-13"
+  },
+  {
+   "number": 40,
+   "start": "2027-09-20"
+  },
+  {
+   "number": 41,
+   "start": "2027-09-27"
+  },
+  {
+   "number": 42,
+   "start": "2027-10-04"
+  },
+  {
+   "number": 43,
+   "start": "2027-10-11"
+  },
+  {
+   "number": 44,
+   "start": "2027-10-18"
+  },
+  {
+   "number": 45,
+   "start": "2027-10-25"
+  },
+  {
+   "number": 46,
+   "start": "2027-11-01"
+  },
+  {
+   "number": 47,
+   "start": "2027-11-08"
+  },
+  {
+   "number": 48,
+   "start": "2027-11-15"
+  },
+  {
+   "number": 49,
+   "start": "2027-11-22"
+  },
+  {
+   "number": 50,
+   "start": "2027-11-29"
+  },
+  {
+   "number": 51,
+   "start": "2027-12-06"
+  },
+  {
+   "number": 52,
+   "start": "2027-12-13"
+  }
+ ],
+ "targets": {},
+ "workouts": {
+  "MON": {
+   "name": "Deadlift day",
+   "short": "Dead",
+   "versions": [
+    {
+     "label": "Every week",
+     "start": "2026-12-21",
+     "end": "2027-12-19",
+     "exercises": [
+      {
+       "name": "Deadlift (trap bar)",
+       "prescription": "2 warm-up + 5 × 5",
+       "sets": 5,
+       "exercise_key": "trap_bar_deadlift",
+       "note": "Heavy. Drop set on the last set."
+      },
+      {
+       "name": "Glute bridge machine",
+       "prescription": "4 × 8",
+       "sets": 4,
+       "exercise_key": "glute_bridge_machine"
+      },
+      {
+       "name": "Single-leg RDL (dumbbell)",
+       "prescription": "3 × 10",
+       "sets": 3,
+       "exercise_key": "single_leg_db_rdl"
+      },
+      {
+       "name": "Assisted Nordic",
+       "prescription": "3 × 8",
+       "sets": 3,
+       "exercise_key": "assisted_nordic"
+      },
+      {
+       "name": "Standing calf raise",
+       "prescription": "3 × 10",
+       "sets": 3,
+       "exercise_key": "standing_calf_raise"
+      },
+      {
+       "name": "Single-leg side step-down",
+       "prescription": "3 × max",
+       "sets": 3,
+       "exercise_key": "single_leg_side_step_down"
+      }
+     ]
+    }
+   ]
+  },
+  "TUE": {
+   "name": "Bench day",
+   "short": "Bench",
+   "versions": [
+    {
+     "label": "Every week",
+     "start": "2026-12-21",
+     "end": "2027-12-19",
+     "exercises": [
+      {
+       "name": "Bench press",
+       "prescription": "2 warm-up + 5 × 5",
+       "sets": 5,
+       "exercise_key": "bench_press",
+       "note": "Heavy. Drop set on the last set."
+      },
+      {
+       "name": "Incline DB fly",
+       "prescription": "4 × 8",
+       "sets": 4,
+       "exercise_key": "incline_db_fly"
+      },
+      {
+       "name": "Overhead triceps extension",
+       "prescription": "4 × 10",
+       "sets": 4,
+       "exercise_key": "overhead_triceps_extension"
+      },
+      {
+       "name": "Dips",
+       "prescription": "3 × max",
+       "sets": 3,
+       "exercise_key": "dip"
+      },
+      {
+       "name": "Push-up",
+       "prescription": "3 × max",
+       "sets": 3,
+       "exercise_key": "push_up"
+      }
+     ]
+    }
+   ]
+  },
+  "WED": {
+   "name": "Lat pulldown day",
+   "short": "Lats",
+   "versions": [
+    {
+     "label": "Every week",
+     "start": "2026-12-21",
+     "end": "2027-12-19",
+     "exercises": [
+      {
+       "name": "Lat pulldown",
+       "prescription": "2 warm-up + 5 × 5",
+       "sets": 5,
+       "exercise_key": "lat_pulldown",
+       "note": "Heavy. Drop set on the last set."
+      },
+      {
+       "name": "Cable row",
+       "prescription": "4 × 8",
+       "sets": 4,
+       "exercise_key": "cable_row"
+      },
+      {
+       "name": "Incline DB curl",
+       "prescription": "4 × 10",
+       "sets": 4,
+       "exercise_key": "incline_db_curl"
+      },
+      {
+       "name": "TRX or barbell bodyweight row",
+       "prescription": "3 × max",
+       "sets": 3,
+       "exercise_key": "bodyweight_row"
+      },
+      {
+       "name": "Pull-up",
+       "prescription": "3 × max",
+       "sets": 3,
+       "exercise_key": "pull_up"
+      }
+     ]
+    }
+   ]
+  },
+  "THU": {
+   "name": "Leg press day",
+   "short": "LegPr",
+   "versions": [
+    {
+     "label": "Every week",
+     "start": "2026-12-21",
+     "end": "2027-12-19",
+     "exercises": [
+      {
+       "name": "Leg press",
+       "prescription": "2 warm-up + 5 × 5",
+       "sets": 5,
+       "exercise_key": "leg_press",
+       "note": "Heavy. Drop set on the last set."
+      },
+      {
+       "name": "ATG split squat",
+       "prescription": "4 × 8",
+       "sets": 4,
+       "exercise_key": "atg_split_squat"
+      },
+      {
+       "name": "Quad extension machine",
+       "prescription": "3 × 10",
+       "sets": 3,
+       "exercise_key": "leg_extension"
+      },
+      {
+       "name": "Seated calf raise",
+       "prescription": "3 × 10",
+       "sets": 3,
+       "exercise_key": "seated_calf_raise"
+      },
+      {
+       "name": "Bodyweight side lunge",
+       "prescription": "3 × max",
+       "sets": 3,
+       "exercise_key": "bodyweight_side_lunge"
+      },
+      {
+       "name": "Box jump",
+       "prescription": "3 × max",
+       "sets": 3,
+       "exercise_key": "box_jump"
+      }
+     ]
+    }
+   ]
+  },
+  "FRI": {
+   "name": "Military press day",
+   "short": "Press",
+   "versions": [
+    {
+     "label": "Every week",
+     "start": "2026-12-21",
+     "end": "2027-12-19",
+     "exercises": [
+      {
+       "name": "Military press",
+       "prescription": "2 warm-up + 5 × 5",
+       "sets": 5,
+       "exercise_key": "military_press",
+       "note": "Heavy. Drop set on the last set."
+      },
+      {
+       "name": "Cable behind-the-back lateral raise",
+       "prescription": "4 × 8",
+       "sets": 4,
+       "exercise_key": "cable_behind_back_lateral_raise"
+      },
+      {
+       "name": "Upright row (dumbbells)",
+       "prescription": "3 × 10",
+       "sets": 3,
+       "exercise_key": "db_upright_row"
+      },
+      {
+       "name": "Rear delt fly",
+       "prescription": "3 × 10",
+       "sets": 3,
+       "exercise_key": "rear_delt_fly"
+      },
+      {
+       "name": "Dive bombers",
+       "prescription": "3 × max",
+       "sets": 3,
+       "exercise_key": "dive_bomber_push_up"
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "routines": [
+  {
+   "name": "Core & spine warm-up",
+   "when": "Before every session, Mon–Sat",
+   "start": "2026-12-21",
+   "end": "2027-12-19",
+   "steps": [
+    "Cat/cow × 10",
+    "World’s greatest stretch × 5 / side",
+    "Quadruped reach-through × 5 / side",
+    "Shoulder stretch on bench",
+    "300 Swiss ball crunches",
+    "Hanging leg raise 3 × max",
+    "Side plank 2 × 30 s left, 3 × 30 s right",
+    "Glute med raise 2 × max / side"
+   ]
+  }
+ ],
+ "days": [
+  {
+   "date": "2026-12-21",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2026-12-28",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-01-04",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-01-10",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-01-11",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-01-12",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-01-13",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-01-14",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-01-15",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-01-16",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-01-17",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-01-18",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-01-19",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-01-20",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-01-21",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-01-22",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-01-23",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-01-24",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-01-25",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-01-26",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-01-28",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-01-29",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-01-30",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-01-31",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-02-01",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-02-02",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-02-03",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-02-04",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-02-05",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-02-06",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-02-07",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-02-08",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-02-09",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-02-10",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-02-11",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-02-12",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-02-13",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-02-14",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-02-15",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-02-16",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-02-17",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-02-18",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-02-19",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-02-20",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-02-21",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-02-22",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-02-23",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-02-24",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-02-25",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-02-26",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-02-27",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-02-28",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-03-01",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-03-02",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-03-03",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-03-04",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-03-05",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-03-06",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-03-07",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-03-08",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-03-09",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-03-10",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-03-11",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-03-12",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-03-13",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-03-14",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-03-15",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-03-16",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-03-17",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-03-18",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-03-19",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-03-20",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-03-21",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-03-22",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-03-23",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-03-24",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-03-25",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-03-26",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-03-27",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-03-28",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-03-29",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-03-30",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-03-31",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-04-01",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-04-02",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-04-03",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-04-04",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-04-05",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-04-06",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-04-07",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-04-08",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-04-09",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-04-10",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-04-11",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-04-12",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-04-13",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-04-14",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-04-15",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-04-16",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-04-17",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-04-18",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-04-19",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-04-20",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-04-21",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-04-22",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-04-23",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-04-24",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-04-25",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-04-26",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-04-27",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-04-28",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-04-29",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-04-30",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-05-01",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-05-02",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-05-03",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-05-04",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-05-05",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-05-06",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-05-07",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-05-08",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-05-09",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-05-10",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-05-11",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-05-12",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-05-13",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-05-14",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-05-15",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-05-16",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-05-17",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-05-18",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-05-19",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-05-20",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-05-21",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-05-22",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-05-23",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-05-24",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-05-25",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-05-26",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-05-27",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-05-28",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-05-29",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-05-30",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-05-31",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-06-01",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-06-02",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-06-03",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-06-04",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-06-05",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-06-06",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-06-07",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-06-08",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-06-09",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-06-10",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-06-11",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-06-12",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-06-13",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-06-14",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-06-15",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-06-16",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-06-17",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-06-18",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-06-19",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-06-20",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-06-21",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-06-22",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-06-23",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-06-24",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-06-25",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-06-26",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-06-27",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-06-28",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-06-29",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-06-30",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-07-01",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-07-02",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-07-03",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-07-04",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-07-05",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-07-06",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-07-07",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-07-08",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-07-09",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-07-10",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-07-11",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-07-12",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-07-13",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-07-14",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-07-15",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-07-16",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-07-17",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-07-18",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-07-19",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-07-20",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-07-21",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-07-22",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-07-23",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-07-24",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-07-25",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-07-26",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-07-27",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-07-28",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-07-29",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-07-30",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-07-31",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-08-01",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-08-02",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-08-03",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-08-04",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-08-05",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-08-06",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-08-07",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-08-08",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-08-09",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-08-10",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-08-11",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-08-12",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-08-13",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-08-14",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-08-15",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-08-16",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-08-17",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-08-18",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-08-19",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-08-20",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-08-21",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-08-22",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-08-23",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-08-24",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-08-25",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-08-26",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-08-27",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-08-28",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-08-29",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-08-30",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-08-31",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-09-01",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-09-02",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-09-03",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-09-04",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-09-05",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-09-06",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-09-07",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-09-08",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-09-09",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-09-10",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-09-11",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-09-12",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-09-13",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-09-14",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-09-15",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-09-16",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-09-17",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-09-18",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-09-19",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-09-20",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-09-21",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-09-22",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-09-23",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-09-24",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-09-25",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-09-26",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-09-27",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-09-28",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-09-29",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-09-30",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-10-01",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-10-02",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-10-03",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-10-04",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-10-05",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-10-06",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-10-07",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-10-08",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-10-09",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-10-10",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-10-11",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-10-12",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-10-13",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-10-14",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-10-15",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-10-16",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-10-17",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-10-18",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-10-19",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-10-20",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-10-21",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-10-22",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-10-23",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-10-24",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-10-25",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-10-26",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-10-27",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-10-28",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-10-29",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-10-30",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-10-31",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-11-01",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-11-02",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-11-03",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-11-04",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-11-05",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-11-06",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-11-07",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-11-08",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-11-09",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-11-10",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-11-11",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-11-12",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-11-13",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-11-14",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-11-15",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-11-16",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-11-17",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-11-18",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-11-19",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-11-20",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-11-21",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-11-22",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-11-23",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-11-24",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-11-25",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-11-26",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-11-27",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-11-28",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-11-29",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-11-30",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-12-01",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-12-02",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-12-03",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-12-04",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-12-05",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-12-06",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-12-07",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-12-08",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-12-09",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-12-10",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-12-11",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-12-12",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  },
+  {
+   "date": "2027-12-13",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Deadlift day",
+     "workout": "MON"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-12-14",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Bench day",
+     "workout": "TUE"
+    },
+    {
+     "type": "other",
+     "title": "Assault bike Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    },
+    {
+     "type": "other",
+     "title": "SkiErg Tabata",
+     "minutes": 8,
+     "detail": "20 s hard / 10 s easy"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-12-15",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lat pulldown day",
+     "workout": "WED"
+    },
+    {
+     "type": "other",
+     "title": "Sled push/pull",
+     "minutes": 10
+    },
+    {
+     "type": "other",
+     "title": "Rower",
+     "minutes": 10
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-12-16",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Leg press day",
+     "workout": "THU"
+    },
+    {
+     "type": "other",
+     "title": "Z2 shake out",
+     "minutes": 20
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-12-17",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Military press day",
+     "workout": "FRI"
+    },
+    {
+     "type": "other",
+     "title": "12-3-30",
+     "minutes": 30,
+     "detail": "12% incline, 3 mph"
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-12-18",
+   "items": [
+    {
+     "type": "other",
+     "title": "Murph",
+     "benchmark": "murph",
+     "detail": "Timed, unweighted",
+     "note": "1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run. Split the middle part however you like."
+    }
+   ],
+   "routines": [
+    0
+   ]
+  },
+  {
+   "date": "2027-12-19",
+   "items": [],
+   "routines": [],
+   "label": "Rest"
+  }
+ ]
+}
