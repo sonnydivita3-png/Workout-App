@@ -171,7 +171,7 @@ describe('canonical exercise_key history, PRs, e1RM, and cross-program persisten
   })
 })
 
-describe('v4 -> v5: the 36-week Clean-Sheet program replaces the retired bundled programs', () => {
+describe('a new bundled program replaces the retired ones (v4/v5 -> v6)', () => {
   it('drops the retired programs, activates the new one, and keeps every log, set and weigh-in', () => {
     const custom = { ...fixtureRecomp(), id: 'my-imported-plan', status: 'archived' as const }
     const v4 = {
@@ -184,29 +184,34 @@ describe('v4 -> v5: the 36-week Clean-Sheet program replaces the retired bundled
       theme: 'dark',
     }
     const m = migrateSaved(v4, 4)
-    expect(Object.keys(m.programs!).sort()).toEqual(['clean-sheet-36wk-2027', 'my-imported-plan'])
-    expect(m.activeProgramId).toBe('clean-sheet-36wk-2027')
-    expect(m.programs!['clean-sheet-36wk-2027'].status).toBe('active')
+    expect(Object.keys(m.programs!).sort()).toEqual(['my-imported-plan', 'recomp-strength-vo2-12wk-2027'])
+    expect(m.activeProgramId).toBe('recomp-strength-vo2-12wk-2027')
+    expect(m.programs!['recomp-strength-vo2-12wk-2027'].status).toBe('active')
     expect(m.programs!['my-imported-plan'].status).toBe('archived')
     expect(m.workout_logs).toEqual(v4.workout_logs)
     expect(m.set_logs).toEqual(v4.set_logs)
     expect(m.weights).toEqual({ '2026-12-14': 219.8 })
     // Once on v5, a program the owner picks stays picked.
-    const again = migrateSaved({ ...v4, programs: m.programs, activeProgramId: 'my-imported-plan' }, 5)
+    // A v5 save on the Clean-Sheet plan moves to the 12-week plan; Clean-Sheet is dropped, its logs kept.
+    const v5 = migrateSaved({ ...v4, programs: { 'clean-sheet-36wk-2027': { ...fixtureRecomp(), id: 'clean-sheet-36wk-2027', status: 'active' } }, activeProgramId: 'clean-sheet-36wk-2027' }, 5)
+    expect(Object.keys(v5.programs!)).toEqual(['recomp-strength-vo2-12wk-2027'])
+    expect(v5.activeProgramId).toBe('recomp-strength-vo2-12wk-2027')
+    expect(v5.workout_logs).toEqual(v4.workout_logs)
+    const again = migrateSaved({ ...v4, programs: m.programs, activeProgramId: 'my-imported-plan' }, 6)
     expect(again.activeProgramId).toBe('my-imported-plan')
   })
 })
 
 describe('an updated bundled plan file replaces the saved copy', () => {
   it('swaps in the new plan, keeping status, adaptations and logs, and leaves an unchanged copy alone', () => {
-    const seed = seededPrograms()['clean-sheet-36wk-2027']
+    const seed = seededPrograms()['recomp-strength-vo2-12wk-2027']
     const swaps = [{ id: 's1', scope: 'future' as const, from_date: '2027-01-04', from_exercise_key: 'pendulum_squat', to_exercise_key: 'hack_squat', to_exercise_name: 'Hack squat', created_at: '' }]
-    const old = { ...seed, seed_rev: 'older', version: 1, status: 'active' as const, adaptations: { exercise_swaps: swaps, day_shifts: [] }, start_date: '2026-12-21' }
-    const out = withLatestSeed({ 'clean-sheet-36wk-2027': old, other: fixtureRecomp() })
-    expect(out['clean-sheet-36wk-2027']).toMatchObject({ seed_rev: seed.seed_rev, start_date: '2026-12-14', version: 2, status: 'active' })
-    expect(out['clean-sheet-36wk-2027'].adaptations.exercise_swaps).toEqual(swaps)
+    const old = { ...seed, seed_rev: 'older', version: 1, status: 'active' as const, adaptations: { exercise_swaps: swaps, day_shifts: [] }, start_date: '2026-12-28' }
+    const out = withLatestSeed({ 'recomp-strength-vo2-12wk-2027': old, other: fixtureRecomp() })
+    expect(out['recomp-strength-vo2-12wk-2027']).toMatchObject({ seed_rev: seed.seed_rev, start_date: '2026-12-21', version: 2, status: 'active' })
+    expect(out['recomp-strength-vo2-12wk-2027'].adaptations.exercise_swaps).toEqual(swaps)
     expect(out.other.id).toBe(RECOMP_PROGRAM_ID)
-    const same = { 'clean-sheet-36wk-2027': out['clean-sheet-36wk-2027'] }
+    const same = { 'recomp-strength-vo2-12wk-2027': out['recomp-strength-vo2-12wk-2027'] }
     expect(withLatestSeed(same)).toBe(same)
   })
 })

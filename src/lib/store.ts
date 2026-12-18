@@ -1,6 +1,6 @@
 import { create } from 'zustand'
 import { createJSONStorage, persist } from 'zustand/middleware'
-import cleanSheetRaw from '../plans/clean-sheet-36wk.json'
+import bundledRaw from '../plans/recomp-12wk.json'
 import { normalizeExerciseKey } from './exercises'
 import { estimate1_5MileVo2max } from './history'
 import { blueprintToPlan, importProgramJson } from './importer'
@@ -41,10 +41,12 @@ export interface DayLog {
 }
 
 export const STORE_KEY = 'durata-v2'
-/** The bundled program (src/plans/clean-sheet-36wk.json, written by scripts/make-clean-sheet-plan.py). */
-export const DEFAULT_PROGRAM_ID = 'clean-sheet-36wk-2027'
+/** The bundled program (src/plans/recomp-12wk.json, written by scripts/make-recomp-12wk-plan.py). */
+export const DEFAULT_PROGRAM_ID = 'recomp-strength-vo2-12wk-2027'
 /** Programs bundled by earlier versions and since retired: removed from saved data and backups (logs are kept). */
-export const RETIRED_PROGRAM_IDS = ['durata-cut-vo2max-spine-48wk-2026', 'recomp-vo2max-2027']
+export const RETIRED_PROGRAM_IDS = ['durata-cut-vo2max-spine-48wk-2026', 'recomp-vo2max-2027', 'clean-sheet-36wk-2027']
+/** Saved data older than this switches to the bundled program (the last switch: v6, the 12-week plan). */
+const SWITCH_TO_SEED_BEFORE = 6
 
 export const logKey = (planId: string, date: string) => `${planId}|${date}`
 export const setLogId = (date: string, exerciseKey: string, setNumber: number) => `${date}|${exerciseKey}|${setNumber}`
@@ -55,9 +57,9 @@ function seedInitialData(): {
   activeProgramId: string
   defaultPlan: Plan
 } {
-  const seed = importProgramJson(cleanSheetRaw, { status: 'active' })
+  const seed = importProgramJson(bundledRaw, { status: 'active' })
   if ('errors' in seed) throw new Error(`Bundled program is invalid: ${seed.errors.join('; ')}`)
-  const blueprint: ProgramBlueprint = { ...seed.blueprint, seed_rev: fingerprint(JSON.stringify(cleanSheetRaw)) }
+  const blueprint: ProgramBlueprint = { ...seed.blueprint, seed_rev: fingerprint(JSON.stringify(bundledRaw)) }
   return {
     exercises: seed.exercises,
     programs: { [blueprint.id]: blueprint },
@@ -232,14 +234,14 @@ export function migrateSaved(saved: Record<string, unknown>, from: number): Part
   }
 
   // Already v4: ensure seeded programs & exercises are always present without overwriting user adaptations/status.
-  // v4 -> v5: the 36-week Clean-Sheet program replaces the retired bundled programs and becomes the active one.
+  // v4 -> v5 and v5 -> v6: a new bundled program replaces the retired ones and becomes the active one.
   if (from >= 4 && saved.programs && typeof saved.programs === 'object') {
     let programs = { ...(saved.programs as Record<string, ProgramBlueprint>) }
     for (const [id, bp] of Object.entries(SEED.programs)) {
       if (!programs[id]) programs[id] = { ...bp, status: 'archived' }
     }
     const exercises = { ...SEED.exercises, ...(saved.exercises as Record<string, CanonicalExercise> | undefined) }
-    const activeProgramId = from < 5
+    const activeProgramId = from < SWITCH_TO_SEED_BEFORE
       ? SEED.activeProgramId
       : typeof saved.activeProgramId === 'string' && programs[saved.activeProgramId] && !RETIRED_PROGRAM_IDS.includes(saved.activeProgramId)
         ? saved.activeProgramId
@@ -850,7 +852,7 @@ export const useStore = create<State>()(
     }),
     {
       name: STORE_KEY,
-      version: 5,
+      version: 6,
       migrate: (saved, from) => migrateSaved((saved ?? {}) as Record<string, unknown>, from) as State,
       storage: createJSONStorage(() => localStorage),
       // On every load, an updated bundled plan file replaces the saved copy of it.
