@@ -270,8 +270,8 @@ export interface DailyCheckin {
   updated_at: string
 }
 
-/** Timed tests (`run_1_5mi`, `row_2k`) store their time in seconds. */
-export type BenchmarkType = 'run_1_5mi' | 'row_2k' | 'cooper_12min' | 'bike_20min_watts' | 'inbody' | 'lift_rm' | 'pullups_max' | 'custom'
+/** Timed tests (`run_1_5mi`, `row_2k`, `murph`) store their time in seconds. */
+export type BenchmarkType = 'run_1_5mi' | 'row_2k' | 'murph' | 'cooper_12min' | 'bike_20min_watts' | 'inbody' | 'lift_rm' | 'pullups_max' | 'custom'
 
 export interface BenchmarkLog {
   id: string

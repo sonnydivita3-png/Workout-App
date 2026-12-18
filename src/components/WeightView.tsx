@@ -15,6 +15,7 @@ import { card, input, sectionTitle } from './ui'
 const BENCHMARK_PRESETS: { type: BenchmarkType; label: string; metric: string; unit: string; placeholder: string }[] = [
   { type: 'run_1_5mi', label: '1.5-mile run', metric: '1.5-mile run', unit: 'min.sec', placeholder: 'e.g. 11.30' },
   { type: 'row_2k', label: '2,000 m row', metric: '2,000 m row', unit: 'min.sec', placeholder: 'e.g. 7.45' },
+  { type: 'murph', label: 'Murph', metric: 'Murph', unit: 'min.sec', placeholder: 'e.g. 55.00' },
   { type: 'cooper_12min', label: 'Cooper 12-min run', metric: 'Cooper 12-min run', unit: 'miles', placeholder: 'e.g. 1.55' },
   { type: 'bike_20min_watts', label: '20-min bike power', metric: 'Bike 20-min power test', unit: 'watts', placeholder: 'e.g. 225' },
   { type: 'inbody', label: 'InBody scan', metric: 'Life Time InBody scan', unit: 'lb', placeholder: 'Weight (lb)' },
@@ -62,7 +63,7 @@ export function WeightView({ today }: { today: string }) {
 
   const preset = BENCHMARK_PRESETS.find((p) => p.type === bmType) ?? BENCHMARK_PRESETS[0]
   // Timed tests take min.sec (7.52 or 7:52) and are stored in seconds.
-  const timed = bmType === 'run_1_5mi' || bmType === 'row_2k'
+  const timed = bmType === 'run_1_5mi' || bmType === 'row_2k' || bmType === 'murph'
   const bmNum = timed ? parseMmSs(bmVal) ?? undefined : optNum(bmVal)
   const cooperEst = bmType === 'cooper_12min' && bmNum != null ? estimateCooperVo2max(bmNum)
     : bmType === 'run_1_5mi' && bmNum != null ? estimate1_5MileVo2max(bmNum) : null

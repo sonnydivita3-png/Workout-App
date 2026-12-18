@@ -1,7 +1,7 @@
 # Durata
 
 A personal training tracker, installable as a phone app (PWA). It follows one training plan, day by day, and tracks
-what got done: currently the 12-Week Recomp, Strength & VO2max plan (Dec 21, 2026 to Mar 14, 2027).
+what got done: currently the owner's own Weekly Strength & Conditioning plan (the same week every week from Dec 21, 2026).
 
 - **Today:** the day's activities from the plan, each checked off or skipped. Runs log actual miles and time (with
   pace); strength workouts show that phase's exercises, each ticked off, with optional weight × reps per set. Plus the
@@ -17,7 +17,7 @@ Everything is saved on the device only. Export a backup now and then.
 ## Plans
 
 A plan is a JSON file in the format described in [docs/plan-format.md](docs/plan-format.md). The bundled plan is
-`src/plans/recomp-12wk.json` (written by `scripts/make-recomp-12wk-plan.py`). To start a new plan, give Claude the format guide (Settings → Copy the plan format for
+`src/plans/weekly.json` (written by `scripts/make-weekly-plan.py`). To start a new plan, give Claude the format guide (Settings → Copy the plan format for
 Claude) with the plan, then import the file it writes (Settings → Import a plan file). Each plan keeps its own log.
 
 ## Development

@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest'
-import raw from '../plans/recomp-12wk.json'
+import raw from '../plans/weekly.json'
 import guide from '../../docs/plan-format.md?raw'
 import { addDaysIso, checkPlan, dayOf, foodOn, notesOn, routinesOn, workoutOn } from './plan'
 
@@ -9,73 +9,64 @@ const plan = (() => {
   return r.plan
 })()
 
-describe('the 12-Week Recomp, Strength & VO2max plan file', () => {
+describe('the weekly strength & conditioning plan file', () => {
   const day = (d: string) => dayOf(plan, d)!
   const titles = (d: string) => day(d).items.map((i) => i.title)
-  const rx = (k: string, i: number) => workoutOn(plan, k, '2027-01-04')!.version.exercises[i]
+  const ex = (k: string) => workoutOn(plan, k, '2027-01-04')!.version.exercises.map((e) => [e.name, e.prescription, e.sets, e.exercise_key])
 
-  it('runs 12 weeks from Mon, Dec 21, 2026 to Sun, Mar 14, 2027, with deloads in weeks 5 and 10', () => {
-    expect(plan.id).toBe('recomp-strength-vo2-12wk-2027')
-    expect(plan.days).toHaveLength(84)
+  it('repeats the same week from Mon, Dec 21, 2026 for 52 weeks, with no food, phases or deloads', () => {
+    expect(plan.id).toBe('weekly-strength-conditioning-2027')
+    expect(plan.days).toHaveLength(364)
     plan.days.forEach((d, i) => expect(d.date).toBe(addDaysIso('2026-12-21', i)))
-    expect(plan.weeks.filter((w) => w.down).map((w) => w.number)).toEqual([5, 10])
-    expect(plan.phases.map((p) => [p.name, p.start, p.end])).toEqual([
-      ['Mesocycle 1 · Foundation', '2026-12-21', '2027-01-17'], ['Deload 1', '2027-01-18', '2027-01-24'],
-      ['Mesocycle 2 · Intensification', '2027-01-25', '2027-02-21'], ['Deload 2', '2027-02-22', '2027-02-28'],
-      ['Mesocycle 3 · Peak & consolidate', '2027-03-01', '2027-03-14']])
+    plan.days.forEach((d, i) => expect(d.items, d.date).toEqual(plan.days[i % 7].items))
+    expect(plan.weeks.some((w) => w.down)).toBe(false)
+    expect(plan.phases).toEqual([])
+    expect(plan.targets).toEqual({})
+    expect(foodOn(plan, day('2026-12-21')).meals).toEqual([])
+    expect(notesOn(plan, '2026-12-21')).toEqual([])
   })
 
-  it('has the weekly schedule as printed', () => {
-    expect(titles('2026-12-21')).toEqual(['Upper Body A', 'PM: Zone 2 (incline walk or bike)'])
-    expect(titles('2026-12-22')).toEqual(['Lower Body A', 'PM: light mobility'])
-    expect(titles('2026-12-23')).toEqual(['VO2 intervals', 'Core & mobility'])
-    expect(titles('2026-12-24')).toEqual(['Upper Body B', 'PM: Zone 2 (rower, bike or walk)'])
-    expect(titles('2026-12-25')).toEqual(['Lower Body B', 'PM: light mobility'])
-    expect(titles('2026-12-26')).toEqual(['Z2 aerobic base', 'Weak-point arms & delts'])
-    expect(day('2026-12-27')).toMatchObject({ label: 'Full rest & recovery', items: [{ title: 'Steps', detail: '8,000–10,000, easy' }] })
-    // PM sessions and the arms/delts add-on are optional.
-    expect(plan.days.flatMap((d) => d.items.filter((i) => i.optional).map((i) => i.title)).every((t) => t.startsWith('PM:') || t === 'Weak-point arms & delts')).toBe(true)
+  it('has the week as written', () => {
+    expect(titles('2026-12-21')).toEqual(['Deadlift day', 'Z2 shake out'])
+    expect(titles('2026-12-22')).toEqual(['Bench day', 'Assault bike Tabata', 'SkiErg Tabata'])
+    expect(titles('2026-12-23')).toEqual(['Lat pulldown day', 'Sled push/pull', 'Rower'])
+    expect(titles('2026-12-24')).toEqual(['Leg press day', 'Z2 shake out'])
+    expect(titles('2026-12-25')).toEqual(['Military press day', '12-3-30'])
+    expect(day('2026-12-21').items[1].minutes).toBe(20)
+    expect(day('2026-12-22').items.slice(1).map((i) => [i.minutes, i.detail])).toEqual([[8, '20 s hard / 10 s easy'], [8, '20 s hard / 10 s easy']])
+    expect(day('2026-12-23').items.slice(1).map((i) => i.minutes)).toEqual([10, 10])
+    expect(day('2026-12-25').items[1]).toMatchObject({ minutes: 30, detail: '12% incline, 3 mph' })
+    expect(day('2026-12-26').items).toEqual([expect.objectContaining({ title: 'Murph', benchmark: 'murph', detail: 'Timed, unweighted',
+      note: expect.stringMatching(/^1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run\./) })])
+    expect(day('2026-12-27')).toMatchObject({ label: 'Rest', items: [] })
+    expect(plan.days.some((d) => d.items.some((i) => i.optional))).toBe(false)
   })
 
-  it('progresses the conditioning as printed', () => {
-    const wed = (n: number) => day(addDaysIso('2026-12-23', (n - 1) * 7)).items[0]
-    const sat = (n: number) => day(addDaysIso('2026-12-26', (n - 1) * 7)).items[0].minutes
-    expect([1, 4, 6, 9, 11, 12].map((n) => wed(n).detail)).toEqual(['4 × 3 min', '4 × 3 min', '4 × 4 min', '4 × 4 min', '5 × 4 min', '5 × 4 min'])
-    // Deloads: Wednesday intervals become 30 min easy Zone 2, and no PM sessions.
-    for (const n of [5, 10]) expect(wed(n)).toMatchObject({ title: 'Z2 easy (replaces intervals)', minutes: 30 })
-    expect(titles('2027-01-18')).toEqual(['Upper Body A'])
-    expect(day('2027-01-18').items[0].detail).toBe('deload: cut sets by 40–50%, RPE 6–7')
-    expect(day('2027-02-22').items[0].detail).toBe('deload: cut sets by 50%, RPE 6–7')
-    // Saturday Zone 2: 45 min, +5 every 2–3 weeks to 60; 30 min easy in deload 2.
-    expect(Array.from({ length: 12 }, (_, i) => sat(i + 1))).toEqual([45, 45, 45, 45, 45, 50, 50, 55, 55, 30, 60, 60])
-  })
-
-  it('has the four strength sessions as printed, with RPE, rest and cues in each exercise’s note', () => {
-    expect(rx('UA', 0)).toMatchObject({ name: 'Incline dumbbell press (30°)', prescription: '4 × 6–8', sets: 4, deload_sets: 2,
-      note: 'RPE 8 · rest 2.5 min. Plant feet firmly; keep ribcage stacked, no excessive lumbar arch.' })
-    expect(rx('UA', 5)).toMatchObject({ name: 'SS-1 · EZ-bar curl', superset_group: 'SS-1', prescription: '3 × 10–12' })
-    expect(rx('LA', 0)).toMatchObject({ name: 'Belt squat or hack squat', prescription: '4 × 6–8', note: expect.stringMatching(/^RPE 8 · rest 3 min\./) })
-    expect(rx('LA', 1).prescription).toBe('3 × 8–10 / leg')
-    expect(rx('UB', 1)).toMatchObject({ name: 'Single-arm cable row (seated or half-kneeling)', prescription: '4 × 10–12 / side' })
-    expect(rx('LB', 0)).toMatchObject({ name: 'Trap bar deadlift (high handles)', prescription: '4 × 5–6', note: expect.stringMatching(/^RPE 7\.5–8 · rest 3 min\./) })
-    expect(Object.fromEntries(Object.entries(plan.workouts).map(([k, w]) => [k, w.versions[0].exercises.length]))).toEqual({ UA: 7, LA: 6, UB: 7, LB: 6 })
+  it('has the lifts as written: a 5 × 5 main lift with 2 warm-up sets and a drop set, then accessories', () => {
+    const main = (name: string, key: string) => [name, '2 warm-up + 5 × 5', 5, key]
+    expect(ex('MON')).toEqual([main('Deadlift (trap bar)', 'trap_bar_deadlift'), ['Glute bridge machine', '4 × 8', 4, 'glute_bridge_machine'],
+      ['Single-leg RDL (dumbbell)', '3 × 10', 3, 'single_leg_db_rdl'], ['Assisted Nordic', '3 × 8', 3, 'assisted_nordic'],
+      ['Standing calf raise', '3 × 10', 3, 'standing_calf_raise'], ['Single-leg side step-down', '3 × max', 3, 'single_leg_side_step_down']])
+    expect(ex('TUE')).toEqual([main('Bench press', 'bench_press'), ['Incline DB fly', '4 × 8', 4, 'incline_db_fly'],
+      ['Overhead triceps extension', '4 × 10', 4, 'overhead_triceps_extension'], ['Dips', '3 × max', 3, 'dip'], ['Push-up', '3 × max', 3, 'push_up']])
+    expect(ex('WED')).toEqual([main('Lat pulldown', 'lat_pulldown'), ['Cable row', '4 × 8', 4, 'cable_row'],
+      ['Incline DB curl', '4 × 10', 4, 'incline_db_curl'], ['TRX or barbell bodyweight row', '3 × max', 3, 'bodyweight_row'], ['Pull-up', '3 × max', 3, 'pull_up']])
+    expect(ex('THU')).toEqual([main('Leg press', 'leg_press'), ['ATG split squat', '4 × 8', 4, 'atg_split_squat'],
+      ['Quad extension machine', '3 × 10', 3, 'leg_extension'], ['Seated calf raise', '3 × 10', 3, 'seated_calf_raise'],
+      ['Bodyweight side lunge', '3 × max', 3, 'bodyweight_side_lunge'], ['Box jump', '3 × max', 3, 'box_jump']])
+    expect(ex('FRI')).toEqual([main('Military press', 'military_press'), ['Cable behind-the-back lateral raise', '4 × 8', 4, 'cable_behind_back_lateral_raise'],
+      ['Upright row (dumbbells)', '3 × 10', 3, 'db_upright_row'], ['Rear delt fly', '3 × 10', 3, 'rear_delt_fly'], ['Dive bombers', '3 × max', 3, 'dive_bomber_push_up']])
+    for (const k of ['MON', 'TUE', 'WED', 'THU', 'FRI']) expect(workoutOn(plan, k, '2027-01-04')!.version.exercises[0].note).toBe('Heavy. Drop set on the last set.')
     for (const d of plan.days) for (const it of d.items) if (it.workout) expect(workoutOn(plan, it.workout, d.date), `${d.date} ${it.title}`).toBeTruthy()
   })
 
-  it('starts every Mon–Sat session with the spine warm-up, not Sunday', () => {
-    expect(plan.routines![0]).toMatchObject({ name: 'Scoliosis & spine warm-up', minutes: 12 })
-    expect(plan.routines![0].steps).toHaveLength(6)
-    expect(routinesOn(plan, day('2026-12-26')).map((r) => r.routine.name)).toEqual(['Scoliosis & spine warm-up'])
+  it('starts Mon–Sat with the core & spine warm-up, not Sunday', () => {
+    expect(plan.routines![0].name).toBe('Core & spine warm-up')
+    expect(plan.routines![0].steps).toEqual(['Cat/cow × 10', 'World’s greatest stretch × 5 / side', 'Quadruped reach-through × 5 / side',
+      'Shoulder stretch on bench', '300 Swiss ball crunches', 'Hanging leg raise 3 × max', 'Side plank 2 × 30 s left, 3 × 30 s right',
+      'Glute med raise 2 × max / side'])
+    expect(routinesOn(plan, day('2026-12-26')).map((r) => r.routine.name)).toEqual(['Core & spine warm-up'])
     expect(routinesOn(plan, day('2026-12-27'))).toEqual([])
-  })
-
-  it('has the nutrition framework: 200 g protein, two anchor meals, no calorie number', () => {
-    const f = foodOn(plan, day('2026-12-21'))
-    expect(plan.targets.day).toMatchObject({ protein: 200 })
-    expect(plan.targets.day.kcal).toBeUndefined()
-    expect(f.meals.map((m) => m.name)).toEqual(['Pre-AM training (optional)', 'Meal 1: post-training anchor', 'Meal 2: evening anchor'])
-    expect(f.meals[1].food).toMatch(/^Late morning or midday\. Center it on lean whole-food protein \(e\.g\. 10–12 oz chicken breast/)
-    expect(notesOn(plan, '2027-01-04').map((n) => n.title)).toEqual(expect.arrayContaining(['Core execution rule', 'Conditioning', 'Recomposition check-in']))
   })
 })
 

@@ -19,9 +19,17 @@ export interface PlanItem {
   /** Optional work (a PM session): the day counts as done without it. */
   optional?: boolean
   /** A timed test: Today asks for the time and saves it as a benchmark. */
-  benchmark?: 'run_1_5mi' | 'row_2k'
+  benchmark?: TimedBenchmark
   /** Extra coaching or structure detail shown under the title. */
   note?: string
+}
+
+/** Timed tests a plan item can ask for; the time is saved as a benchmark, in seconds. */
+export type TimedBenchmark = 'run_1_5mi' | 'row_2k' | 'murph'
+export const TIMED_BENCHMARKS: Record<TimedBenchmark, { metric: string; placeholder: string }> = {
+  run_1_5mi: { metric: '1.5-mile run', placeholder: '11.30' },
+  row_2k: { metric: '2,000 m row', placeholder: '7.45' },
+  murph: { metric: 'Murph', placeholder: '55.00' },
 }
 
 export interface PlanDay {
@@ -263,7 +271,7 @@ export function checkPlan(raw: unknown): { plan: Plan } | { errors: string[] } {
         for (const f of ['miles', 'minutes'] as const) if (it[f] != null && !isNum(it[f])) err(`${iat}.${f}`, 'must be a number')
         if (it.workout != null && !(isStr(it.workout) && it.workout in workouts)) err(`${iat}.workout`, `"${String(it.workout)}" isn't in workouts`)
         if (it.optional != null && typeof it.optional !== 'boolean') err(`${iat}.optional`, 'must be true or false')
-        if (it.benchmark != null && it.benchmark !== 'run_1_5mi' && it.benchmark !== 'row_2k') err(`${iat}.benchmark`, 'must be run_1_5mi or row_2k')
+        if (it.benchmark != null && !(isStr(it.benchmark) && it.benchmark in TIMED_BENCHMARKS)) err(`${iat}.benchmark`, `must be one of ${Object.keys(TIMED_BENCHMARKS).join(', ')}`)
         if (it.note != null && typeof it.note !== 'string') err(`${iat}.note`, 'must be text')
       })
     })

@@ -4,7 +4,7 @@ import { normalizeExerciseKey } from './exercises'
 import { estimate1_5MileVo2max, estimate1RM, estimateCooperVo2max, formatMmSs, getExerciseHistory, getExercisePR, getLastSetsBefore, parseMmSs } from './history'
 import { analyzeCardioTrends } from './progression'
 import { FIXTURE_48WK_ID as DEFAULT_PROGRAM_ID, FIXTURE_RECOMP_ID as RECOMP_PROGRAM_ID, fixture48wk, fixtureRecomp, legacyRecomp } from './fixtures/programs'
-import { migrateSaved, seededPrograms, useStore, withLatestSeed } from './store'
+import { DEFAULT_PROGRAM_ID as BUNDLED_ID, migrateSaved, seededPrograms, useStore, withLatestSeed } from './store'
 
 describe('canonical exercise_key history, PRs, e1RM, and cross-program persistence', () => {
   beforeEach(() => {
@@ -171,7 +171,7 @@ describe('canonical exercise_key history, PRs, e1RM, and cross-program persisten
   })
 })
 
-describe('a new bundled program replaces the retired ones (v4/v5 -> v6)', () => {
+describe('a new bundled program replaces the retired ones (v4/v5/v6 -> v7)', () => {
   it('drops the retired programs, activates the new one, and keeps every log, set and weigh-in', () => {
     const custom = { ...fixtureRecomp(), id: 'my-imported-plan', status: 'archived' as const }
     const v4 = {
@@ -184,39 +184,44 @@ describe('a new bundled program replaces the retired ones (v4/v5 -> v6)', () => 
       theme: 'dark',
     }
     const m = migrateSaved(v4, 4)
-    expect(Object.keys(m.programs!).sort()).toEqual(['my-imported-plan', 'recomp-strength-vo2-12wk-2027'])
-    expect(m.activeProgramId).toBe('recomp-strength-vo2-12wk-2027')
-    expect(m.programs!['recomp-strength-vo2-12wk-2027'].status).toBe('active')
+    expect(Object.keys(m.programs!).sort()).toEqual(['my-imported-plan', BUNDLED_ID])
+    expect(m.activeProgramId).toBe(BUNDLED_ID)
+    expect(m.programs![BUNDLED_ID].status).toBe('active')
     expect(m.programs!['my-imported-plan'].status).toBe('archived')
     expect(m.workout_logs).toEqual(v4.workout_logs)
     expect(m.set_logs).toEqual(v4.set_logs)
     expect(m.weights).toEqual({ '2026-12-14': 219.8 })
-    // Once on v5, a program the owner picks stays picked.
-    // A v5 save on the Clean-Sheet plan moves to the 12-week plan; Clean-Sheet is dropped, its logs kept.
+        // A v5 save on the Clean-Sheet plan moves to the bundled plan; Clean-Sheet is dropped, its logs kept.
     const v5 = migrateSaved({ ...v4, programs: { 'clean-sheet-36wk-2027': { ...fixtureRecomp(), id: 'clean-sheet-36wk-2027', status: 'active' } }, activeProgramId: 'clean-sheet-36wk-2027' }, 5)
-    expect(Object.keys(v5.programs!)).toEqual(['recomp-strength-vo2-12wk-2027'])
-    expect(v5.activeProgramId).toBe('recomp-strength-vo2-12wk-2027')
+    expect(Object.keys(v5.programs!)).toEqual([BUNDLED_ID])
+    expect(v5.activeProgramId).toBe(BUNDLED_ID)
     expect(v5.workout_logs).toEqual(v4.workout_logs)
-    const again = migrateSaved({ ...v4, programs: m.programs, activeProgramId: 'my-imported-plan' }, 6)
+    // A v6 save on the 12-week plan moves to the weekly plan; the 12-week plan is dropped, its logs and sets kept.
+    const v6 = migrateSaved({ ...v4, programs: { 'recomp-strength-vo2-12wk-2027': { ...fixtureRecomp(), id: 'recomp-strength-vo2-12wk-2027', status: 'active' }, 'my-imported-plan': custom }, activeProgramId: 'recomp-strength-vo2-12wk-2027' }, 6)
+    expect(Object.keys(v6.programs!).sort()).toEqual(['my-imported-plan', BUNDLED_ID])
+    expect(v6.activeProgramId).toBe(BUNDLED_ID)
+    expect(v6.workout_logs).toEqual(v4.workout_logs)
+    expect(v6.set_logs).toEqual(v4.set_logs)
+    const again = migrateSaved({ ...v4, programs: m.programs, activeProgramId: 'my-imported-plan' }, 7)
     expect(again.activeProgramId).toBe('my-imported-plan')
   })
 })
 
 describe('an updated bundled plan file replaces the saved copy', () => {
   it('swaps in the new plan, keeping status, adaptations and logs, and leaves an unchanged copy alone', () => {
-    const seed = seededPrograms()['recomp-strength-vo2-12wk-2027']
+    const seed = seededPrograms()[BUNDLED_ID]
     const swaps = [{ id: 's1', scope: 'future' as const, from_date: '2027-01-04', from_exercise_key: 'pendulum_squat', to_exercise_key: 'hack_squat', to_exercise_name: 'Hack squat', created_at: '' }]
     const old = { ...seed, seed_rev: 'older', version: 1, status: 'active' as const, adaptations: { exercise_swaps: swaps, day_shifts: [] }, start_date: '2026-12-28' }
-    const out = withLatestSeed({ 'recomp-strength-vo2-12wk-2027': old, other: fixtureRecomp() })
-    expect(out['recomp-strength-vo2-12wk-2027']).toMatchObject({ seed_rev: seed.seed_rev, start_date: '2026-12-21', version: 2, status: 'active' })
-    expect(out['recomp-strength-vo2-12wk-2027'].adaptations.exercise_swaps).toEqual(swaps)
+    const out = withLatestSeed({ [BUNDLED_ID]: old, other: fixtureRecomp() })
+    expect(out[BUNDLED_ID]).toMatchObject({ seed_rev: seed.seed_rev, start_date: '2026-12-21', version: 2, status: 'active' })
+    expect(out[BUNDLED_ID].adaptations.exercise_swaps).toEqual(swaps)
     expect(out.other.id).toBe(RECOMP_PROGRAM_ID)
-    const same = { 'recomp-strength-vo2-12wk-2027': out['recomp-strength-vo2-12wk-2027'] }
+    const same = { [BUNDLED_ID]: out[BUNDLED_ID] }
     expect(withLatestSeed(same)).toBe(same)
   })
 })
 
-describe('timed tests: 1.5-mile run and 2,000 m row', () => {
+describe('timed tests: 1.5-mile run, 2,000 m row and Murph', () => {
   it('reads and writes m:ss times and estimates VO2max from the 1.5-mile time', () => {
     expect(parseMmSs('11:30')).toBe(690)
     expect(parseMmSs('7:05')).toBe(425)
@@ -227,7 +232,12 @@ describe('timed tests: 1.5-mile run and 2,000 m row', () => {
     expect(parseMmSs('7.5')).toBeNull() // half-typed, not 7½ minutes
     expect(parseMmSs('11:75')).toBeNull()
     expect(parseMmSs('')).toBeNull()
+    // Murph can take well over an hour.
+    expect(parseMmSs('58.45')).toBe(3525)
+    expect(parseMmSs('105.10')).toBe(6310)
+    expect(parseMmSs('1000.00')).toBeNull()
     expect(formatMmSs(425)).toBe('7:05')
+    expect(formatMmSs(6310)).toBe('105:10')
     expect(estimate1_5MileVo2max(690)).toBe(45.5) // 3.5 + 483 / 11.5
     expect(estimate1_5MileVo2max(120)).toBeNull()
   })
@@ -242,6 +252,10 @@ describe('timed tests: 1.5-mile run and 2,000 m row', () => {
     expect(s.workout_logs['2026-12-19'].items[0]).toMatchObject({ status: 'done', minutes: 11.8 })
     useStore.getState().recordTimeTrial('2026-12-16', 0, { title: 'RowErg 2,000 m test', type: 'other', benchmark: 'row_2k' }, 472)
     expect(useStore.getState().benchmark_logs[1]).toEqual({ id: 'bm-2026-12-16-row_2k', date: '2026-12-16', type: 'row_2k', metric: '2,000 m row', value: 472, unit: 's' })
+    // Murph is saved the same way, with no VO2max estimate.
+    useStore.getState().recordTimeTrial('2026-12-26', 0, { title: 'Murph', type: 'other', benchmark: 'murph' }, 3525)
+    expect(useStore.getState().benchmark_logs[0]).toEqual({ id: 'bm-2026-12-26-murph', date: '2026-12-26', type: 'murph', metric: 'Murph', value: 3525, unit: 's' })
+    expect(useStore.getState().workout_logs['2026-12-26'].items[0]).toMatchObject({ status: 'done', minutes: 58.8 })
     // The 1.5-mile test feeds the VO2max trend.
     const trend = analyzeCardioTrends(useStore.getState().benchmark_logs, {}, {}, { asOfDate: '2026-12-20' })
     expect(trend.cooper.latest).toEqual({ date: '2026-12-19', miles: 1.5, seconds: 705, estVo2max: 44.6 })

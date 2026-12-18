@@ -125,10 +125,10 @@ describe('JSON Program Importer & seed loader', () => {
     expect('blueprint' in second && second.blueprint.version).toBe(2)
   })
 
-  it('seeds only the 12-week program, active; the retired programs are gone', () => {
+  it('seeds only the weekly program, active; the retired programs are gone', () => {
     const programs = seededPrograms()
     expect(Object.keys(programs)).toEqual([DEFAULT_PROGRAM_ID])
-    expect(programs[DEFAULT_PROGRAM_ID]).toMatchObject({ status: 'active', name: '12-Week Recomp, Strength & VO2max', start_date: '2026-12-21', end_date: '2027-03-14' })
-    expect(RETIRED_PROGRAM_IDS).toEqual([FIXTURE_48WK_ID, FIXTURE_RECOMP_ID, 'clean-sheet-36wk-2027'])
+    expect(programs[DEFAULT_PROGRAM_ID]).toMatchObject({ status: 'active', name: 'Weekly Strength & Conditioning', start_date: '2026-12-21', end_date: '2027-12-19' })
+    expect(RETIRED_PROGRAM_IDS).toEqual([FIXTURE_48WK_ID, FIXTURE_RECOMP_ID, 'clean-sheet-36wk-2027', 'recomp-strength-vo2-12wk-2027'])
   })
 })

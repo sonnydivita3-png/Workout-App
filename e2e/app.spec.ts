@@ -15,31 +15,31 @@ async function open(page: Page, when = '2026-12-21T08:00:00') {
 const tab = (page: Page, name: string) => page.getByRole('navigation', { name: 'Main' }).getByRole('button', { name })
 const saved = async (page: Page) => JSON.parse((await page.evaluate(() => localStorage.getItem('durata-v2')))!).state
 
-test('default 12-week program: <=2-tap set logging (weight/reps), check-in, and persistence', async ({ page }) => {
+test('default weekly program: <=2-tap set logging (weight/reps), check-in, and persistence', async ({ page }) => {
   const errors = await open(page)
   await expect(page.getByRole('heading', { name: 'Today' })).toBeVisible()
-  await expect(page.getByText('Week 1 of 12')).toBeVisible()
-  await expect(page.getByRole('region', { name: 'Food' }).getByText('200 g protein')).toBeVisible()
+  await expect(page.getByText('Week 1 of 52')).toBeVisible()
+  // This plan has no food.
+  await expect(page.getByRole('region', { name: 'Food' })).toHaveCount(0)
 
-  // The spine warm-up before the session.
-  await page.getByRole('checkbox', { name: 'Scoliosis & spine warm-up done' }).click()
+  // The core & spine warm-up before the session.
+  await page.getByRole('checkbox', { name: 'Core & spine warm-up done' }).click()
 
   // Expand the first lift, log weight and reps, and 1-tap complete set 1. There's no reps-in-reserve field.
-  const lowerA = page.getByRole('region', { name: 'Upper Body A' })
-  await expect(lowerA.getByText('Monday · strength focus · Weeks 1–12 · 0 of 7 exercises')).toBeVisible()
-  await lowerA.getByRole('button', { name: /Incline dumbbell press \(30°\)/ }).click()
-  await lowerA.getByLabel('Incline dumbbell press (30°) set 1 weight').fill('225')
-  await lowerA.getByLabel('Incline dumbbell press (30°) set 1 reps').fill('6')
-  await expect(lowerA.getByLabel('Incline dumbbell press (30°) set 1 RIR')).toHaveCount(0)
+  const lowerA = page.getByRole('region', { name: 'Deadlift day' })
+  await expect(lowerA.getByText('Every week · 0 of 6 exercises')).toBeVisible()
+  await expect(lowerA.getByText('2 warm-up + 5 × 5')).toBeVisible()
+  await lowerA.getByRole('button', { name: /Deadlift \(trap bar\)/ }).click()
+  await lowerA.getByLabel('Deadlift (trap bar) set 1 weight').fill('225')
+  await lowerA.getByLabel('Deadlift (trap bar) set 1 reps').fill('5')
+  await expect(lowerA.getByLabel('Deadlift (trap bar) set 1 RIR')).toHaveCount(0)
   await expect(lowerA.getByText(/RIR/)).toHaveCount(0)
-  await lowerA.getByRole('checkbox', { name: 'Incline dumbbell press (30°) set 1 done' }).click()
-  await expect(lowerA.getByText('PR e1RM 270 lb')).toBeVisible()
+  await lowerA.getByRole('checkbox', { name: 'Deadlift (trap bar) set 1 done' }).click()
+  await expect(lowerA.getByText('PR e1RM 262.5 lb')).toBeVisible()
 
-  // Superset completion pill & exercise checkbox.
-  await lowerA.getByRole('button', { name: 'SS-1', exact: true }).click()
-  await expect(lowerA.getByRole('button', { name: '✓ SS-1', exact: true })).toBeVisible()
-  await lowerA.getByRole('checkbox', { name: 'Incline dumbbell press (30°) done' }).click()
-  await expect(lowerA.getByText('1 of 7 exercises')).toBeVisible()
+  // Exercise checkbox.
+  await lowerA.getByRole('checkbox', { name: 'Deadlift (trap bar) done' }).click()
+  await expect(lowerA.getByText('1 of 6 exercises')).toBeVisible()
 
   // Daily check-in (weight, resting HR, back & shoulder pain).
   const ci = page.getByRole('region', { name: 'Daily check-in' })
@@ -52,66 +52,77 @@ test('default 12-week program: <=2-tap set logging (weight/reps), check-in, and 
 
   // Reload verifies full 4-layer persistence.
   await page.reload()
-  await expect(page.getByRole('checkbox', { name: 'Scoliosis & spine warm-up done' })).toHaveAttribute('aria-checked', 'true')
-  await expect(page.getByRole('region', { name: 'Upper Body A' }).getByText('PR e1RM 270 lb')).toBeVisible()
+  await expect(page.getByRole('checkbox', { name: 'Core & spine warm-up done' })).toHaveAttribute('aria-checked', 'true')
+  await expect(page.getByRole('region', { name: 'Deadlift day' }).getByText('PR e1RM 262.5 lb')).toBeVisible()
   await expect(page.getByRole('region', { name: 'Daily check-in' }).getByText(/219\.8 lb/)).toBeVisible()
   await expect(page.getByLabel('Note')).toHaveValue('Strong baseline')
 
   const s = await saved(page)
-  expect(s.activeProgramId).toBe('recomp-strength-vo2-12wk-2027')
-  expect(Object.keys(s.programs)).toEqual(['recomp-strength-vo2-12wk-2027'])
-  expect(s.set_logs[0]).toMatchObject({ exercise_key: 'incline_db_press', weight_lb: 225, reps: 6, completed: true })
+  expect(s.activeProgramId).toBe('weekly-strength-conditioning-2027')
+  expect(Object.keys(s.programs)).toEqual(['weekly-strength-conditioning-2027'])
+  expect(s.set_logs[0]).toMatchObject({ exercise_key: 'trap_bar_deadlift', weight_lb: 225, reps: 5, completed: true })
   expect(s.set_logs[0].rir).toBeUndefined()
   expect(s.daily_checkins['2026-12-21']).toMatchObject({ weight_lb: 219.8, resting_hr_bpm: 54, back_pain: 1, shoulder_pain: 2 })
   expect(errors).toEqual([])
 })
 
-test('week structure: VO2max Wednesday, Saturday Zone 2, Sunday rest, and the week 5 deload', async ({ page }) => {
-  await open(page)
+test('week structure: cardio after the lifts, a timed Murph on Saturday, Sunday off', async ({ page }) => {
+  const errors = await open(page)
+  const week = page.getByRole('navigation', { name: 'This week' })
+  await expect(page.getByText('Z2 shake out · 20 min')).toBeVisible()
 
-  // Wednesday: VO2max intervals (4 × 3 min in weeks 1–4) and core & mobility, after the spine warm-up.
-  await page.getByRole('navigation', { name: 'This week' }).getByRole('button', { name: /Wed, Dec 23/ }).click()
-  await expect(page.getByText('VO2 intervals · 4 × 3 min · 45 min')).toBeVisible()
-  await expect(page.getByRole('region', { name: 'Core & mobility' })).toBeVisible()
-  await expect(page.getByRole('checkbox', { name: 'Scoliosis & spine warm-up done' })).toBeVisible()
+  // Tuesday: bench, then two 8-minute Tabatas.
+  await week.getByRole('button', { name: /Tue, Dec 22/ }).click()
+  await expect(page.getByRole('region', { name: 'Bench day' })).toBeVisible()
+  await expect(page.getByText('Assault bike Tabata · 20 s hard / 10 s easy · 8 min')).toBeVisible()
+  await expect(page.getByText('SkiErg Tabata · 20 s hard / 10 s easy · 8 min')).toBeVisible()
 
-  // Saturday: 45 min Zone 2 and the optional arms & delts.
-  await page.getByRole('navigation', { name: 'This week' }).getByRole('button', { name: /Sat, Dec 26/ }).click()
-  await expect(page.getByText('Z2 aerobic base · 45 min')).toBeVisible()
-  await expect(page.getByRole('region', { name: 'Weak-point arms & delts' }).getByText('Optional')).toBeVisible()
+  // Friday: 12-3-30.
+  await week.getByRole('button', { name: /Fri, Dec 25/ }).click()
+  await expect(page.getByText('12-3-30 · 12% incline, 3 mph · 30 min')).toBeVisible()
 
-  // Sunday: full rest and easy steps, no warm-up; 200 g protein every day.
-  await page.getByRole('navigation', { name: 'This week' }).getByRole('button', { name: /Sun, Dec 27/ }).click()
-  await expect(page.getByText('Full rest & recovery')).toBeVisible()
-  await expect(page.getByRole('checkbox', { name: 'Scoliosis & spine warm-up done' })).toHaveCount(0)
-  await expect(page.getByRole('region', { name: 'Food' }).getByText('200 g protein')).toBeVisible()
+  // Saturday: the warm-up, then Murph with a time box. 58.45 means 58:45.
+  await week.getByRole('button', { name: /Sat, Dec 26/ }).click()
+  await expect(page.getByRole('checkbox', { name: 'Core & spine warm-up done' })).toBeVisible()
+  const murph = page.getByRole('region', { name: 'Murph' })
+  await expect(murph.getByText(/^1-mile run, 100 pull-ups, 200 push-ups, 300 squats, 1-mile run\./)).toBeVisible()
+  await murph.getByLabel('Murph time').fill('58.45')
+  await expect(murph.getByText('= 58:45')).toBeVisible()
+  await expect(murph.getByText('Saved to benchmarks')).toBeVisible()
+  await expect(murph.getByText(/VO2max/)).toHaveCount(0)
+  await expect(murph.getByRole('checkbox', { name: 'Murph done' })).toHaveAttribute('aria-checked', 'true')
+  expect((await saved(page)).benchmark_logs).toEqual([expect.objectContaining({ date: '2026-12-26', type: 'murph', metric: 'Murph', value: 3525, unit: 's' })])
 
-  // Deload week 5: sets cut, no PM sessions, Wednesday intervals become easy Zone 2.
-  await tab(page, 'Calendar').click()
-  const wk5 = page.getByRole('region', { name: 'Week 5', exact: true })
-  await expect(wk5.getByText('Deload')).toBeVisible()
-  await wk5.getByRole('button', { name: /^Jan 18:/ }).click()
-  await expect(page.getByRole('region', { name: 'Upper Body A' }).getByText(/Deload · 0 of 7 exercises/)).toBeVisible()
-  await expect(page.getByRole('region', { name: /^PM:/ })).toHaveCount(0)
-  await page.getByRole('navigation', { name: 'This week' }).getByRole('button', { name: /Wed, Jan 20/ }).click()
-  await expect(page.getByText('Z2 easy (replaces intervals) · 30 min')).toBeVisible()
+  // Sunday: rest, no warm-up.
+  await week.getByRole('button', { name: /Sun, Dec 27/ }).click()
+  await expect(page.getByText('Rest', { exact: true }).first()).toBeVisible()
+  await expect(page.getByRole('checkbox', { name: 'Core & spine warm-up done' })).toHaveCount(0)
+
+  // Murph times show in the benchmarks, and can be logged there too.
+  await tab(page, 'Weight').click()
+  const bm = page.getByRole('region', { name: 'Benchmark logs' })
+  await expect(bm.getByText(/^Dec 26 · 58:45$/)).toBeVisible()
+  await bm.getByLabel('Benchmark type').selectOption('murph')
+  await bm.getByLabel('Benchmark value').fill('104.30')
+  await expect(bm.getByText('= 104:30')).toBeVisible()
+  expect(errors).toEqual([])
 })
 
 test('mid-plan adaptability: exercise swap (today & future) and day shift without losing history', async ({ page }) => {
   await open(page)
 
   // Log set on Week 1 Monday.
-  const lowerA = page.getByRole('region', { name: 'Upper Body A' })
-  await lowerA.getByRole('button', { name: /Incline dumbbell press \(30°\)/ }).click()
-  await lowerA.getByLabel('Incline dumbbell press (30°) set 1 weight').fill('235')
-  await lowerA.getByLabel('Incline dumbbell press (30°) set 1 reps').fill('5')
-  await lowerA.getByRole('checkbox', { name: 'Incline dumbbell press (30°) set 1 done' }).click()
+  const lowerA = page.getByRole('region', { name: 'Deadlift day' })
+  await lowerA.getByRole('button', { name: /Deadlift \(trap bar\)/ }).click()
+  await lowerA.getByLabel('Deadlift (trap bar) set 1 weight').fill('235')
+  await lowerA.getByLabel('Deadlift (trap bar) set 1 reps').fill('5')
+  await lowerA.getByRole('checkbox', { name: 'Deadlift (trap bar) set 1 done' }).click()
 
   // Navigate to Week 2 Monday (Dec 28) and swap the first lift for all future weeks.
   await tab(page, 'Calendar').click()
   await page.getByRole('region', { name: 'Week 2', exact: true }).getByRole('button', { name: /^Dec 28:/ }).click()
-  const wk2Lower = page.getByRole('region', { name: 'Upper Body A' })
-  await wk2Lower.getByRole('button', { name: /Incline dumbbell press \(30°\)/ }).click()
+  const wk2Lower = page.getByRole('region', { name: 'Deadlift day' })
+  await wk2Lower.getByRole('button', { name: /Deadlift \(trap bar\)/ }).click()
   await wk2Lower.getByRole('button', { name: 'Swap' }).click()
 
   const swapDialog = page.getByRole('dialog', { name: 'Swap exercise' })
@@ -124,8 +135,8 @@ test('mid-plan adaptability: exercise swap (today & future) and day shift withou
 
   // Past Week 1 Monday still shows the original lift AND its PR.
   await page.getByRole('button', { name: 'Back to today' }).click()
-  await expect(page.getByRole('region', { name: 'Upper Body A' }).getByText('Incline dumbbell press (30°)')).toBeVisible()
-  await expect(page.getByRole('region', { name: 'Upper Body A' }).getByText('PR e1RM 274.2 lb')).toBeVisible()
+  await expect(page.getByRole('region', { name: 'Deadlift day' }).getByText('Deadlift (trap bar)')).toBeVisible()
+  await expect(page.getByRole('region', { name: 'Deadlift day' }).getByText('PR e1RM 274.2 lb')).toBeVisible()
 
   // Shift Week 2 Mon (Dec 28) <-> Tue (Dec 29) and verify swap + undo.
   await tab(page, 'Calendar').click()
@@ -134,9 +145,9 @@ test('mid-plan adaptability: exercise swap (today & future) and day shift withou
   const shiftDialog = page.getByRole('dialog', { name: 'Shift scheduled day' })
   await shiftDialog.getByLabel('Shift target date').fill('2026-12-29')
   await shiftDialog.getByRole('button', { name: 'Apply shift' }).click()
-  await expect(page.getByRole('region', { name: 'Lower Body A' })).toBeVisible()
+  await expect(page.getByRole('region', { name: 'Bench day' })).toBeVisible()
   await page.getByRole('button', { name: /Undo shift/ }).click()
-  await expect(page.getByRole('region', { name: 'Upper Body A' })).toBeVisible()
+  await expect(page.getByRole('region', { name: 'Deadlift day' })).toBeVisible()
 })
 
 test('Workout done and Missed workout fold the day into a summary and Edit reopens it', async ({ page }) => {
@@ -172,12 +183,12 @@ test('weight & benchmarks: weekly weigh-in average + Cooper 12-min auto VO2max b
 test('cross-program history: import a new plan, switch back, and keep PRs intact', async ({ page }) => {
   const errors = await open(page)
 
-  // Log the first lift on the 12-week program.
-  const lowerA = page.getByRole('region', { name: 'Upper Body A' })
-  await lowerA.getByRole('button', { name: /Incline dumbbell press \(30°\)/ }).click()
-  await lowerA.getByLabel('Incline dumbbell press (30°) set 1 weight').fill('250')
-  await lowerA.getByLabel('Incline dumbbell press (30°) set 1 reps').fill('5')
-  await lowerA.getByRole('checkbox', { name: 'Incline dumbbell press (30°) set 1 done' }).click()
+  // Log the first lift on the weekly program.
+  const lowerA = page.getByRole('region', { name: 'Deadlift day' })
+  await lowerA.getByRole('button', { name: /Deadlift \(trap bar\)/ }).click()
+  await lowerA.getByLabel('Deadlift (trap bar) set 1 weight').fill('250')
+  await lowerA.getByLabel('Deadlift (trap bar) set 1 reps').fill('5')
+  await lowerA.getByRole('checkbox', { name: 'Deadlift (trap bar) set 1 done' }).click()
 
   // Import a bad plan file -> shows clear errors; import a valid plan -> activates while keeping set_logs.
   await page.getByRole('button', { name: 'Settings' }).click()
@@ -194,23 +205,23 @@ test('cross-program history: import a new plan, switch back, and keep PRs intact
   await expect(page.getByText('Tempo run 5 mi')).toBeVisible()
   expect((await saved(page)).set_logs).toHaveLength(1)
 
-  // Switch back to the 12-week program: the logged set and its PR are still there.
+  // Switch back to the weekly program: the logged set and its PR are still there.
   await page.getByRole('button', { name: 'Settings' }).click()
-  await sheet.getByRole('radio', { name: /12-Week Recomp/ }).click()
+  await sheet.getByRole('radio', { name: /Weekly Strength/ }).click()
   await sheet.getByRole('button', { name: 'Close' }).click()
-  await expect(page.getByText('Week 1 of 12')).toBeVisible()
-  await expect(page.getByRole('region', { name: 'Upper Body A' }).getByText('PR e1RM 291.7 lb')).toBeVisible()
+  await expect(page.getByText('Week 1 of 52')).toBeVisible()
+  await expect(page.getByRole('region', { name: 'Deadlift day' }).getByText('PR e1RM 291.7 lb')).toBeVisible()
   expect(errors).toEqual([])
 })
 
 test('export coaching snapshot and full v2 backup / restore cleanly across Settings and Progress', async ({ page }) => {
   const errors = await open(page)
-  await page.getByRole('checkbox', { name: 'Scoliosis & spine warm-up done' }).click()
-  const lowerA = page.getByRole('region', { name: 'Upper Body A' })
-  await lowerA.getByRole('button', { name: /Incline dumbbell press \(30°\)/ }).click()
-  await lowerA.getByLabel('Incline dumbbell press (30°) set 1 weight').fill('240')
-  await lowerA.getByLabel('Incline dumbbell press (30°) set 1 reps').fill('5')
-  await lowerA.getByRole('checkbox', { name: 'Incline dumbbell press (30°) set 1 done' }).click()
+  await page.getByRole('checkbox', { name: 'Core & spine warm-up done' }).click()
+  const lowerA = page.getByRole('region', { name: 'Deadlift day' })
+  await lowerA.getByRole('button', { name: /Deadlift \(trap bar\)/ }).click()
+  await lowerA.getByLabel('Deadlift (trap bar) set 1 weight').fill('240')
+  await lowerA.getByLabel('Deadlift (trap bar) set 1 reps').fill('5')
+  await lowerA.getByRole('checkbox', { name: 'Deadlift (trap bar) set 1 done' }).click()
 
   // Log check-in + Cooper benchmark so all 4 layers are populated.
   const ci = page.getByRole('region', { name: 'Daily check-in' })
@@ -235,11 +246,11 @@ test('export coaching snapshot and full v2 backup / restore cleanly across Setti
   const snapJson = JSON.parse(readFileSync((await snapDownload.path())!, 'utf8'))
   expect(snapJson.format).toBe('durata-coaching-snapshot')
   expect(snapJson.version).toBe(1)
-  expect(snapJson.active_program.id).toBe('recomp-strength-vo2-12wk-2027')
+  expect(snapJson.active_program.id).toBe('weekly-strength-conditioning-2027')
   expect(snapJson.rolling_4_weeks).toHaveLength(4)
   expect(snapJson.rolling_4_weeks[3]).toMatchObject({ avg_weight_lb: 219.4, avg_resting_hr_bpm: 53, avg_back_pain: 1, checkin_days: 1 })
   expect(snapJson.latest_benchmarks.cooper_12min).toMatchObject({ miles: 1.55, est_vo2max: 44.5 })
-  expect(snapJson.lift_progression[0]).toMatchObject({ exercise_key: 'incline_db_press', best_e1rm_lb: 280 })
+  expect(snapJson.lift_progression[0]).toMatchObject({ exercise_key: 'trap_bar_deadlift', best_e1rm_lb: 280 })
   expect(Array.isArray(snapJson.auto_regulation_flags)).toBe(true)
 
   // 2) Export Coaching Snapshot + Full Backup (JSON) from Settings.
@@ -267,15 +278,15 @@ test('export coaching snapshot and full v2 backup / restore cleanly across Setti
   // 3) Wipe localStorage, reload, and verify 100% restore via Settings.
   await page.evaluate(() => localStorage.removeItem('durata-v2'))
   await page.reload()
-  await expect(page.getByRole('checkbox', { name: 'Scoliosis & spine warm-up done' })).toHaveAttribute('aria-checked', 'false')
+  await expect(page.getByRole('checkbox', { name: 'Core & spine warm-up done' })).toHaveAttribute('aria-checked', 'false')
 
   await page.getByRole('button', { name: 'Settings' }).click()
   await page.getByLabel('Restore a backup').setInputFiles(file)
   await expect(page.getByRole('dialog', { name: 'Settings' }).getByRole('status')).toHaveText('Backup restored.')
   await page.getByRole('dialog', { name: 'Settings' }).getByRole('button', { name: 'Close' }).click()
 
-  await expect(page.getByRole('checkbox', { name: 'Scoliosis & spine warm-up done' })).toHaveAttribute('aria-checked', 'true')
-  await expect(page.getByRole('region', { name: 'Upper Body A' }).getByText('PR e1RM 280 lb')).toBeVisible()
+  await expect(page.getByRole('checkbox', { name: 'Core & spine warm-up done' })).toHaveAttribute('aria-checked', 'true')
+  await expect(page.getByRole('region', { name: 'Deadlift day' }).getByText('PR e1RM 280 lb')).toBeVisible()
   await expect(page.getByRole('region', { name: 'Daily check-in' }).getByText(/219\.4 lb/)).toBeVisible()
   await tab(page, 'Weight').click()
   await expect(page.getByRole('region', { name: 'Benchmark logs' }).getByText(/1\.55 miles · VO2max 44\.5/)).toBeVisible()
@@ -320,7 +331,7 @@ test('time trials: enter the time on Today, see the VO2max estimate, and find it
 
 test('before the plan starts, Today says when it does', async ({ page }) => {
   await open(page, '2026-12-12T08:00:00')
-  await expect(page.getByText('12-Week Recomp, Strength & VO2max starts Mon, Dec 21')).toBeVisible()
+  await expect(page.getByText('Weekly Strength & Conditioning starts Mon, Dec 21')).toBeVisible()
   await expect(page.getByText('In 9 days. Week 1 is on the Calendar tab.')).toBeVisible()
 })
 
@@ -333,22 +344,22 @@ test('progression & auto-regulation: Ready to Progress badge, Progress Snapshot,
   await ci.getByLabel('Check-in weight').fill('219.2')
   await ci.getByLabel('Back pain score').fill('3')
 
-  // Seed baseline pain=0 on Dec 22, elevated back_pain=3 on Dec 23, and 4 × 8 on the Dec 21 incline press (top of 6–8).
+  // Seed baseline pain=0 on Dec 22, elevated back_pain=3 on Dec 23, and 5 × 5 on the Dec 21 deadlift (all reps hit).
   await page.evaluate(() => {
     const raw = JSON.parse(localStorage.getItem('durata-v2')!)
     raw.state.daily_checkins['2026-12-22'] = { date: '2026-12-22', weight_lb: 220, back_pain: 0, updated_at: '2026-12-22T07:00:00Z' }
     raw.state.daily_checkins['2026-12-23'] = { date: '2026-12-23', weight_lb: 219.5, back_pain: 3, updated_at: '2026-12-23T07:00:00Z' }
     raw.state.weights['2026-12-22'] = 220
     raw.state.weights['2026-12-23'] = 219.5
-    raw.state.set_logs = [1, 2, 3, 4].map((n) => ({
-      id: `2026-12-21|incline_db_press|${n}`,
+    raw.state.set_logs = [1, 2, 3, 4, 5].map((n) => ({
+      id: `2026-12-21|trap_bar_deadlift|${n}`,
       workout_log_id: '2026-12-21',
       date: '2026-12-21',
-      exercise_key: 'incline_db_press',
-      exercise_name: 'Incline dumbbell press (30°)',
+      exercise_key: 'trap_bar_deadlift',
+      exercise_name: 'Deadlift (trap bar)',
       set_number: n,
       weight_lb: 225,
-      reps: 8,
+      reps: 5,
       completed: true,
       logged_at: '2026-12-21T08:00:00Z',
     }))
@@ -362,15 +373,15 @@ test('progression & auto-regulation: Ready to Progress badge, Progress Snapshot,
   await alerts.getByRole('button', { name: 'Apply Modified Volume (-1/3 sets)' }).click()
   await expect(alerts.getByText('Modified volume active (-1/3 sets)')).toBeVisible()
 
-  // Upper Body B now reflects Modified volume (-1/3 sets) and cuts the chest press from 4 to 3 sets.
-  const upB = page.getByRole('region', { name: 'Upper Body B' })
-  await expect(upB.getByText(/Modified volume \(-1\/3 sets\)/)).toBeVisible()
-  await upB.getByRole('button', { name: /Machine chest press or flat DB press/ }).click()
-  await expect(upB.getByText(/3 work sets \(from 4\)/)).toBeVisible()
+  // Leg press day now reflects Modified volume (-1/3 sets) and cuts the ATG split squat from 4 to 3 sets.
+  const legs = page.getByRole('region', { name: 'Leg press day' })
+  await expect(legs.getByText(/Modified volume \(-1\/3 sets\)/)).toBeVisible()
+  await legs.getByRole('button', { name: /ATG split squat/ }).click()
+  await expect(legs.getByText(/3 work sets \(from 4\)/)).toBeVisible()
 
   // Navigate to Mon, Dec 21: the first lift shows the "Ready to Progress (+load)" signal.
   await page.getByRole('navigation', { name: 'This week' }).getByRole('button', { name: /Mon, Dec 21/ }).click()
-  await expect(page.getByRole('region', { name: 'Upper Body A' }).getByText('Ready to Progress (+load)')).toBeVisible()
+  await expect(page.getByRole('region', { name: 'Deadlift day' }).getByText('Ready to Progress (+load)')).toBeVisible()
 
   // Weight tab shows Progress snapshot with 7-day avg weight and 20-min bike power W/kg after logging watts.
   await tab(page, 'Weight').click()
