@@ -1,0 +1,3113 @@
+{
+ "format": "durata-plan",
+ "version": 1,
+ "id": "recomp-strength-vo2-12wk-2027",
+ "name": "12-Week Recomp, Strength & VO2max",
+ "description": "12 weeks, Mon, Dec 21, 2026 to Sun, Mar 14, 2027. Upper/lower strength 4 days, one VO2max session, Saturday Zone 2, optional PM Zone 2. Deloads weeks 5 and 10. 200 g protein, two meals.",
+ "start": "2026-12-21",
+ "end": "2027-03-14",
+ "phases": [
+  {
+   "name": "Mesocycle 1 · Foundation",
+   "start": "2026-12-21",
+   "end": "2027-01-17",
+   "summary": "Establish clean spine-friendly technique; start at RPE 7.5 and build to RPE 8.5 by week 4. 4 × 3 min VO2max intervals; 45 min Saturday Zone 2."
+  },
+  {
+   "name": "Deload 1",
+   "start": "2027-01-18",
+   "end": "2027-01-24",
+   "summary": "Cut working sets by 40–50% and cap effort at RPE 6–7; keep weights moderate. Wednesday intervals become 30 min easy Zone 2."
+  },
+  {
+   "name": "Mesocycle 2 · Intensification",
+   "start": "2027-01-25",
+   "end": "2027-02-21",
+   "summary": "Push progressive overload on primary lifts; add 1 set to lagging muscle groups if recovering well. Full 4 × 4 min intervals; 50–55 min Saturday Zone 2."
+  },
+  {
+   "name": "Deload 2",
+   "start": "2027-02-22",
+   "end": "2027-02-28",
+   "summary": "Cut working sets by 50% (RPE 6–7); prioritize sleep, spine mobility and hydration. 30 min easy Zone 2 only, no intervals."
+  },
+  {
+   "name": "Mesocycle 3 · Peak & consolidate",
+   "start": "2027-03-01",
+   "end": "2027-03-14",
+   "summary": "Set 12-week rep/load PRs on primary movements with strict form. Test peak 4 × 4 or 5 × 4 min VO2max output; 60 min Zone 2 base."
+  }
+ ],
+ "weeks": [
+  {
+   "number": 1,
+   "start": "2026-12-21"
+  },
+  {
+   "number": 2,
+   "start": "2026-12-28"
+  },
+  {
+   "number": 3,
+   "start": "2027-01-04"
+  },
+  {
+   "number": 4,
+   "start": "2027-01-11"
+  },
+  {
+   "number": 5,
+   "start": "2027-01-18",
+   "down": true
+  },
+  {
+   "number": 6,
+   "start": "2027-01-25"
+  },
+  {
+   "number": 7,
+   "start": "2027-02-01"
+  },
+  {
+   "number": 8,
+   "start": "2027-02-08"
+  },
+  {
+   "number": 9,
+   "start": "2027-02-15"
+  },
+  {
+   "number": 10,
+   "start": "2027-02-22",
+   "down": true
+  },
+  {
+   "number": 11,
+   "start": "2027-03-01"
+  },
+  {
+   "number": 12,
+   "start": "2027-03-08"
+  }
+ ],
+ "targets": {
+  "day": {
+   "label": "Every day",
+   "protein": 200,
+   "notes": [
+    "A modest deficit, typically 200–400 kcal below maintenance. The plan doesn’t set a calorie number.",
+    "Protein 200 g a day across two anchor meals (95–105 g each)."
+   ]
+  }
+ },
+ "workouts": {
+  "UA": {
+   "name": "Upper Body A",
+   "short": "Up A",
+   "focus": "Monday · strength focus",
+   "notes": [
+    "Double progression: once every set hits the top of the rep range at the target RPE, add 2.5–5 lb (upper) or 5–10 lb (lower) the next week.",
+    "Deload weeks 5 and 10: cut working sets by 40–50% and keep effort at RPE 6–7."
+   ],
+   "versions": [
+    {
+     "label": "Weeks 1–12",
+     "start": "2026-12-21",
+     "end": "2027-03-14",
+     "exercises": [
+      {
+       "name": "Incline dumbbell press (30°)",
+       "prescription": "4 × 6–8",
+       "sets": 4,
+       "exercise_key": "incline_db_press",
+       "deload_sets": 2,
+       "note": "RPE 8 · rest 2.5 min. Plant feet firmly; keep ribcage stacked, no excessive lumbar arch."
+      },
+      {
+       "name": "Chest-supported T-bar or machine row",
+       "prescription": "4 × 6–8",
+       "sets": 4,
+       "exercise_key": "chest_supported_row",
+       "deload_sets": 2,
+       "note": "RPE 8–8.5 · rest 2.5 min. Eliminates lower-back fatigue; pause 1 s at full scapular retraction."
+      },
+      {
+       "name": "Weighted pull-ups or neutral-grip lat pulldown",
+       "prescription": "3 × 8–10",
+       "sets": 3,
+       "exercise_key": "pull_up_or_lat_pulldown",
+       "deload_sets": 2,
+       "note": "RPE 8 · rest 2 min. Full stretch at top for gentle spinal decompression; control the descent."
+      },
+      {
+       "name": "Seated dumbbell shoulder press (high incline)",
+       "prescription": "3 × 8–10",
+       "sets": 3,
+       "exercise_key": "seated_db_shoulder_press",
+       "deload_sets": 2,
+       "note": "RPE 8 · rest 2 min. Bench at 75–80°; keep back flush against the pad throughout."
+      },
+      {
+       "name": "Cable face pulls",
+       "prescription": "3 × 12–15",
+       "sets": 3,
+       "exercise_key": "cable_face_pull",
+       "deload_sets": 2,
+       "note": "RPE 8.5 · rest 90 s. Pull to forehead level with external rotation; posture reinforcement."
+      },
+      {
+       "name": "SS-1 · EZ-bar curl",
+       "prescription": "3 × 10–12",
+       "sets": 3,
+       "exercise_key": "ez_bar_curl",
+       "deload_sets": 2,
+       "note": "RPE 9 · rest 90 s. Brace core; avoid swinging the torso.",
+       "superset_group": "SS-1"
+      },
+      {
+       "name": "SS-1 · Rope triceps pushdown",
+       "prescription": "3 × 10–12",
+       "sets": 3,
+       "exercise_key": "rope_triceps_pushdown",
+       "deload_sets": 2,
+       "note": "RPE 9 · rest 90 s. Superset with the curl.",
+       "superset_group": "SS-1"
+      }
+     ]
+    }
+   ]
+  },
+  "LA": {
+   "name": "Lower Body A",
+   "short": "Low A",
+   "focus": "Tuesday · quad & glute focus",
+   "notes": [
+    "Double progression: once every set hits the top of the rep range at the target RPE, add 2.5–5 lb (upper) or 5–10 lb (lower) the next week.",
+    "Deload weeks 5 and 10: cut working sets by 40–50% and keep effort at RPE 6–7."
+   ],
+   "versions": [
+    {
+     "label": "Weeks 1–12",
+     "start": "2026-12-21",
+     "end": "2027-03-14",
+     "exercises": [
+      {
+       "name": "Belt squat or hack squat",
+       "prescription": "4 × 6–8",
+       "sets": 4,
+       "exercise_key": "belt_or_hack_squat",
+       "deload_sets": 2,
+       "note": "RPE 8 · rest 3 min. Heavy quad loading without axial spinal compression. Full controlled depth."
+      },
+      {
+       "name": "Bulgarian split squat (DB or Smith)",
+       "prescription": "3 × 8–10 / leg",
+       "sets": 3,
+       "exercise_key": "bulgarian_split_squat",
+       "deload_sets": 2,
+       "note": "RPE 8 · rest 2 min. Corrects side-to-side imbalances; slight forward torso lean for glutes."
+      },
+      {
+       "name": "Seated leg curl",
+       "prescription": "3 × 10–12",
+       "sets": 3,
+       "exercise_key": "seated_leg_curl",
+       "deload_sets": 2,
+       "note": "RPE 8.5 · rest 90 s. Lock the thigh pad down firmly; 2-second eccentric on every rep."
+      },
+      {
+       "name": "Leg extension",
+       "prescription": "3 × 12–15",
+       "sets": 3,
+       "exercise_key": "leg_extension",
+       "deload_sets": 2,
+       "note": "RPE 9 · rest 90 s. Pause 1 s at full lockout; control the lowering."
+      },
+      {
+       "name": "Standing or seated calf raise",
+       "prescription": "4 × 10–15",
+       "sets": 4,
+       "exercise_key": "calf_raise",
+       "deload_sets": 2,
+       "note": "RPE 9 · rest 75 s. 2-second pause in the bottom stretch to eliminate Achilles bounce."
+      },
+      {
+       "name": "Cable Pallof press",
+       "prescription": "3 × 10 / side",
+       "sets": 3,
+       "exercise_key": "cable_pallof_press",
+       "deload_sets": 2,
+       "note": "RPE 8 · rest 60 s. Anti-rotation core stability; hold 2 s at full arm extension."
+      }
+     ]
+    }
+   ]
+  },
+  "UB": {
+   "name": "Upper Body B",
+   "short": "Up B",
+   "focus": "Thursday · hypertrophy focus",
+   "notes": [
+    "Double progression: once every set hits the top of the rep range at the target RPE, add 2.5–5 lb (upper) or 5–10 lb (lower) the next week.",
+    "Deload weeks 5 and 10: cut working sets by 40–50% and keep effort at RPE 6–7."
+   ],
+   "versions": [
+    {
+     "label": "Weeks 1–12",
+     "start": "2026-12-21",
+     "end": "2027-03-14",
+     "exercises": [
+      {
+       "name": "Machine chest press or flat DB press",
+       "prescription": "4 × 8–10",
+       "sets": 4,
+       "exercise_key": "machine_chest_press",
+       "deload_sets": 2,
+       "note": "RPE 8.5 · rest 2 min. Smooth tempo; keep shoulder blades retracted against the pad."
+      },
+      {
+       "name": "Single-arm cable row (seated or half-kneeling)",
+       "prescription": "4 × 10–12 / side",
+       "sets": 4,
+       "exercise_key": "single_arm_cable_row",
+       "deload_sets": 2,
+       "note": "RPE 8.5 · rest 90 s. Addresses left/right thoracic asymmetry; resist torso twisting."
+      },
+      {
+       "name": "Cable flye or pec deck",
+       "prescription": "3 × 12–15",
+       "sets": 3,
+       "exercise_key": "cable_fly",
+       "deload_sets": 2,
+       "note": "RPE 9 · rest 90 s. Deep controlled stretch across the chest; zero shoulder rolling."
+      },
+      {
+       "name": "Single-arm lat pulldown (cable)",
+       "prescription": "3 × 10–12 / side",
+       "sets": 3,
+       "exercise_key": "single_arm_lat_pulldown",
+       "deload_sets": 2,
+       "note": "RPE 8.5 · rest 90 s. Drive the elbow toward the hip; keep the torso upright and braced."
+      },
+      {
+       "name": "Cable lateral raise",
+       "prescription": "4 × 12–15",
+       "sets": 4,
+       "exercise_key": "cable_lateral_raise",
+       "deload_sets": 2,
+       "note": "RPE 9 · rest 75 s. Set the pulley at wrist height; lead with the elbows, avoid shrugging."
+      },
+      {
+       "name": "SS-1 · Incline DB curl",
+       "prescription": "3 × 10–12",
+       "sets": 3,
+       "exercise_key": "incline_db_curl",
+       "deload_sets": 2,
+       "note": "RPE 9 · rest 90 s. Keep upper arms locked in position.",
+       "superset_group": "SS-1"
+      },
+      {
+       "name": "SS-1 · Overhead cable triceps extension",
+       "prescription": "3 × 10–12",
+       "sets": 3,
+       "exercise_key": "overhead_cable_triceps_ext",
+       "deload_sets": 2,
+       "note": "RPE 9 · rest 90 s. Superset with the curl; keep upper arms locked in position.",
+       "superset_group": "SS-1"
+      }
+     ]
+    }
+   ]
+  },
+  "LB": {
+   "name": "Lower Body B",
+   "short": "Low B",
+   "focus": "Friday · posterior chain & hinge focus",
+   "notes": [
+    "Double progression: once every set hits the top of the rep range at the target RPE, add 2.5–5 lb (upper) or 5–10 lb (lower) the next week.",
+    "Deload weeks 5 and 10: cut working sets by 40–50% and keep effort at RPE 6–7."
+   ],
+   "versions": [
+    {
+     "label": "Weeks 1–12",
+     "start": "2026-12-21",
+     "end": "2027-03-14",
+     "exercises": [
+      {
+       "name": "Trap bar deadlift (high handles)",
+       "prescription": "4 × 5–6",
+       "sets": 4,
+       "exercise_key": "trap_bar_deadlift",
+       "deload_sets": 2,
+       "note": "RPE 7.5–8 · rest 3 min. Neutral grip keeps the load centered over the hips, reducing spinal shear."
+      },
+      {
+       "name": "45° back extension (glute/hamstring bias)",
+       "prescription": "3 × 10–12",
+       "sets": 3,
+       "exercise_key": "back_extension_45",
+       "deload_sets": 2,
+       "note": "RPE 8 · rest 2 min. Stop at neutral spine (do not hyperextend); squeeze glutes at the top."
+      },
+      {
+       "name": "Leg press (high & wide foot placement)",
+       "prescription": "3 × 10–12",
+       "sets": 3,
+       "exercise_key": "leg_press",
+       "deload_sets": 2,
+       "note": "RPE 8.5 · rest 2 min. Keep lower back and tailbone pressed firmly into the seat pad."
+      },
+      {
+       "name": "Lying leg curl",
+       "prescription": "3 × 10–12",
+       "sets": 3,
+       "exercise_key": "lying_leg_curl",
+       "deload_sets": 2,
+       "note": "RPE 8.5 · rest 90 s. Press hips into the bench; prevent the lower back from arching during the curl."
+      },
+      {
+       "name": "Hip abduction machine or cable kickback",
+       "prescription": "3 × 12–15",
+       "sets": 3,
+       "exercise_key": "hip_abduction",
+       "deload_sets": 2,
+       "note": "RPE 8.5 · rest 75 s. Builds glute medius strength for pelvic stability."
+      },
+      {
+       "name": "Hanging knee raise or captain’s chair",
+       "prescription": "3 × 10–15",
+       "sets": 3,
+       "exercise_key": "hanging_knee_raise",
+       "deload_sets": 2,
+       "note": "RPE 8.5 · rest 75 s. Decompresses the spine while training the anterior core; curl the pelvis smoothly."
+      }
+     ]
+    }
+   ]
+  }
+ },
+ "routines": [
+  {
+   "name": "Scoliosis & spine warm-up",
+   "minutes": 12,
+   "when": "Before every AM strength or conditioning session",
+   "start": "2026-12-21",
+   "end": "2027-03-14",
+   "steps": [
+    "90/90 positional breathing, 6–8 slow breaths: feet on wall or bench, knees at 90°. Inhale through the nose expanding the back ribs; full slow exhale to set the ribs down.",
+    "Cat-cow (segmental), 8–10 reps: slow, pain-free thoracic and lumbar flexion and extension; don’t force end-range lumbar extension.",
+    "Dead bug (slow tempo), 2 × 6 / side: press the lower back gently into the floor; extend opposite arm and leg with a 3-second exhale, zero pelvic tilt.",
+    "Side plank (knees or feet), 2 × 25–30 s / side: stack shoulders and hips cleanly; even breathing.",
+    "Bird-dog (pause at top), 2 × 6 / side: reach the heel back rather than up; hold 2 s at full extension with level hips and neutral neck.",
+    "Band pull-aparts and glute bridge, 2 × 12 each: prime upper-back posture and glute engagement before the first compound lift."
+   ]
+  }
+ ],
+ "effort": [
+  {
+   "term": "RPE",
+   "meaning": "Rate of perceived exertion, 1–10. RPE 8 = hard, with a couple of reps left; RPE 9 = one rep left."
+  },
+  {
+   "term": "VO2max intervals",
+   "meaning": "85–95% HRmax, RPE 8.5–9: breathing heavy, unable to speak in sentences."
+  },
+  {
+   "term": "Zone 2",
+   "meaning": "65–75% HRmax (Saturday) or 60–70% (PM): nasal breathing or full-sentence conversation."
+  },
+  {
+   "term": "PM",
+   "meaning": "Optional. The day counts as done without it."
+  }
+ ],
+ "notes": [
+  {
+   "title": "Core execution rule",
+   "bullets": [
+    "Every AM training session begins with the 10–12 minute scoliosis & spine warm-up.",
+    "Never rush the setup or load a movement if you feel asymmetrical pinching or sharp spinal discomfort; substitute a supported machine or cable variation."
+   ]
+  },
+  {
+   "title": "Conditioning",
+   "bullets": [
+    "Polarized: one high-intensity VO2max session a week (Wednesday) plus low-intensity Zone 2 (Saturday AM and optional Mon/Thu PM).",
+    "Use low-impact modes (stationary bike, rowing erg, incline treadmill walk or elliptical) to protect the spine and joints.",
+    "VO2max: weeks 1–4 4 × 3 min, weeks 6–9 4 × 4 min, weeks 11–12 5 × 4 min or higher average wattage or pace.",
+    "Saturday Zone 2: 45 min in week 1, adding 5 min every 2–3 weeks up to 60 min while keeping heart rate steady."
+   ]
+  },
+  {
+   "title": "Recomposition check-in",
+   "bullets": [
+    "Weigh yourself 3–4 mornings a week and track the weekly average alongside waist measurements and gym performance.",
+    "If the average weight is unchanged for 2–3 weeks and the waist isn’t shrinking, trim 150–200 kcal a day from fats or carbs while keeping protein at 200 g."
+   ]
+  },
+  {
+   "title": "Hydration & electrolytes",
+   "bullets": [
+    "3.5–4.5 liters of water a day, with added sodium/electrolytes around AM training and VO2max sessions."
+   ]
+  }
+ ],
+ "days": [
+  {
+   "date": "2026-12-21",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Upper Body A",
+     "workout": "UA"
+    },
+    {
+     "type": "other",
+     "title": "PM: Zone 2 (incline walk or bike)",
+     "detail": "30–40 min easy flush",
+     "optional": true,
+     "note": "60–70% HRmax, conversational, zero leg burn. Add these on high-energy weeks to widen the deficit."
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-22",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lower Body A",
+     "workout": "LA"
+    },
+    {
+     "type": "mobility",
+     "title": "PM: light mobility",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-23",
+   "items": [
+    {
+     "type": "other",
+     "title": "VO2 intervals",
+     "detail": "4 × 3 min",
+     "minutes": 45,
+     "note": "10 min warm-up, then 3 min easy active recovery between reps, 10 min cool-down. 85–95% HRmax, RPE 8.5–9 (breathing heavy, unable to speak in sentences). Bike, rower, incline treadmill or elliptical."
+    },
+    {
+     "type": "mobility",
+     "title": "Core & mobility"
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-24",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Upper Body B",
+     "workout": "UB"
+    },
+    {
+     "type": "other",
+     "title": "PM: Zone 2 (rower, bike or walk)",
+     "detail": "30–40 min easy flush",
+     "optional": true,
+     "note": "60–70% HRmax, conversational, zero leg burn. Add these on high-energy weeks to widen the deficit."
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-25",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lower Body B",
+     "workout": "LB"
+    },
+    {
+     "type": "mobility",
+     "title": "PM: light mobility",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-26",
+   "items": [
+    {
+     "type": "other",
+     "title": "Z2 aerobic base",
+     "minutes": 45,
+     "note": "Continuous steady state on bike, incline treadmill or rower. 65–75% HRmax: nasal breathing or full-sentence conversational pace."
+    },
+    {
+     "type": "strength",
+     "title": "Weak-point arms & delts",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-27",
+   "items": [
+    {
+     "type": "other",
+     "title": "Steps",
+     "detail": "8,000–10,000, easy"
+    }
+   ],
+   "target": "day",
+   "routines": [],
+   "label": "Full rest & recovery",
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-28",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Upper Body A",
+     "workout": "UA"
+    },
+    {
+     "type": "other",
+     "title": "PM: Zone 2 (incline walk or bike)",
+     "detail": "30–40 min easy flush",
+     "optional": true,
+     "note": "60–70% HRmax, conversational, zero leg burn. Add these on high-energy weeks to widen the deficit."
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-29",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lower Body A",
+     "workout": "LA"
+    },
+    {
+     "type": "mobility",
+     "title": "PM: light mobility",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-30",
+   "items": [
+    {
+     "type": "other",
+     "title": "VO2 intervals",
+     "detail": "4 × 3 min",
+     "minutes": 45,
+     "note": "10 min warm-up, then 3 min easy active recovery between reps, 10 min cool-down. 85–95% HRmax, RPE 8.5–9 (breathing heavy, unable to speak in sentences). Bike, rower, incline treadmill or elliptical."
+    },
+    {
+     "type": "mobility",
+     "title": "Core & mobility"
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2026-12-31",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Upper Body B",
+     "workout": "UB"
+    },
+    {
+     "type": "other",
+     "title": "PM: Zone 2 (rower, bike or walk)",
+     "detail": "30–40 min easy flush",
+     "optional": true,
+     "note": "60–70% HRmax, conversational, zero leg burn. Add these on high-energy weeks to widen the deficit."
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-01",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lower Body B",
+     "workout": "LB"
+    },
+    {
+     "type": "mobility",
+     "title": "PM: light mobility",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-02",
+   "items": [
+    {
+     "type": "other",
+     "title": "Z2 aerobic base",
+     "minutes": 45,
+     "note": "Continuous steady state on bike, incline treadmill or rower. 65–75% HRmax: nasal breathing or full-sentence conversational pace."
+    },
+    {
+     "type": "strength",
+     "title": "Weak-point arms & delts",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-03",
+   "items": [
+    {
+     "type": "other",
+     "title": "Steps",
+     "detail": "8,000–10,000, easy"
+    }
+   ],
+   "target": "day",
+   "routines": [],
+   "label": "Full rest & recovery",
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-04",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Upper Body A",
+     "workout": "UA"
+    },
+    {
+     "type": "other",
+     "title": "PM: Zone 2 (incline walk or bike)",
+     "detail": "30–40 min easy flush",
+     "optional": true,
+     "note": "60–70% HRmax, conversational, zero leg burn. Add these on high-energy weeks to widen the deficit."
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-05",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lower Body A",
+     "workout": "LA"
+    },
+    {
+     "type": "mobility",
+     "title": "PM: light mobility",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-06",
+   "items": [
+    {
+     "type": "other",
+     "title": "VO2 intervals",
+     "detail": "4 × 3 min",
+     "minutes": 45,
+     "note": "10 min warm-up, then 3 min easy active recovery between reps, 10 min cool-down. 85–95% HRmax, RPE 8.5–9 (breathing heavy, unable to speak in sentences). Bike, rower, incline treadmill or elliptical."
+    },
+    {
+     "type": "mobility",
+     "title": "Core & mobility"
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-07",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Upper Body B",
+     "workout": "UB"
+    },
+    {
+     "type": "other",
+     "title": "PM: Zone 2 (rower, bike or walk)",
+     "detail": "30–40 min easy flush",
+     "optional": true,
+     "note": "60–70% HRmax, conversational, zero leg burn. Add these on high-energy weeks to widen the deficit."
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-08",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lower Body B",
+     "workout": "LB"
+    },
+    {
+     "type": "mobility",
+     "title": "PM: light mobility",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-09",
+   "items": [
+    {
+     "type": "other",
+     "title": "Z2 aerobic base",
+     "minutes": 45,
+     "note": "Continuous steady state on bike, incline treadmill or rower. 65–75% HRmax: nasal breathing or full-sentence conversational pace."
+    },
+    {
+     "type": "strength",
+     "title": "Weak-point arms & delts",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-10",
+   "items": [
+    {
+     "type": "other",
+     "title": "Steps",
+     "detail": "8,000–10,000, easy"
+    }
+   ],
+   "target": "day",
+   "routines": [],
+   "label": "Full rest & recovery",
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-11",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Upper Body A",
+     "workout": "UA"
+    },
+    {
+     "type": "other",
+     "title": "PM: Zone 2 (incline walk or bike)",
+     "detail": "30–40 min easy flush",
+     "optional": true,
+     "note": "60–70% HRmax, conversational, zero leg burn. Add these on high-energy weeks to widen the deficit."
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-12",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lower Body A",
+     "workout": "LA"
+    },
+    {
+     "type": "mobility",
+     "title": "PM: light mobility",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-13",
+   "items": [
+    {
+     "type": "other",
+     "title": "VO2 intervals",
+     "detail": "4 × 3 min",
+     "minutes": 45,
+     "note": "10 min warm-up, then 3 min easy active recovery between reps, 10 min cool-down. 85–95% HRmax, RPE 8.5–9 (breathing heavy, unable to speak in sentences). Bike, rower, incline treadmill or elliptical."
+    },
+    {
+     "type": "mobility",
+     "title": "Core & mobility"
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-14",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Upper Body B",
+     "workout": "UB"
+    },
+    {
+     "type": "other",
+     "title": "PM: Zone 2 (rower, bike or walk)",
+     "detail": "30–40 min easy flush",
+     "optional": true,
+     "note": "60–70% HRmax, conversational, zero leg burn. Add these on high-energy weeks to widen the deficit."
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-15",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lower Body B",
+     "workout": "LB"
+    },
+    {
+     "type": "mobility",
+     "title": "PM: light mobility",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-16",
+   "items": [
+    {
+     "type": "other",
+     "title": "Z2 aerobic base",
+     "minutes": 45,
+     "note": "Continuous steady state on bike, incline treadmill or rower. 65–75% HRmax: nasal breathing or full-sentence conversational pace."
+    },
+    {
+     "type": "strength",
+     "title": "Weak-point arms & delts",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-17",
+   "items": [
+    {
+     "type": "other",
+     "title": "Steps",
+     "detail": "8,000–10,000, easy"
+    }
+   ],
+   "target": "day",
+   "routines": [],
+   "label": "Full rest & recovery",
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-18",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Upper Body A",
+     "workout": "UA",
+     "detail": "deload: cut sets by 40–50%, RPE 6–7"
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-19",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lower Body A",
+     "workout": "LA",
+     "detail": "deload: cut sets by 40–50%, RPE 6–7"
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-20",
+   "items": [
+    {
+     "type": "other",
+     "title": "Z2 easy (replaces intervals)",
+     "minutes": 30,
+     "note": "Deload: 30 min easy Zone 2, 60–70% HRmax."
+    },
+    {
+     "type": "mobility",
+     "title": "Core & mobility"
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-21",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Upper Body B",
+     "workout": "UB",
+     "detail": "deload: cut sets by 40–50%, RPE 6–7"
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-22",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lower Body B",
+     "workout": "LB",
+     "detail": "deload: cut sets by 40–50%, RPE 6–7"
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-23",
+   "items": [
+    {
+     "type": "other",
+     "title": "Z2 aerobic base",
+     "minutes": 45,
+     "note": "Continuous steady state on bike, incline treadmill or rower. 65–75% HRmax: nasal breathing or full-sentence conversational pace."
+    },
+    {
+     "type": "strength",
+     "title": "Weak-point arms & delts",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-24",
+   "items": [
+    {
+     "type": "other",
+     "title": "Steps",
+     "detail": "8,000–10,000, easy"
+    }
+   ],
+   "target": "day",
+   "routines": [],
+   "label": "Full rest & recovery",
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-25",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Upper Body A",
+     "workout": "UA"
+    },
+    {
+     "type": "other",
+     "title": "PM: Zone 2 (incline walk or bike)",
+     "detail": "30–40 min easy flush",
+     "optional": true,
+     "note": "60–70% HRmax, conversational, zero leg burn. Add these on high-energy weeks to widen the deficit."
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-26",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lower Body A",
+     "workout": "LA"
+    },
+    {
+     "type": "mobility",
+     "title": "PM: light mobility",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-27",
+   "items": [
+    {
+     "type": "other",
+     "title": "VO2 intervals",
+     "detail": "4 × 4 min",
+     "minutes": 50,
+     "note": "10 min warm-up, then 3 min easy active recovery between reps, 10 min cool-down. 85–95% HRmax, RPE 8.5–9 (breathing heavy, unable to speak in sentences). Bike, rower, incline treadmill or elliptical."
+    },
+    {
+     "type": "mobility",
+     "title": "Core & mobility"
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-28",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Upper Body B",
+     "workout": "UB"
+    },
+    {
+     "type": "other",
+     "title": "PM: Zone 2 (rower, bike or walk)",
+     "detail": "30–40 min easy flush",
+     "optional": true,
+     "note": "60–70% HRmax, conversational, zero leg burn. Add these on high-energy weeks to widen the deficit."
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-29",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lower Body B",
+     "workout": "LB"
+    },
+    {
+     "type": "mobility",
+     "title": "PM: light mobility",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-30",
+   "items": [
+    {
+     "type": "other",
+     "title": "Z2 aerobic base",
+     "minutes": 50,
+     "note": "Continuous steady state on bike, incline treadmill or rower. 65–75% HRmax: nasal breathing or full-sentence conversational pace."
+    },
+    {
+     "type": "strength",
+     "title": "Weak-point arms & delts",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-01-31",
+   "items": [
+    {
+     "type": "other",
+     "title": "Steps",
+     "detail": "8,000–10,000, easy"
+    }
+   ],
+   "target": "day",
+   "routines": [],
+   "label": "Full rest & recovery",
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-01",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Upper Body A",
+     "workout": "UA"
+    },
+    {
+     "type": "other",
+     "title": "PM: Zone 2 (incline walk or bike)",
+     "detail": "30–40 min easy flush",
+     "optional": true,
+     "note": "60–70% HRmax, conversational, zero leg burn. Add these on high-energy weeks to widen the deficit."
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-02",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lower Body A",
+     "workout": "LA"
+    },
+    {
+     "type": "mobility",
+     "title": "PM: light mobility",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-03",
+   "items": [
+    {
+     "type": "other",
+     "title": "VO2 intervals",
+     "detail": "4 × 4 min",
+     "minutes": 50,
+     "note": "10 min warm-up, then 3 min easy active recovery between reps, 10 min cool-down. 85–95% HRmax, RPE 8.5–9 (breathing heavy, unable to speak in sentences). Bike, rower, incline treadmill or elliptical."
+    },
+    {
+     "type": "mobility",
+     "title": "Core & mobility"
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-04",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Upper Body B",
+     "workout": "UB"
+    },
+    {
+     "type": "other",
+     "title": "PM: Zone 2 (rower, bike or walk)",
+     "detail": "30–40 min easy flush",
+     "optional": true,
+     "note": "60–70% HRmax, conversational, zero leg burn. Add these on high-energy weeks to widen the deficit."
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-05",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lower Body B",
+     "workout": "LB"
+    },
+    {
+     "type": "mobility",
+     "title": "PM: light mobility",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-06",
+   "items": [
+    {
+     "type": "other",
+     "title": "Z2 aerobic base",
+     "minutes": 50,
+     "note": "Continuous steady state on bike, incline treadmill or rower. 65–75% HRmax: nasal breathing or full-sentence conversational pace."
+    },
+    {
+     "type": "strength",
+     "title": "Weak-point arms & delts",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-07",
+   "items": [
+    {
+     "type": "other",
+     "title": "Steps",
+     "detail": "8,000–10,000, easy"
+    }
+   ],
+   "target": "day",
+   "routines": [],
+   "label": "Full rest & recovery",
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-08",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Upper Body A",
+     "workout": "UA"
+    },
+    {
+     "type": "other",
+     "title": "PM: Zone 2 (incline walk or bike)",
+     "detail": "30–40 min easy flush",
+     "optional": true,
+     "note": "60–70% HRmax, conversational, zero leg burn. Add these on high-energy weeks to widen the deficit."
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-09",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lower Body A",
+     "workout": "LA"
+    },
+    {
+     "type": "mobility",
+     "title": "PM: light mobility",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-10",
+   "items": [
+    {
+     "type": "other",
+     "title": "VO2 intervals",
+     "detail": "4 × 4 min",
+     "minutes": 50,
+     "note": "10 min warm-up, then 3 min easy active recovery between reps, 10 min cool-down. 85–95% HRmax, RPE 8.5–9 (breathing heavy, unable to speak in sentences). Bike, rower, incline treadmill or elliptical."
+    },
+    {
+     "type": "mobility",
+     "title": "Core & mobility"
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-11",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Upper Body B",
+     "workout": "UB"
+    },
+    {
+     "type": "other",
+     "title": "PM: Zone 2 (rower, bike or walk)",
+     "detail": "30–40 min easy flush",
+     "optional": true,
+     "note": "60–70% HRmax, conversational, zero leg burn. Add these on high-energy weeks to widen the deficit."
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-12",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lower Body B",
+     "workout": "LB"
+    },
+    {
+     "type": "mobility",
+     "title": "PM: light mobility",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-13",
+   "items": [
+    {
+     "type": "other",
+     "title": "Z2 aerobic base",
+     "minutes": 55,
+     "note": "Continuous steady state on bike, incline treadmill or rower. 65–75% HRmax: nasal breathing or full-sentence conversational pace."
+    },
+    {
+     "type": "strength",
+     "title": "Weak-point arms & delts",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-14",
+   "items": [
+    {
+     "type": "other",
+     "title": "Steps",
+     "detail": "8,000–10,000, easy"
+    }
+   ],
+   "target": "day",
+   "routines": [],
+   "label": "Full rest & recovery",
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-15",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Upper Body A",
+     "workout": "UA"
+    },
+    {
+     "type": "other",
+     "title": "PM: Zone 2 (incline walk or bike)",
+     "detail": "30–40 min easy flush",
+     "optional": true,
+     "note": "60–70% HRmax, conversational, zero leg burn. Add these on high-energy weeks to widen the deficit."
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-16",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lower Body A",
+     "workout": "LA"
+    },
+    {
+     "type": "mobility",
+     "title": "PM: light mobility",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-17",
+   "items": [
+    {
+     "type": "other",
+     "title": "VO2 intervals",
+     "detail": "4 × 4 min",
+     "minutes": 50,
+     "note": "10 min warm-up, then 3 min easy active recovery between reps, 10 min cool-down. 85–95% HRmax, RPE 8.5–9 (breathing heavy, unable to speak in sentences). Bike, rower, incline treadmill or elliptical."
+    },
+    {
+     "type": "mobility",
+     "title": "Core & mobility"
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-18",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Upper Body B",
+     "workout": "UB"
+    },
+    {
+     "type": "other",
+     "title": "PM: Zone 2 (rower, bike or walk)",
+     "detail": "30–40 min easy flush",
+     "optional": true,
+     "note": "60–70% HRmax, conversational, zero leg burn. Add these on high-energy weeks to widen the deficit."
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-19",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lower Body B",
+     "workout": "LB"
+    },
+    {
+     "type": "mobility",
+     "title": "PM: light mobility",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-20",
+   "items": [
+    {
+     "type": "other",
+     "title": "Z2 aerobic base",
+     "minutes": 55,
+     "note": "Continuous steady state on bike, incline treadmill or rower. 65–75% HRmax: nasal breathing or full-sentence conversational pace."
+    },
+    {
+     "type": "strength",
+     "title": "Weak-point arms & delts",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-21",
+   "items": [
+    {
+     "type": "other",
+     "title": "Steps",
+     "detail": "8,000–10,000, easy"
+    }
+   ],
+   "target": "day",
+   "routines": [],
+   "label": "Full rest & recovery",
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-22",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Upper Body A",
+     "workout": "UA",
+     "detail": "deload: cut sets by 50%, RPE 6–7"
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-23",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lower Body A",
+     "workout": "LA",
+     "detail": "deload: cut sets by 50%, RPE 6–7"
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-24",
+   "items": [
+    {
+     "type": "other",
+     "title": "Z2 easy (replaces intervals)",
+     "minutes": 30,
+     "note": "Deload: 30 min easy Zone 2, 60–70% HRmax."
+    },
+    {
+     "type": "mobility",
+     "title": "Core & mobility"
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-25",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Upper Body B",
+     "workout": "UB",
+     "detail": "deload: cut sets by 50%, RPE 6–7"
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-26",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lower Body B",
+     "workout": "LB",
+     "detail": "deload: cut sets by 50%, RPE 6–7"
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-27",
+   "items": [
+    {
+     "type": "other",
+     "title": "Z2 aerobic base",
+     "minutes": 30,
+     "note": "Continuous steady state on bike, incline treadmill or rower. 65–75% HRmax: nasal breathing or full-sentence conversational pace."
+    },
+    {
+     "type": "strength",
+     "title": "Weak-point arms & delts",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-02-28",
+   "items": [
+    {
+     "type": "other",
+     "title": "Steps",
+     "detail": "8,000–10,000, easy"
+    }
+   ],
+   "target": "day",
+   "routines": [],
+   "label": "Full rest & recovery",
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-01",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Upper Body A",
+     "workout": "UA"
+    },
+    {
+     "type": "other",
+     "title": "PM: Zone 2 (incline walk or bike)",
+     "detail": "30–40 min easy flush",
+     "optional": true,
+     "note": "60–70% HRmax, conversational, zero leg burn. Add these on high-energy weeks to widen the deficit."
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-02",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lower Body A",
+     "workout": "LA"
+    },
+    {
+     "type": "mobility",
+     "title": "PM: light mobility",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-03",
+   "items": [
+    {
+     "type": "other",
+     "title": "VO2 intervals",
+     "detail": "5 × 4 min",
+     "minutes": 50,
+     "note": "10 min warm-up, then 3 min easy active recovery between reps, 10 min cool-down. 85–95% HRmax, RPE 8.5–9 (breathing heavy, unable to speak in sentences). Bike, rower, incline treadmill or elliptical. Weeks 11–12: 5 × 4 min, or 4 × 4 min at higher average wattage or pace."
+    },
+    {
+     "type": "mobility",
+     "title": "Core & mobility"
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-04",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Upper Body B",
+     "workout": "UB"
+    },
+    {
+     "type": "other",
+     "title": "PM: Zone 2 (rower, bike or walk)",
+     "detail": "30–40 min easy flush",
+     "optional": true,
+     "note": "60–70% HRmax, conversational, zero leg burn. Add these on high-energy weeks to widen the deficit."
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-05",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lower Body B",
+     "workout": "LB"
+    },
+    {
+     "type": "mobility",
+     "title": "PM: light mobility",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-06",
+   "items": [
+    {
+     "type": "other",
+     "title": "Z2 aerobic base",
+     "minutes": 60,
+     "note": "Continuous steady state on bike, incline treadmill or rower. 65–75% HRmax: nasal breathing or full-sentence conversational pace."
+    },
+    {
+     "type": "strength",
+     "title": "Weak-point arms & delts",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-07",
+   "items": [
+    {
+     "type": "other",
+     "title": "Steps",
+     "detail": "8,000–10,000, easy"
+    }
+   ],
+   "target": "day",
+   "routines": [],
+   "label": "Full rest & recovery",
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-08",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Upper Body A",
+     "workout": "UA"
+    },
+    {
+     "type": "other",
+     "title": "PM: Zone 2 (incline walk or bike)",
+     "detail": "30–40 min easy flush",
+     "optional": true,
+     "note": "60–70% HRmax, conversational, zero leg burn. Add these on high-energy weeks to widen the deficit."
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-09",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lower Body A",
+     "workout": "LA"
+    },
+    {
+     "type": "mobility",
+     "title": "PM: light mobility",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-10",
+   "items": [
+    {
+     "type": "other",
+     "title": "VO2 intervals",
+     "detail": "5 × 4 min",
+     "minutes": 50,
+     "note": "10 min warm-up, then 3 min easy active recovery between reps, 10 min cool-down. 85–95% HRmax, RPE 8.5–9 (breathing heavy, unable to speak in sentences). Bike, rower, incline treadmill or elliptical. Weeks 11–12: 5 × 4 min, or 4 × 4 min at higher average wattage or pace."
+    },
+    {
+     "type": "mobility",
+     "title": "Core & mobility"
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-11",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Upper Body B",
+     "workout": "UB"
+    },
+    {
+     "type": "other",
+     "title": "PM: Zone 2 (rower, bike or walk)",
+     "detail": "30–40 min easy flush",
+     "optional": true,
+     "note": "60–70% HRmax, conversational, zero leg burn. Add these on high-energy weeks to widen the deficit."
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-12",
+   "items": [
+    {
+     "type": "strength",
+     "title": "Lower Body B",
+     "workout": "LB"
+    },
+    {
+     "type": "mobility",
+     "title": "PM: light mobility",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-13",
+   "items": [
+    {
+     "type": "other",
+     "title": "Z2 aerobic base",
+     "minutes": 60,
+     "note": "Continuous steady state on bike, incline treadmill or rower. 65–75% HRmax: nasal breathing or full-sentence conversational pace."
+    },
+    {
+     "type": "strength",
+     "title": "Weak-point arms & delts",
+     "optional": true
+    }
+   ],
+   "target": "day",
+   "routines": [
+    0
+   ],
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  },
+  {
+   "date": "2027-03-14",
+   "items": [
+    {
+     "type": "other",
+     "title": "Steps",
+     "detail": "8,000–10,000, easy"
+    }
+   ],
+   "target": "day",
+   "routines": [],
+   "label": "Full rest & recovery",
+   "meals": [
+    {
+     "name": "Pre-AM training (optional)"
+    },
+    {
+     "name": "Meal 1: post-training anchor",
+     "add": "95–105 g protein"
+    },
+    {
+     "name": "Meal 2: evening anchor",
+     "add": "95–105 g protein"
+    }
+   ]
+  }
+ ],
+ "food": {
+  "recipes": {
+   "Pre-AM training (optional)": "Fasted, or 20–30 g protein. Water + 500–1,000 mg sodium + black coffee or caffeine. If energy dips on heavy lower or VO2max days, add 25–30 g quick carbs (e.g. a banana) before the session.",
+   "Meal 1: post-training anchor": "Late morning or midday. Center it on lean whole-food protein (e.g. 10–12 oz chicken breast, lean beef, turkey or fish, or 8 oz meat + 1 scoop whey or Greek yogurt). Pair it with most of the day’s carbs (rice, potatoes, oats, fruit) to refill glycogen and fuel recovery.",
+   "Meal 2: evening anchor": "Dinner. A second high-protein anchor (lean meat, eggs or egg whites, fish, or cottage cheese/casein) + high-volume fibrous vegetables + healthy fats (olive oil, avocado, nuts) for satiety and hormone support."
+  },
+  "notes": [
+   "Two-meal structure, 200 g protein: it simplifies adherence, controls appetite and maximizes muscle protein synthesis around the AM training window."
+  ]
+ }
+}
