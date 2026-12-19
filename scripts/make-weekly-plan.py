@@ -66,7 +66,8 @@ workouts = {
  ]),
 }
 
-# ---- one-off: Sat, Dec 19, 2026, before week 1 (changed that morning: the gym was crowded) ----
+# ---- one-off: Sat, Dec 19, 2026, before week 1 (changed that morning: the gym was crowded; pendulum squat
+# replaced the leg press, which was taken) ----
 ONE_OFF = D('2026-12-19')
 workouts['ONE_OFF'] = dict(name='Heavy compounds', short='Heavy',
   versions=[dict(label='One-off', start=iso(ONE_OFF), end=iso(ONE_OFF), exercises=[
@@ -74,7 +75,7 @@ workouts['ONE_OFF'] = dict(name='Heavy compounds', short='Heavy',
    ex('military_press', 'Military press', '5 × 5'),
    ex('bent_over_barbell_row', 'Bent-over barbell row', '5 × 5'),
    ex('trap_bar_deadlift', 'Deadlift (trap bar)', '5 × 5'),
-   ex('leg_press', 'Leg press', '5 × 5'),
+   ex('pendulum_squat', 'Pendulum squat', '4 × 10'),
    ex('incline_db_curl', 'Incline DB curl', '5 × 5'),
    ex('triceps_pushdown', 'Triceps pushdown', '5 × 5'),
   ])])

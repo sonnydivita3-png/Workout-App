@@ -485,10 +485,10 @@
        "exercise_key": "trap_bar_deadlift"
       },
       {
-       "name": "Leg press",
-       "prescription": "5 × 5",
-       "sets": 5,
-       "exercise_key": "leg_press"
+       "name": "Pendulum squat",
+       "prescription": "4 × 10",
+       "sets": 4,
+       "exercise_key": "pendulum_squat"
       },
       {
        "name": "Incline DB curl",
