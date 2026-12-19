@@ -14,7 +14,7 @@ END = START + dt.timedelta(weeks=WEEKS, days=-1)
 
 # ---- lifts ----
 MAIN = '2 warm-up + 5 × 5'
-MAIN_NOTE = 'Heavy. Drop set on the last set.'
+MAIN_NOTE = 'Heavy. Last set is a drop set: 3 drops.'
 def ex(key, name, rx, note=None):
     first = rx.split(' + ')[-1]
     e = dict(name=name, prescription=rx, sets=int(first.split(' ')[0]), exercise_key=key)

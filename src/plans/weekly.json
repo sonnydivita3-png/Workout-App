@@ -233,7 +233,7 @@
        "prescription": "2 warm-up + 5 × 5",
        "sets": 5,
        "exercise_key": "trap_bar_deadlift",
-       "note": "Heavy. Drop set on the last set."
+       "note": "Heavy. Last set is a drop set: 3 drops."
       },
       {
        "name": "Glute bridge machine",
@@ -283,7 +283,7 @@
        "prescription": "2 warm-up + 5 × 5",
        "sets": 5,
        "exercise_key": "bench_press",
-       "note": "Heavy. Drop set on the last set."
+       "note": "Heavy. Last set is a drop set: 3 drops."
       },
       {
        "name": "Incline DB fly",
@@ -327,7 +327,7 @@
        "prescription": "2 warm-up + 5 × 5",
        "sets": 5,
        "exercise_key": "lat_pulldown",
-       "note": "Heavy. Drop set on the last set."
+       "note": "Heavy. Last set is a drop set: 3 drops."
       },
       {
        "name": "Cable row",
@@ -371,7 +371,7 @@
        "prescription": "2 warm-up + 5 × 5",
        "sets": 5,
        "exercise_key": "leg_press",
-       "note": "Heavy. Drop set on the last set."
+       "note": "Heavy. Last set is a drop set: 3 drops."
       },
       {
        "name": "ATG split squat",
@@ -421,7 +421,7 @@
        "prescription": "2 warm-up + 5 × 5",
        "sets": 5,
        "exercise_key": "military_press",
-       "note": "Heavy. Drop set on the last set."
+       "note": "Heavy. Last set is a drop set: 3 drops."
       },
       {
        "name": "Cable behind-the-back lateral raise",

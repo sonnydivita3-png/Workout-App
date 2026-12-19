@@ -42,7 +42,7 @@ describe('the weekly strength & conditioning plan file', () => {
     expect(plan.days.some((d) => d.items.some((i) => i.optional))).toBe(false)
   })
 
-  it('has the lifts as written: a 5 × 5 main lift with 2 warm-up sets and a drop set, then accessories', () => {
+  it('has the lifts as written: a 5 × 5 main lift with 2 warm-up sets and a 3-drop drop set, then accessories', () => {
     const main = (name: string, key: string) => [name, '2 warm-up + 5 × 5', 5, key]
     expect(ex('MON')).toEqual([main('Deadlift (trap bar)', 'trap_bar_deadlift'), ['Glute bridge machine', '4 × 8', 4, 'glute_bridge_machine'],
       ['Single-leg RDL (dumbbell)', '3 × 10', 3, 'single_leg_db_rdl'], ['Assisted Nordic', '3 × 8', 3, 'assisted_nordic'],
@@ -56,7 +56,7 @@ describe('the weekly strength & conditioning plan file', () => {
       ['Bodyweight side lunge', '3 × max', 3, 'bodyweight_side_lunge'], ['Box jump', '3 × max', 3, 'box_jump']])
     expect(ex('FRI')).toEqual([main('Military press', 'military_press'), ['Cable behind-the-back lateral raise', '4 × 8', 4, 'cable_behind_back_lateral_raise'],
       ['Upright row (dumbbells)', '3 × 10', 3, 'db_upright_row'], ['Rear delt fly', '3 × 10', 3, 'rear_delt_fly'], ['Dive bombers', '3 × max', 3, 'dive_bomber_push_up']])
-    for (const k of ['MON', 'TUE', 'WED', 'THU', 'FRI']) expect(workoutOn(plan, k, '2027-01-04')!.version.exercises[0].note).toBe('Heavy. Drop set on the last set.')
+    for (const k of ['MON', 'TUE', 'WED', 'THU', 'FRI']) expect(workoutOn(plan, k, '2027-01-04')!.version.exercises[0].note).toBe('Heavy. Last set is a drop set: 3 drops.')
     for (const d of plan.days) for (const it of d.items) if (it.workout) expect(workoutOn(plan, it.workout, d.date), `${d.date} ${it.title}`).toBeTruthy()
   })
 
