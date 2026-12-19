@@ -16,9 +16,13 @@ describe('the weekly strength & conditioning plan file', () => {
 
   it('repeats the same week from Mon, Dec 21, 2026 for 52 weeks, with no food, phases or deloads', () => {
     expect(plan.id).toBe('weekly-strength-conditioning-2027')
-    expect(plan.days).toHaveLength(364)
-    plan.days.forEach((d, i) => expect(d.date).toBe(addDaysIso('2026-12-21', i)))
-    plan.days.forEach((d, i) => expect(d.items, d.date).toEqual(plan.days[i % 7].items))
+    expect(plan.start).toBe('2026-12-19')
+    expect(plan.days).toHaveLength(366)
+    plan.days.forEach((d, i) => expect(d.date).toBe(addDaysIso('2026-12-19', i)))
+    const weekly = plan.days.slice(2)
+    weekly.forEach((d, i) => expect(d.items, d.date).toEqual(weekly[i % 7].items))
+    expect(plan.weeks[0]).toEqual({ number: 1, start: '2026-12-21' })
+    expect(plan.weeks).toHaveLength(52)
     expect(plan.weeks.some((w) => w.down)).toBe(false)
     expect(plan.phases).toEqual([])
     expect(plan.targets).toEqual({})
@@ -58,6 +62,22 @@ describe('the weekly strength & conditioning plan file', () => {
       ['Upright row (dumbbells)', '3 × 10', 3, 'db_upright_row'], ['Rear delt fly', '3 × 10', 3, 'rear_delt_fly'], ['Dive bombers', '3 × max', 3, 'dive_bomber_push_up']])
     for (const k of ['MON', 'TUE', 'WED', 'THU', 'FRI']) expect(workoutOn(plan, k, '2027-01-04')!.version.exercises[0].note).toBe('Heavy. Last set is a drop set: 3 drops.')
     for (const d of plan.days) for (const it of d.items) if (it.workout) expect(workoutOn(plan, it.workout, d.date), `${d.date} ${it.title}`).toBeTruthy()
+  })
+
+  it('has the one-off full-body session on Sat, Dec 19, then Sunday rest, before week 1', () => {
+    expect(day('2026-12-19')).toMatchObject({ label: 'One-off', items: [{ type: 'strength', title: 'Full-body strength & mobility', workout: 'ONE_OFF', minutes: 90 }] })
+    expect(day('2026-12-20')).toMatchObject({ label: 'Rest', items: [] })
+    const exs = workoutOn(plan, 'ONE_OFF', '2026-12-19')!.version.exercises
+    expect(exs.map((e) => [e.name, e.prescription, e.sets])).toEqual([
+      ['Jefferson curl', '3 × 8', 3],
+      ['SS-1 · Front-foot-raised split squat', '4 × 8 / side', 4], ['SS-1 · Pull-up or neutral-grip pulldown', '4 × 6–8', 4],
+      ['SS-2 · DB bench or deficit push-up', '4 × 10', 4], ['SS-2 · Cossack squat', '4 × 6 / side', 4],
+      ['SS-3 · Half-kneeling single-arm landmine press', '3 × 8 / side', 3], ['SS-3 · Single-arm cable row', '3 × 10 / side', 3],
+      ['SS-4 · Incline DB curl', '3 × 12', 3], ['SS-4 · Overhead cable triceps extension', '3 × 12', 3],
+      ['SS-5 · Suitcase carry', '3 × 40 m / side', 3], ['SS-5 · Copenhagen side plank', '3 × 20 s / side', 3], ['SS-5 · Tibialis raise', '3 × 20', 3]])
+    expect(plan.days.filter((d) => d.items.some((i) => i.workout === 'ONE_OFF')).map((d) => d.date)).toEqual(['2026-12-19'])
+    expect(routinesOn(plan, day('2026-12-19')).map((r) => r.routine.name)).toEqual(['Warm-up', 'Cool-down'])
+    expect(routinesOn(plan, day('2026-12-21')).map((r) => r.routine.name)).toEqual(['Core & spine warm-up'])
   })
 
   it('starts Mon–Sat with the core & spine warm-up, not Sunday', () => {

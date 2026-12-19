@@ -331,8 +331,22 @@ test('time trials: enter the time on Today, see the VO2max estimate, and find it
 
 test('before the plan starts, Today says when it does', async ({ page }) => {
   await open(page, '2026-12-12T08:00:00')
-  await expect(page.getByText('Weekly Strength & Conditioning starts Mon, Dec 21')).toBeVisible()
-  await expect(page.getByText('In 9 days. Week 1 is on the Calendar tab.')).toBeVisible()
+  await expect(page.getByText('Weekly Strength & Conditioning starts Sat, Dec 19')).toBeVisible()
+  await expect(page.getByText('In 7 days. Week 1 is on the Calendar tab.')).toBeVisible()
+})
+
+test('the one-off full-body session on Sat, Dec 19, before week 1', async ({ page }) => {
+  const errors = await open(page, '2026-12-19T08:00:00')
+  await page.getByRole('checkbox', { name: 'Warm-up done' }).click()
+  const s = page.getByRole('region', { name: 'Full-body strength & mobility' })
+  await expect(s.getByText(/0 of 12 exercises/)).toBeVisible()
+  await s.getByRole('button', { name: /Jefferson curl/ }).click()
+  await s.getByLabel('Jefferson curl set 1 weight').fill('25')
+  await s.getByLabel('Jefferson curl set 1 reps').fill('8')
+  await s.getByRole('checkbox', { name: 'Jefferson curl set 1 done' }).click()
+  await expect(page.getByRole('checkbox', { name: 'Cool-down done' })).toBeVisible()
+  expect((await saved(page)).set_logs[0]).toMatchObject({ date: '2026-12-19', exercise_key: 'jefferson_curl', weight_lb: 25, reps: 8 })
+  expect(errors).toEqual([])
 })
 
 test('progression & auto-regulation: Ready to Progress badge, Progress Snapshot, and 1-tap Apply Modified Volume (-1/3 sets)', async ({ page }) => {

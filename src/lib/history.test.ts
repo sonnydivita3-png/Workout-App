@@ -213,7 +213,7 @@ describe('an updated bundled plan file replaces the saved copy', () => {
     const swaps = [{ id: 's1', scope: 'future' as const, from_date: '2027-01-04', from_exercise_key: 'pendulum_squat', to_exercise_key: 'hack_squat', to_exercise_name: 'Hack squat', created_at: '' }]
     const old = { ...seed, seed_rev: 'older', version: 1, status: 'active' as const, adaptations: { exercise_swaps: swaps, day_shifts: [] }, start_date: '2026-12-28' }
     const out = withLatestSeed({ [BUNDLED_ID]: old, other: fixtureRecomp() })
-    expect(out[BUNDLED_ID]).toMatchObject({ seed_rev: seed.seed_rev, start_date: '2026-12-21', version: 2, status: 'active' })
+    expect(out[BUNDLED_ID]).toMatchObject({ seed_rev: seed.seed_rev, start_date: '2026-12-19', version: 2, status: 'active' })
     expect(out[BUNDLED_ID].adaptations.exercise_swaps).toEqual(swaps)
     expect(out.other.id).toBe(RECOMP_PROGRAM_ID)
     const same = { [BUNDLED_ID]: out[BUNDLED_ID] }
