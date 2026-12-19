@@ -2,8 +2,8 @@
 Writes src/plans/weekly.json from the owner's own weekly plan (a table sent in chat, Dec 18, 2026).
 Every week is the same. It starts Mon, Dec 21, 2026 and has no set end ("until I change it"), so the file lists
 52 weeks; extend WEEKS when it runs low. No food, no rest times and no scoliosis drills (the owner does those).
-Before week 1: a one-off full-body strength & mobility session on Sat, Dec 19, 2026 (asked for in chat that day),
-then Sunday rest.
+Before week 1: a one-off heavy compound session on Sat, Dec 19, 2026 (asked for in chat that day) with the usual
+warm-up and no cardio, then Sunday rest.
 Run: python3 -I scripts/make-weekly-plan.py src/plans/weekly.json
 """
 import json, datetime as dt, sys
@@ -66,25 +66,17 @@ workouts = {
  ]),
 }
 
-# ---- one-off: Sat, Dec 19, 2026, before week 1 ----
+# ---- one-off: Sat, Dec 19, 2026, before week 1 (changed that morning: the gym was crowded) ----
 ONE_OFF = D('2026-12-19')
-def ss(group, key, name, rx, note=None):
-    e = ex(key, f'{group} · {name}', rx, note); e['superset_group'] = group; return e
-workouts['ONE_OFF'] = dict(name='Full-body strength & mobility', short='FullB', notes=[
-  'Effort 7–8 out of 10: hard, with a little left for Monday’s deadlifts. Rest 60–90 s between superset rounds.'],
+workouts['ONE_OFF'] = dict(name='Heavy compounds', short='Heavy',
   versions=[dict(label='One-off', start=iso(ONE_OFF), end=iso(ONE_OFF), exercises=[
-   ex('jefferson_curl', 'Jefferson curl', '3 × 8', 'Stand on a box. 4–5 s down, 4–5 s up. Bodyweight first, then 25 lb at most.'),
-   ss('SS-1', 'ffe_split_squat', 'Front-foot-raised split squat', '4 × 8 / side', '3 s down; back knee all the way forward.'),
-   ss('SS-1', 'pull_up_or_neutral_pulldown', 'Pull-up or neutral-grip pulldown', '4 × 6–8', 'Full dead-hang stretch at the bottom.'),
-   ss('SS-2', 'db_bench_or_deficit_push_up', 'DB bench or deficit push-up', '4 × 10', '2 s pause in the deep stretch.'),
-   ss('SS-2', 'cossack_squat', 'Cossack squat', '4 × 6 / side', 'Light plate as a counterbalance.'),
-   ss('SS-3', 'half_kneeling_landmine_press', 'Half-kneeling single-arm landmine press', '3 × 8 / side'),
-   ss('SS-3', 'single_arm_cable_row', 'Single-arm cable row', '3 × 10 / side', 'Let the shoulder blade reach forward, then pull. Match the weight to your weaker side.'),
-   ss('SS-4', 'incline_db_curl', 'Incline DB curl', '3 × 12'),
-   ss('SS-4', 'overhead_cable_triceps_ext', 'Overhead cable triceps extension', '3 × 12'),
-   ss('SS-5', 'suitcase_carry', 'Suitcase carry', '3 × 40 m / side', 'Heavy. Walk tall; don’t lean.'),
-   ss('SS-5', 'copenhagen_side_plank', 'Copenhagen side plank', '3 × 20 s / side'),
-   ss('SS-5', 'tibialis_raise', 'Tibialis raise', '3 × 20'),
+   ex('bench_press', 'Bench press', '5 × 5'),
+   ex('military_press', 'Military press', '5 × 5'),
+   ex('bent_over_barbell_row', 'Bent-over barbell row', '5 × 5'),
+   ex('trap_bar_deadlift', 'Deadlift (trap bar)', '5 × 5'),
+   ex('leg_press', 'Leg press', '5 × 5'),
+   ex('incline_db_curl', 'Incline DB curl', '5 × 5'),
+   ex('triceps_pushdown', 'Triceps pushdown', '5 × 5'),
   ])])
 
 # ---- cardio ----
@@ -106,8 +98,8 @@ WEEK = [
 ]
 
 days = [
- dict(date=iso(ONE_OFF), label='One-off', routines=[1, 2],
-      items=[dict(type='strength', title='Full-body strength & mobility', workout='ONE_OFF', minutes=90)]),
+ dict(date=iso(ONE_OFF), label='One-off', routines=[0],
+      items=[dict(type='strength', title='Heavy compounds', workout='ONE_OFF')]),
  dict(date=iso(ONE_OFF + dt.timedelta(days=1)), label='Rest', items=[], routines=[]),
 ]
 for n in range(WEEKS):
@@ -117,7 +109,7 @@ for n in range(WEEKS):
         if i == 6: d['label'] = 'Rest'
         days.append(d)
 
-routines = [dict(name='Core & spine warm-up', when='Before every session, Mon–Sat', start=iso(START), end=iso(END), steps=[
+routines = [dict(name='Core & spine warm-up', when='Before every session, Mon–Sat', start=iso(ONE_OFF), end=iso(END), steps=[
   'Cat/cow × 10',
   'World’s greatest stretch × 5 / side',
   'Quadruped reach-through × 5 / side',
@@ -126,17 +118,11 @@ routines = [dict(name='Core & spine warm-up', when='Before every session, Mon–
   'Hanging leg raise 3 × max',
   'Side plank 2 × 30 s left, 3 × 30 s right',
   'Glute med raise 2 × max / side',
-]), dict(name='Warm-up', minutes=12, when='Before the one-off session', start=iso(ONE_OFF), end=iso(ONE_OFF), steps=[
-  'Cat/cow × 10', 'World’s greatest stretch × 5 / side', '90/90 hip switches × 8 / side', 'Scap push-ups × 10',
-  'Band pull-aparts × 15', 'Dead hang 2 × 30 s',
-]), dict(name='Cool-down', minutes=8, when='After the one-off session', start=iso(ONE_OFF), end=iso(ONE_OFF), steps=[
-  'Deep squat hold, 2 min', 'Couch stretch, 60 s / side', 'Child’s pose side reach, 30 s / side',
-  '90/90 breathing (on your back, feet on a bench), 1 min',
 ])]
 
 plan = {
  'format': 'durata-plan', 'version': 1, 'id': 'weekly-strength-conditioning-2027', 'name': 'Weekly Strength & Conditioning',
- 'description': 'A one-off full-body session Sat, Dec 19, 2026, then the same week every week from Mon, Dec 21: a 5 × 5 main lift and accessories Mon–Fri, '
+ 'description': 'A one-off heavy compound session Sat, Dec 19, 2026, then the same week every week from Mon, Dec 21: a 5 × 5 main lift and accessories Mon–Fri, '
                 'cardio after, a timed Murph on Saturday, Sunday off.',
  'start': iso(ONE_OFF), 'end': iso(END),
  'phases': [], 'weeks': [dict(number=n + 1, start=iso(START + dt.timedelta(weeks=n))) for n in range(WEEKS)],

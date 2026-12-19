@@ -335,17 +335,16 @@ test('before the plan starts, Today says when it does', async ({ page }) => {
   await expect(page.getByText('In 7 days. Week 1 is on the Calendar tab.')).toBeVisible()
 })
 
-test('the one-off full-body session on Sat, Dec 19, before week 1', async ({ page }) => {
+test('the one-off heavy compound session on Sat, Dec 19, before week 1', async ({ page }) => {
   const errors = await open(page, '2026-12-19T08:00:00')
-  await page.getByRole('checkbox', { name: 'Warm-up done' }).click()
-  const s = page.getByRole('region', { name: 'Full-body strength & mobility' })
-  await expect(s.getByText(/0 of 12 exercises/)).toBeVisible()
-  await s.getByRole('button', { name: /Jefferson curl/ }).click()
-  await s.getByLabel('Jefferson curl set 1 weight').fill('25')
-  await s.getByLabel('Jefferson curl set 1 reps').fill('8')
-  await s.getByRole('checkbox', { name: 'Jefferson curl set 1 done' }).click()
-  await expect(page.getByRole('checkbox', { name: 'Cool-down done' })).toBeVisible()
-  expect((await saved(page)).set_logs[0]).toMatchObject({ date: '2026-12-19', exercise_key: 'jefferson_curl', weight_lb: 25, reps: 8 })
+  await page.getByRole('checkbox', { name: 'Core & spine warm-up done' }).click()
+  const s = page.getByRole('region', { name: 'Heavy compounds' })
+  await expect(s.getByText(/0 of 7 exercises/)).toBeVisible()
+  await s.getByRole('button', { name: /Bench press/ }).click()
+  await s.getByLabel('Bench press set 1 weight').fill('225')
+  await s.getByLabel('Bench press set 1 reps').fill('5')
+  await s.getByRole('checkbox', { name: 'Bench press set 1 done' }).click()
+  expect((await saved(page)).set_logs[0]).toMatchObject({ date: '2026-12-19', exercise_key: 'bench_press', weight_lb: 225, reps: 5 })
   expect(errors).toEqual([])
 })
 
