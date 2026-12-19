@@ -3,7 +3,7 @@
  "version": 1,
  "id": "weekly-strength-conditioning-2027",
  "name": "Weekly Strength & Conditioning",
- "description": "A one-off full-body session Sat, Dec 19, 2026, then the same week every week from Mon, Dec 21: a 5 × 5 main lift and accessories Mon–Fri, cardio after, a timed Murph on Saturday, Sunday off.",
+ "description": "A one-off heavy compound session Sat, Dec 19, 2026, then the same week every week from Mon, Dec 21: a 5 × 5 main lift and accessories Mon–Fri, cardio after, a timed Murph on Saturday, Sunday off.",
  "start": "2026-12-19",
  "end": "2027-12-19",
  "phases": [],
@@ -452,11 +452,8 @@
    ]
   },
   "ONE_OFF": {
-   "name": "Full-body strength & mobility",
-   "short": "FullB",
-   "notes": [
-    "Effort 7–8 out of 10: hard, with a little left for Monday’s deadlifts. Rest 60–90 s between superset rounds."
-   ],
+   "name": "Heavy compounds",
+   "short": "Heavy",
    "versions": [
     {
      "label": "One-off",
@@ -464,94 +461,46 @@
      "end": "2026-12-19",
      "exercises": [
       {
-       "name": "Jefferson curl",
-       "prescription": "3 × 8",
-       "sets": 3,
-       "exercise_key": "jefferson_curl",
-       "note": "Stand on a box. 4–5 s down, 4–5 s up. Bodyweight first, then 25 lb at most."
+       "name": "Bench press",
+       "prescription": "5 × 5",
+       "sets": 5,
+       "exercise_key": "bench_press"
       },
       {
-       "name": "SS-1 · Front-foot-raised split squat",
-       "prescription": "4 × 8 / side",
-       "sets": 4,
-       "exercise_key": "ffe_split_squat",
-       "note": "3 s down; back knee all the way forward.",
-       "superset_group": "SS-1"
+       "name": "Military press",
+       "prescription": "5 × 5",
+       "sets": 5,
+       "exercise_key": "military_press"
       },
       {
-       "name": "SS-1 · Pull-up or neutral-grip pulldown",
-       "prescription": "4 × 6–8",
-       "sets": 4,
-       "exercise_key": "pull_up_or_neutral_pulldown",
-       "note": "Full dead-hang stretch at the bottom.",
-       "superset_group": "SS-1"
+       "name": "Bent-over barbell row",
+       "prescription": "5 × 5",
+       "sets": 5,
+       "exercise_key": "bent_over_barbell_row"
       },
       {
-       "name": "SS-2 · DB bench or deficit push-up",
-       "prescription": "4 × 10",
-       "sets": 4,
-       "exercise_key": "db_bench_or_deficit_push_up",
-       "note": "2 s pause in the deep stretch.",
-       "superset_group": "SS-2"
+       "name": "Deadlift (trap bar)",
+       "prescription": "5 × 5",
+       "sets": 5,
+       "exercise_key": "trap_bar_deadlift"
       },
       {
-       "name": "SS-2 · Cossack squat",
-       "prescription": "4 × 6 / side",
-       "sets": 4,
-       "exercise_key": "cossack_squat",
-       "note": "Light plate as a counterbalance.",
-       "superset_group": "SS-2"
+       "name": "Leg press",
+       "prescription": "5 × 5",
+       "sets": 5,
+       "exercise_key": "leg_press"
       },
       {
-       "name": "SS-3 · Half-kneeling single-arm landmine press",
-       "prescription": "3 × 8 / side",
-       "sets": 3,
-       "exercise_key": "half_kneeling_landmine_press",
-       "superset_group": "SS-3"
+       "name": "Incline DB curl",
+       "prescription": "5 × 5",
+       "sets": 5,
+       "exercise_key": "incline_db_curl"
       },
       {
-       "name": "SS-3 · Single-arm cable row",
-       "prescription": "3 × 10 / side",
-       "sets": 3,
-       "exercise_key": "single_arm_cable_row",
-       "note": "Let the shoulder blade reach forward, then pull. Match the weight to your weaker side.",
-       "superset_group": "SS-3"
-      },
-      {
-       "name": "SS-4 · Incline DB curl",
-       "prescription": "3 × 12",
-       "sets": 3,
-       "exercise_key": "incline_db_curl",
-       "superset_group": "SS-4"
-      },
-      {
-       "name": "SS-4 · Overhead cable triceps extension",
-       "prescription": "3 × 12",
-       "sets": 3,
-       "exercise_key": "overhead_cable_triceps_ext",
-       "superset_group": "SS-4"
-      },
-      {
-       "name": "SS-5 · Suitcase carry",
-       "prescription": "3 × 40 m / side",
-       "sets": 3,
-       "exercise_key": "suitcase_carry",
-       "note": "Heavy. Walk tall; don’t lean.",
-       "superset_group": "SS-5"
-      },
-      {
-       "name": "SS-5 · Copenhagen side plank",
-       "prescription": "3 × 20 s / side",
-       "sets": 3,
-       "exercise_key": "copenhagen_side_plank",
-       "superset_group": "SS-5"
-      },
-      {
-       "name": "SS-5 · Tibialis raise",
-       "prescription": "3 × 20",
-       "sets": 3,
-       "exercise_key": "tibialis_raise",
-       "superset_group": "SS-5"
+       "name": "Triceps pushdown",
+       "prescription": "5 × 5",
+       "sets": 5,
+       "exercise_key": "triceps_pushdown"
       }
      ]
     }
@@ -562,7 +511,7 @@
   {
    "name": "Core & spine warm-up",
    "when": "Before every session, Mon–Sat",
-   "start": "2026-12-21",
+   "start": "2026-12-19",
    "end": "2027-12-19",
    "steps": [
     "Cat/cow × 10",
@@ -574,34 +523,6 @@
     "Side plank 2 × 30 s left, 3 × 30 s right",
     "Glute med raise 2 × max / side"
    ]
-  },
-  {
-   "name": "Warm-up",
-   "minutes": 12,
-   "when": "Before the one-off session",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "steps": [
-    "Cat/cow × 10",
-    "World’s greatest stretch × 5 / side",
-    "90/90 hip switches × 8 / side",
-    "Scap push-ups × 10",
-    "Band pull-aparts × 15",
-    "Dead hang 2 × 30 s"
-   ]
-  },
-  {
-   "name": "Cool-down",
-   "minutes": 8,
-   "when": "After the one-off session",
-   "start": "2026-12-19",
-   "end": "2026-12-19",
-   "steps": [
-    "Deep squat hold, 2 min",
-    "Couch stretch, 60 s / side",
-    "Child’s pose side reach, 30 s / side",
-    "90/90 breathing (on your back, feet on a bench), 1 min"
-   ]
   }
  ],
  "days": [
@@ -609,15 +530,13 @@
    "date": "2026-12-19",
    "label": "One-off",
    "routines": [
-    1,
-    2
+    0
    ],
    "items": [
     {
      "type": "strength",
-     "title": "Full-body strength & mobility",
-     "workout": "ONE_OFF",
-     "minutes": 90
+     "title": "Heavy compounds",
+     "workout": "ONE_OFF"
     }
    ]
   },
