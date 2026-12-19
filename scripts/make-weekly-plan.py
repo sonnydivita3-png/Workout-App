@@ -76,8 +76,8 @@ workouts['ONE_OFF'] = dict(name='Heavy compounds', short='Heavy',
    ex('bent_over_barbell_row', 'Bent-over barbell row', '5 × 5'),
    ex('trap_bar_deadlift', 'Deadlift (trap bar)', '5 × 5'),
    ex('pendulum_squat', 'Pendulum squat', '4 × 10'),
-   ex('incline_db_curl', 'Incline DB curl', '5 × 5'),
-   ex('triceps_pushdown', 'Triceps pushdown', '5 × 5'),
+   ex('incline_db_curl', 'Incline DB curl', '3 × 10'),
+   ex('triceps_pushdown', 'Triceps pushdown', '3 × 10'),
   ])])
 
 # ---- cardio ----
