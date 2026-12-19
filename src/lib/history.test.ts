@@ -38,6 +38,15 @@ describe('canonical exercise_key history, PRs, e1RM, and cross-program persisten
     expect(estimateCooperVo2max(0.2)).toBeNull()
   })
 
+  it('counts a set as done once it has both a weight and reps (there is no check box per set)', () => {
+    useStore.setState({ set_logs: [] })
+    const base = { date: '2026-12-22', exerciseKey: 'bench_press', exerciseName: 'Bench press', setNumber: 1 }
+    useStore.getState().logSet({ ...base, weightLb: 225 })
+    expect(useStore.getState().set_logs[0]).toMatchObject({ weight_lb: 225, completed: false })
+    useStore.getState().logSet({ ...base, reps: 5 })
+    expect(useStore.getState().set_logs[0]).toMatchObject({ weight_lb: 225, reps: 5, completed: true })
+  })
+
   it('preserves set history, PRs, and e1RM across program switches and new plan imports', () => {
     const store = useStore.getState()
     // Log Trap-bar deadlift while on the 48-week Cut+VO2max+Spine program.

@@ -1,5 +1,5 @@
 import { useState } from 'react'
-import { estimate1_5MileVo2max, formatMmSs, getExercisePR, getLastSetsBefore, parseMmSs } from '../lib/history'
+import { estimate1_5MileVo2max, formatMmSs, getExercisePR, parseMmSs } from '../lib/history'
 import { resolveExercisesForDay, type ResolvedExercise } from '../lib/importer'
 import { itemLabel, typeColor, typeDot } from '../lib/labels'
 import { TIMED_BENCHMARKS, weekOf, workoutOn, type Plan, type PlanItem } from '../lib/plan'
@@ -179,7 +179,6 @@ export function StrengthCard(props: Props) {
           const isDone = !!completedMap[e.exercise_key]
           const expanded = open === i
           const pr = getExercisePR(setLogs, e.exercise_key)
-          const prevSets = getLastSetsBefore(setLogs, e.exercise_key, date)
           const lastTime = getLastTimePerformance(setLogs, e.exercise_key, date)
           const dp = checkDoubleProgression(setLogs, {
             exerciseKey: e.exercise_key,
@@ -250,29 +249,14 @@ export function StrengthCard(props: Props) {
 
                   {Array.from({ length: e.sets }, (_, s) => {
                     const entry = todaySets[s]
-                    const prev = prevSets[s] ?? prevSets[0]
                     const setNum = s + 1
-                    const completeTap = () => {
-                      const nextDone = !entry?.completed
-                      logSet({
-                        date,
-                        exerciseKey: e.exercise_key,
-                        exerciseName: e.name,
-                        setNumber: setNum,
-                        weightLb: entry?.weight_lb ?? prev?.weight_lb,
-                        reps: entry?.reps ?? prev?.reps,
-                        completed: nextDone,
-                        supersetGroup: e.superset_group,
-                        swappedFrom: e.swapped ? e.original_exercise_key : undefined,
-                      })
-                    }
                     return (
                       <div key={`${e.exercise_key}-${s}`} className="flex items-center gap-1.5 text-sm">
                         <span className="num w-9 shrink-0 whitespace-nowrap text-xs font-medium text-neutral-500">S{setNum}</span>
                         <input
                           inputMode="decimal"
                           aria-label={`${e.name} set ${setNum} weight`}
-                          placeholder={prev?.weight_lb != null ? String(prev.weight_lb) : 'lb'}
+                          placeholder="lb"
                           defaultValue={entry?.weight_lb ?? ''}
                           onChange={(ev) => logSet({
                             date,
@@ -289,7 +273,7 @@ export function StrengthCard(props: Props) {
                         <input
                           inputMode="numeric"
                           aria-label={`${e.name} set ${setNum} reps`}
-                          placeholder={prev?.reps != null ? String(prev.reps) : 'reps'}
+                          placeholder="reps"
                           defaultValue={entry?.reps ?? ''}
                           onChange={(ev) => logSet({
                             date,
@@ -302,7 +286,6 @@ export function StrengthCard(props: Props) {
                           })}
                           className={`${input} min-h-11 w-16 py-1.5`}
                         />
-                        <CheckButton checked={!!entry?.completed} onClick={completeTap} label={`${e.name} set ${setNum} done`} size="h-9 w-9" />
                       </div>
                     )
                   })}
