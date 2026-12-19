@@ -627,6 +627,8 @@ export const useStore = create<State>()(
         const existingIdx = s.set_logs.findIndex((entry) => entry.id === id)
         const prev = existingIdx >= 0 ? s.set_logs[existingIdx] : undefined
 
+        const weight_lb = weightLb !== undefined ? weightLb : prev?.weight_lb
+        const nextReps = reps !== undefined ? reps : prev?.reps
         const entry: SetLogEntry = {
           id,
           workout_log_id: date,
@@ -634,10 +636,11 @@ export const useStore = create<State>()(
           exercise_key: exerciseKey,
           exercise_name: exerciseName,
           set_number: setNumber,
-          weight_lb: weightLb !== undefined ? weightLb : prev?.weight_lb,
-          reps: reps !== undefined ? reps : prev?.reps,
+          weight_lb,
+          reps: nextReps,
           ...(prev?.rir != null ? { rir: prev.rir } : {}), // kept on old entries, no longer logged or shown
-          completed: completed !== undefined ? completed : (prev?.completed ?? false),
+          // Sets have no check box: a set is done once it has both a weight and reps.
+          completed: completed !== undefined ? completed : weight_lb != null && nextReps != null,
           superset_group: supersetGroup !== undefined ? supersetGroup : prev?.superset_group,
           swapped_from: swappedFrom ?? prev?.swapped_from,
           logged_at: now,

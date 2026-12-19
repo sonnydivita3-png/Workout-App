@@ -34,7 +34,10 @@ test('default weekly program: <=2-tap set logging (weight/reps), check-in, and p
   await lowerA.getByLabel('Deadlift (trap bar) set 1 reps').fill('5')
   await expect(lowerA.getByLabel('Deadlift (trap bar) set 1 RIR')).toHaveCount(0)
   await expect(lowerA.getByText(/RIR/)).toHaveCount(0)
-  await lowerA.getByRole('checkbox', { name: 'Deadlift (trap bar) set 1 done' }).click()
+  // No check box per set, and the boxes start blank instead of showing last time's numbers.
+  await expect(lowerA.getByRole('checkbox', { name: 'Deadlift (trap bar) set 1 done' })).toHaveCount(0)
+  await expect(lowerA.getByLabel('Deadlift (trap bar) set 2 reps')).toHaveAttribute('placeholder', 'reps')
+  await expect(lowerA.getByLabel('Deadlift (trap bar) set 2 weight')).toHaveAttribute('placeholder', 'lb')
   await expect(lowerA.getByText('PR e1RM 262.5 lb')).toBeVisible()
 
   // Exercise checkbox.
@@ -116,7 +119,6 @@ test('mid-plan adaptability: exercise swap (today & future) and day shift withou
   await lowerA.getByRole('button', { name: /Deadlift \(trap bar\)/ }).click()
   await lowerA.getByLabel('Deadlift (trap bar) set 1 weight').fill('235')
   await lowerA.getByLabel('Deadlift (trap bar) set 1 reps').fill('5')
-  await lowerA.getByRole('checkbox', { name: 'Deadlift (trap bar) set 1 done' }).click()
 
   // Navigate to Week 2 Monday (Dec 28) and swap the first lift for all future weeks.
   await tab(page, 'Calendar').click()
@@ -188,7 +190,6 @@ test('cross-program history: import a new plan, switch back, and keep PRs intact
   await lowerA.getByRole('button', { name: /Deadlift \(trap bar\)/ }).click()
   await lowerA.getByLabel('Deadlift (trap bar) set 1 weight').fill('250')
   await lowerA.getByLabel('Deadlift (trap bar) set 1 reps').fill('5')
-  await lowerA.getByRole('checkbox', { name: 'Deadlift (trap bar) set 1 done' }).click()
 
   // Import a bad plan file -> shows clear errors; import a valid plan -> activates while keeping set_logs.
   await page.getByRole('button', { name: 'Settings' }).click()
@@ -221,7 +222,6 @@ test('export coaching snapshot and full v2 backup / restore cleanly across Setti
   await lowerA.getByRole('button', { name: /Deadlift \(trap bar\)/ }).click()
   await lowerA.getByLabel('Deadlift (trap bar) set 1 weight').fill('240')
   await lowerA.getByLabel('Deadlift (trap bar) set 1 reps').fill('5')
-  await lowerA.getByRole('checkbox', { name: 'Deadlift (trap bar) set 1 done' }).click()
 
   // Log check-in + Cooper benchmark so all 4 layers are populated.
   const ci = page.getByRole('region', { name: 'Daily check-in' })
@@ -343,8 +343,7 @@ test('the one-off heavy compound session on Sat, Dec 19, before week 1', async (
   await s.getByRole('button', { name: /Bench press/ }).click()
   await s.getByLabel('Bench press set 1 weight').fill('225')
   await s.getByLabel('Bench press set 1 reps').fill('5')
-  await s.getByRole('checkbox', { name: 'Bench press set 1 done' }).click()
-  expect((await saved(page)).set_logs[0]).toMatchObject({ date: '2026-12-19', exercise_key: 'bench_press', weight_lb: 225, reps: 5 })
+  expect((await saved(page)).set_logs[0]).toMatchObject({ date: '2026-12-19', exercise_key: 'bench_press', weight_lb: 225, reps: 5, completed: true })
   expect(errors).toEqual([])
 })
 
