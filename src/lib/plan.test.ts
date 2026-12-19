@@ -71,7 +71,7 @@ describe('the weekly strength & conditioning plan file', () => {
     expect(exs.map((e) => [e.name, e.prescription, e.sets, e.exercise_key])).toEqual([
       ['Bench press', '5 × 5', 5, 'bench_press'], ['Military press', '5 × 5', 5, 'military_press'],
       ['Bent-over barbell row', '5 × 5', 5, 'bent_over_barbell_row'], ['Deadlift (trap bar)', '5 × 5', 5, 'trap_bar_deadlift'],
-      ['Leg press', '5 × 5', 5, 'leg_press'], ['Incline DB curl', '5 × 5', 5, 'incline_db_curl'], ['Triceps pushdown', '5 × 5', 5, 'triceps_pushdown']])
+      ['Pendulum squat', '4 × 10', 4, 'pendulum_squat'], ['Incline DB curl', '5 × 5', 5, 'incline_db_curl'], ['Triceps pushdown', '5 × 5', 5, 'triceps_pushdown']])
     expect(plan.days.filter((d) => d.items.some((i) => i.workout === 'ONE_OFF')).map((d) => d.date)).toEqual(['2026-12-19'])
     expect(plan.routines).toHaveLength(1)
     expect(routinesOn(plan, day('2026-12-19')).map((r) => r.routine.name)).toEqual(['Core & spine warm-up'])
