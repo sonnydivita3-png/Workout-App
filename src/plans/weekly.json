@@ -492,14 +492,14 @@
       },
       {
        "name": "Incline DB curl",
-       "prescription": "5 × 5",
-       "sets": 5,
+       "prescription": "3 × 10",
+       "sets": 3,
        "exercise_key": "incline_db_curl"
       },
       {
        "name": "Triceps pushdown",
-       "prescription": "5 × 5",
-       "sets": 5,
+       "prescription": "3 × 10",
+       "sets": 3,
        "exercise_key": "triceps_pushdown"
       }
      ]
