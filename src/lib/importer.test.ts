@@ -128,7 +128,7 @@ describe('JSON Program Importer & seed loader', () => {
   it('seeds only the weekly program, active; the retired programs are gone', () => {
     const programs = seededPrograms()
     expect(Object.keys(programs)).toEqual([DEFAULT_PROGRAM_ID])
-    expect(programs[DEFAULT_PROGRAM_ID]).toMatchObject({ status: 'active', name: 'Weekly Strength & Conditioning', start_date: '2026-12-21', end_date: '2027-12-19' })
+    expect(programs[DEFAULT_PROGRAM_ID]).toMatchObject({ status: 'active', name: 'Weekly Strength & Conditioning', start_date: '2026-12-19', end_date: '2027-12-19' })
     expect(RETIRED_PROGRAM_IDS).toEqual([FIXTURE_48WK_ID, FIXTURE_RECOMP_ID, 'clean-sheet-36wk-2027', 'recomp-strength-vo2-12wk-2027'])
   })
 })
